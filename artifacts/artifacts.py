@@ -10,6 +10,10 @@
   python -I artifacts/artifacts.py pack-extra --cache <path to a full cache/> [--out artifacts]
       adds the TR-promote variant's lists (*_top30_promote.npz, settings tr_promote, tear_promote, tear_window_promote;
       scripts/28) and the first/last-cue reader samples, and refreshes SHA256SUMS; the other files are left as they are.
+  python -I artifacts/artifacts.py pack-ext --cache <path to a full cache/> [--out artifacts]
+      adds the lists of the extensions added after v2.1 (stated period, group completion, DR and its cues in group
+      completion; *_top30_ext.npz), of the later baselines (*_top30_baselines.npz), the paraphrase lists, the LLM-parser
+      outputs and the 1,200-question sample of the 14B reader (EXT below), and refreshes SHA256SUMS.
 
 Each .npz holds one reranking run: ids (questions x settings x 30, int32; fact i = line i of cache/<ds>/sentences.txt),
 settings (reranker names, axis 1), question_ids (row order, = rerank/question_order.json), tag and rerank_dir.
@@ -48,6 +52,33 @@ PROMOTE = ["tr_promote", "tear_promote", "tear_window_promote"]
 EXTRA = {
     "multitq_orig": (["rerank"], ["sample_firstlast_cue_3000.json", "sample_first_last_1000.json"]),
     "icews18": (["rerank"], ["sample_reader2000_first_last.json"]),
+}
+
+
+GC = ["hardwindow_date", "tear_window_date", "kg_hardwindow_date", "kg_tear_window_date", "kgp_hardwindow_date",
+      "kgp_tear_window_date", "kgx0_hardwindow_date", "kgx0_tear_window_date", "kgx_hardwindow_date",
+      "kgx_tear_window_date", "tear_window_date_dr", "kgx0_tear_window_date_dr", "kgx_tear_window_date_dr",
+      "kgxc_tear_window_date_dr"]
+BASELINES = ["ce_minilm_none", "ce_minilm_hwdate", "ce_bge_none", "ce_bge_hwdate", "entsub_hardwindow_date",
+             "entsub_chrono_date", "llmrr_none", "llmlw_none"]
+PARA = ["none", "timer4", "timer4_sym", "chrono", "atc", "tr", "tear", "hardwindow", "tear_window", "hardwindow_date",
+        "tear_window_date", "kg_hardwindow_date", "kg_tear_window_date", "kgp_hardwindow_date", "kgp_tear_window_date",
+        "kgx0_tear_window_date", "kgx_tear_window_date", "tear_window_date_dr", "kgx0_tear_window_date_dr",
+        "kgx_tear_window_date_dr", "kgxc_tear_window_date_dr"]
+# dataset -> ([(rerank dir, file suffix, settings)], JSON files to gzip): lists and files added after v2.1
+EXT = {
+    "multitq_orig": ([("rerank", "_ext", GC + ["kgp_tear_window_promote_date", "kgx0_tear_window_promote_date",
+                                                "tear_window_promote_date"]),
+                      ("rerank", "_baselines", BASELINES)],
+                     ["sample_stronger_reader.json", "llmparse_test_orig439__q14__p5.json",
+                      "llmparse_test_orig439__q14__p5_fields.json", "llmparser_dev_paraphrases.json"]),
+    "multitq_bge": ([("rerank", "_ext", [s for s in GC if s != "kgx0_hardwindow_date"] + ["kgx0_hardwindow_date"])], []),
+    "icews18": ([("rerank", "_ext", [s for s in GC if s != "kgx0_hardwindow_date"] + ["kgx0_hardwindow_date"])], []),
+    "multitq_para": ([("rerank", "", PARA)],
+                     ["anchors.json", "slots_rule_v2.json", "llmparse_test_para439__q14__p5.json",
+                      "llmparse_test_para439__q14__p5_fields.json"]),
+    "cron": ([], ["llmparse_tl_cron__q14__p5.json", "llmparse_tl_cron__q14__p5_fields.json"]),
+    "icews": ([], ["llmparse_tl_icews__q14__p5.json", "llmparse_tl_icews__q14__p5_fields.json"]),
 }
 
 
@@ -98,6 +129,19 @@ def pack_extra(cache: Path, out: Path) -> None:
     _sums(out)
 
 
+def pack_ext(cache: Path, out: Path) -> None:
+    for ds, (runs, gz) in EXT.items():
+        od = out / ds
+        od.mkdir(parents=True, exist_ok=True)
+        for rd, suffix, settings in runs:
+            p = od / _npz_name(rd, suffix)
+            _write_npz(cache / ds / rd, p, settings, rd)
+            print(f"{p.relative_to(out)}  ids {np.load(p)['ids'].shape}  {p.stat().st_size / 1e6:.1f} MB")
+        for name in gz:
+            print(f"{_gzip_json(cache, ds, name, od).relative_to(out)}")
+    _sums(out)
+
+
 def pack(cache: Path, out: Path) -> None:
     lines = []
     for ds, (rdirs, gz, plain) in SPEC.items():
@@ -143,7 +187,7 @@ def _write(p: Path, data: bytes, force: bool) -> bool:
 
 def unpack(cache: Path, force: bool) -> None:
     n_new = n_kept = 0
-    for ds in SPEC:
+    for ds in list(SPEC) + [d for d in EXT if d not in SPEC]:
         ad = HERE / ds
         cd = cache / ds
         for p in sorted(ad.glob("*.npz")):
@@ -175,7 +219,7 @@ def main():
     u = sub.add_parser("unpack")
     u.add_argument("--cache", type=Path, default=ROOT / "cache")
     u.add_argument("--force", action="store_true")
-    for name in ("pack", "pack-extra"):
+    for name in ("pack", "pack-extra", "pack-ext"):
         k = sub.add_parser(name)
         k.add_argument("--cache", type=Path, required=True)
         k.add_argument("--out", type=Path, default=HERE)
@@ -184,6 +228,8 @@ def main():
         pack(args.cache.resolve(), args.out.resolve())
     elif args.cmd == "pack-extra":
         pack_extra(args.cache.resolve(), args.out.resolve())
+    elif args.cmd == "pack-ext":
+        pack_ext(args.cache.resolve(), args.out.resolve())
     else:
         unpack(args.cache.resolve(), args.force)
 

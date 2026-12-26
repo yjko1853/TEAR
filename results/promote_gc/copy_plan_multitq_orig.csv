@@ -1,0 +1,3 @@
+reader,sample,n,to read,to read: after_first,to read: before_after,to read: before_last,to read: equal,to read: equal_multi,to read: first_last,copies by source
+7B,"reader sample (6,000)",6000,1621,638,0,623,0,347,13,"{""kgx0_tear_window_date"": 2648, ""kgx0_hardwindow_date"": 93, ""tear_window_promote"": 1638}"
+14B,"stronger-reader sample (1,200)",1200,659,199,0,200,0,65,195,"{""kgx0_tear_window_date"": 537, ""hardwindow_date"": 4}"

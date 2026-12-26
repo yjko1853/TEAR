@@ -83,3 +83,46 @@ def test_tr_promote_keeps_other_members_in_place():
     assert rerank("tear_window_promote", sims, F).tolist() == [[2, 0, 1, 3]]
     F["window"] = np.array([[False, True, True, True]])
     assert rerank("tear_window_promote", sims, F).tolist() == [[2, 1, 3, 0]]  # window applied after the promotion
+
+
+def test_date_variants_use_the_stated_period_arrays():
+    sims = np.array([[0.9, 0.8, 0.7, 0.6]], np.float32)
+    F = {"atc": np.array([[True, False, False, False]]), "tr": np.array([[False, False, False, False]]),
+         "window": np.ones((1, 4), bool),
+         "window_date": np.array([[True, False, True, True]]), "tr_date": np.array([[False, False, True, False]])}
+    assert rerank("hardwindow", sims, F).tolist() == [[0, 1, 2, 3]]
+    assert rerank("hardwindow_date", sims, F).tolist() == [[0, 2, 3, 1]]             # candidate 1 is outside the period
+    # tear_window_date scores: 0.9*0.8 = 0.72 (ATC), 0.8 - 10 (outside the period), 0.7*0.8 = 0.56 (TR), 0.6
+    assert rerank("tear_window_date", sims, F).tolist() == [[0, 3, 2, 1]]
+    assert rerank("tear_window", sims, F).tolist() == [[1, 0, 2, 3]]                 # the existing reranker ignores the period
+    # the registry names of the existing rerankers are unchanged
+    from tear.rerank.core import DATE, RERANKERS
+    assert DATE == ["hardwindow_date", "tear_window_date"] and not set(DATE) & set(RERANKERS)
+
+
+def test_build_features_stated_period_is_additive():
+    import types
+    from tear.rerank.features import build_features
+    from tear.temporal import date_to_days, period_bounds
+    # four facts about Iraq (o=0) on day d0-40, d0, d0+400, d0+3; the question states d0 (2012-03-05)
+    d0 = date_to_days("2012-03-05"); days = np.array([d0 - 40, d0, d0 + 400, d0 + 3], np.int64)
+    pool = types.SimpleNamespace(
+        ids=np.array([[0, 1, 2, 3]]), s=np.array([1, 2, 3, 1]), r=np.zeros(4, int), o=np.zeros(4, int), date=days, start=days,
+        end=days, ts_start=np.zeros(4, int), interval=False, ents=["Iraq", "France", "Japan", "Peru"], rels=["Make a visit"],
+        tss=["x"], E=4, R=1, qs=[{"quid": 1, "question": "Who was the first to visit Iraq on 5 March 2012?"}],
+        cue_field="question", key=lambda q: str(q["quid"]), sent_lower=[""] * 4)
+    slots = {"1": {"answer_slot": "subject", "topic_entity": "Iraq"}}
+    base = build_features(pool, slots, None, "any", "exact", "v2")
+    F = build_features(pool, slots, None, "any", "exact", "v2", None, False, True)
+    for k in base:                                                   # every array that exists without the option is unchanged
+        if k != "meta":
+            assert np.array_equal(base[k], F[k], equal_nan=True), k
+    assert "window_date" not in base and F["has_window_date"][0] and F["meta"].has_stated_period[0]
+    assert F["window_date"][0].tolist() == [False, True, False, False]
+    assert not base["has_window"][0] and base["window"][0].all()
+    # TR's valid candidates follow the period: only candidate 1 is valid and is the representative of its group (r, o)
+    assert F["tr_date"][0].tolist() == [True, False, True, True]
+    # a question without a stated period: the date arrays equal the main ones
+    pool.qs = [{"quid": 1, "question": "Who was the first to visit Iraq?"}]
+    F = build_features(pool, slots, None, "any", "exact", "v2", None, False, True)
+    assert not F["has_window_date"][0] and np.array_equal(F["window_date"], F["window"]) and np.array_equal(F["tr_date"], F["tr"])

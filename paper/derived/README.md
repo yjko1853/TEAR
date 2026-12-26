@@ -25,6 +25,16 @@ TimeR4's rewritten questions (`multitq`, tags `rule_v2_exact_anydate` and `rule_
 | `rescore_timer4_released.py` | `timer4_released_rescored.csv`, `timer4_released_rescored_sample6000.csv` | TimeR4's released predictions (`results.zip` of the TimeR4 repository, Git LFS) unpacked to `external/TimeR4_results/unzipped/` |
 | `rule_check_accuracy.py` | `rule_check_accuracy.csv` | check sheets (below) |
 | `llmfree_significance.sh` | `llmfree_significance_vs_{none,timer4,distance_penalty_v2,distance_penalty_ground}.csv`, `llmfree_hit1_substring_atc.csv` | `scripts/06_llmfree_eval.py` with another baseline or tag, into a temporary folder |
+| `derive_date_window_tables.py` | `date_window_tables.tex` (table fragments of the stated-period extension) | `results/date_window/`, `results/date_window_dev_design.csv` |
+| `build_kgx_hardwindow.py <ds>` | new lists `cache/<ds>/rerank/{kgx0,kgx}_hardwindow_date_*` (Hard window + GC; checks that it reproduces `kgp_hardwindow_date` first) | `hardwindow_date` and `kgp_hardwindow_date` lists |
+| `group_completion_stats.py`, `group_completion_hardwindow.py`, `group_completion_paraphrase.py` | `group_completion_{stats,pairs,paraphrase}.csv`, `gc_hw_{llmfree,coverage,pairs}.csv` | the group-completion lists; `results/kg_group/` |
+| `check_gc_reader_values.py` | standard output (re-weighted reader values on the group-completion lists, computed apart from `scripts/46`) | `results/kg_reader/per_question_{6000,1200}.csv` |
+| `dirrel_stats.py`, `dirrel_cue_stats.py`, `dr_main_row.py` | `dirrel_{stats,pairs,paraphrase}.csv`, `dirrel_stats.log`, `dirrel_cue_stats.csv`, `dirrel_dir_gold.csv`, `dr_main_row.csv` | the DR lists (`*_dr`); `results/dirrel/` |
+| `dirrel_reader_values.py` | `dirrel_reader_values_out.txt` (standard output) | `results/dirrel_reader/per_question.csv` |
+| `final_stats.py`, `gc_cues_main_row.py` | `final_{stats,pairs,paraphrase}.csv`, `final_stats.log`, `gc_cues_main_row.csv` (the TEAR+GC+DR row of `tab:main` and its values in `sec:gcresults`) | the final lists `kgxc_tear_window_date_dr` |
+| `final_reader_values.py` | `final_reader_values.csv` (re-weighted 7B and 14B reader values on the final lists) | `results/gc_cues_reader/{per_question,paired}.csv` |
+| `paraphrase_judged_subset.py`, `paraphrase_gc_breakdown.py` | `paraphrase_judged_subset.csv`, `paraphrase_gc_breakdown.csv` (standard output saved) | `results/paraphrase_judge*.csv`, `cache/multitq_para/` |
+| `tempr1_lost_breakdown.py` | standard output (questions answered only without TEAR in the Temp-R1 insertion) | `results/plugin_strong_system/` |
 
 The question files, labels, anchors, reader samples and top-30 arrays of the main setting are in `artifacts/`
 (`artifacts/artifacts.py unpack`); facts, vocabularies, the top-1000 arrays and the arrays of the earlier configurations
@@ -34,6 +44,10 @@ come from running the pipeline (top-level README).
 private working sheets that are not released. `rule_check_accuracy.py` and the check part of `derive_ground.py` read
 them from `TEAR_CHECK_DIR` (file, sheet and column names as in the original sheets); without them,
 `rule_check_accuracy.py` stops and `derive_ground.py` skips that part, and the released CSVs stand as they are.
+
+The scripts added in v2.2 were written for the extensions and the later reviews; their outputs are those cited by
+the paper's source comments. `final_reader_values.py` was rerun from this repository before release and reproduced
+its CSV byte for byte.
 
 **Verification (2026-10-31).** Every script, and each `scripts/06` call of `llmfree_significance.sh`, was run from a
 copy of this repository against the pipeline's `cache/` and the released `results/`, and every output was compared

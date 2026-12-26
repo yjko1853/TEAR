@@ -1,0 +1,73 @@
+dataset,setting,group,n,llmfree_hit1
+multitq_para,hardwindow_date,all,600,0.03166666666666667
+multitq_para,hardwindow_date,after_first,200,0.035
+multitq_para,hardwindow_date,before_last,200,0.035
+multitq_para,hardwindow_date,equal_multi,200,0.025
+multitq_para,hardwindow_date,Multiple,600,0.03166666666666667
+multitq_para,hardwindow_date,entity,600,0.03166666666666667
+multitq_para,hardwindow_date,main lookup: list changed,303,0.0165016501650165
+multitq_para,hardwindow_date,period variants: list changed,93,0.021505376344086023
+multitq_para,hardwindow_date,main lookup applicable,351,0.039886039886039885
+multitq_para,hardwindow_date,valid paraphrases,439,0.029612756264236904
+multitq_para,hardwindow_date,"valid, anchor phrase found",387,0.03359173126614987
+multitq_para,hardwindow_date,"valid, no anchor phrase",52,0.0
+multitq_para,kg_hardwindow_date,all,600,0.355
+multitq_para,kg_hardwindow_date,after_first,200,0.51
+multitq_para,kg_hardwindow_date,before_last,200,0.53
+multitq_para,kg_hardwindow_date,equal_multi,200,0.025
+multitq_para,kg_hardwindow_date,Multiple,600,0.355
+multitq_para,kg_hardwindow_date,entity,600,0.355
+multitq_para,kg_hardwindow_date,main lookup: list changed,303,0.5610561056105611
+multitq_para,kg_hardwindow_date,period variants: list changed,93,0.021505376344086023
+multitq_para,kg_hardwindow_date,main lookup applicable,351,0.5925925925925926
+multitq_para,kg_hardwindow_date,valid paraphrases,439,0.3804100227790433
+multitq_para,kg_hardwindow_date,"valid, anchor phrase found",387,0.4315245478036176
+multitq_para,kg_hardwindow_date,"valid, no anchor phrase",52,0.0
+multitq_para,kgp_hardwindow_date,all,600,0.5
+multitq_para,kgp_hardwindow_date,after_first,200,0.51
+multitq_para,kgp_hardwindow_date,before_last,200,0.53
+multitq_para,kgp_hardwindow_date,equal_multi,200,0.46
+multitq_para,kgp_hardwindow_date,Multiple,600,0.5
+multitq_para,kgp_hardwindow_date,entity,600,0.5
+multitq_para,kgp_hardwindow_date,main lookup: list changed,303,0.5610561056105611
+multitq_para,kgp_hardwindow_date,period variants: list changed,93,0.7849462365591398
+multitq_para,kgp_hardwindow_date,main lookup applicable,351,0.5925925925925926
+multitq_para,kgp_hardwindow_date,valid paraphrases,439,0.5763097949886105
+multitq_para,kgp_hardwindow_date,"valid, anchor phrase found",387,0.6537467700258398
+multitq_para,kgp_hardwindow_date,"valid, no anchor phrase",52,0.0
+multitq_para,tear_window_date,all,600,0.16333333333333333
+multitq_para,tear_window_date,after_first,200,0.16
+multitq_para,tear_window_date,before_last,200,0.15
+multitq_para,tear_window_date,equal_multi,200,0.18
+multitq_para,tear_window_date,Multiple,600,0.16333333333333333
+multitq_para,tear_window_date,entity,600,0.16333333333333333
+multitq_para,tear_window_date,main lookup: list changed,303,0.07590759075907591
+multitq_para,tear_window_date,period variants: list changed,93,0.1827956989247312
+multitq_para,tear_window_date,main lookup applicable,351,0.17663817663817663
+multitq_para,tear_window_date,valid paraphrases,439,0.1845102505694761
+multitq_para,tear_window_date,"valid, anchor phrase found",387,0.20930232558139536
+multitq_para,tear_window_date,"valid, no anchor phrase",52,0.0
+multitq_para,kg_tear_window_date,all,600,0.4083333333333333
+multitq_para,kg_tear_window_date,after_first,200,0.51
+multitq_para,kg_tear_window_date,before_last,200,0.535
+multitq_para,kg_tear_window_date,equal_multi,200,0.18
+multitq_para,kg_tear_window_date,Multiple,600,0.4083333333333333
+multitq_para,kg_tear_window_date,entity,600,0.4083333333333333
+multitq_para,kg_tear_window_date,main lookup: list changed,303,0.5610561056105611
+multitq_para,kg_tear_window_date,period variants: list changed,93,0.1827956989247312
+multitq_para,kg_tear_window_date,main lookup applicable,351,0.5954415954415955
+multitq_para,kg_tear_window_date,valid paraphrases,439,0.4510250569476082
+multitq_para,kg_tear_window_date,"valid, anchor phrase found",387,0.5116279069767442
+multitq_para,kg_tear_window_date,"valid, no anchor phrase",52,0.0
+multitq_para,kgp_tear_window_date,all,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,after_first,200,0.51
+multitq_para,kgp_tear_window_date,before_last,200,0.535
+multitq_para,kgp_tear_window_date,equal_multi,200,0.46
+multitq_para,kgp_tear_window_date,Multiple,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,entity,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,main lookup: list changed,303,0.5610561056105611
+multitq_para,kgp_tear_window_date,period variants: list changed,93,0.7849462365591398
+multitq_para,kgp_tear_window_date,main lookup applicable,351,0.5954415954415955
+multitq_para,kgp_tear_window_date,valid paraphrases,439,0.5785876993166287
+multitq_para,kgp_tear_window_date,"valid, anchor phrase found",387,0.6563307493540051
+multitq_para,kgp_tear_window_date,"valid, no anchor phrase",52,0.0

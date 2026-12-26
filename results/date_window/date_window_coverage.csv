@@ -1,0 +1,217 @@
+dataset,pool,setting,group,n,llmfree_hit1,coverage15
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,all,54584,0.2761615125311447,0.608438370218379
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,after_first,6266,0.007341206511330993,0.1910309607405043
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,before_after,11073,0.19172762575634425,0.7435202745416779
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,before_last,6247,0.005922842964623019,0.1943332799743877
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,equal,17311,0.35301253538212696,0.6713650280168679
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,equal_multi,3207,0.042407234175241657,0.34861241035235424
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,first_last,10480,0.6317748091603054,0.9376908396946565
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,entity,38700,0.08602067183462532,0.46043927648578814
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,time,15884,0.7394233190632082,0.9690254343993956
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,stated period,12449,0.08450477950036148,0.5055827777331513
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,no stated period,42135,0.3327874688501246,0.6388275780230213
+multitq_orig,MultiTQ (all-mpnet-base-v2),none,"equal, entity answer",11288,0.08318568391211907,0.5100106307583274
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,all,54584,0.31893961600469,0.6701780741609262
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,after_first,6266,0.04532397063517395,0.2920523459942547
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,before_after,11073,0.35717511062945906,0.8695927029711912
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,before_last,6247,0.04738274371698415,0.2889386905714743
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,equal,17311,0.35301253538212696,0.6713650280168679
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,equal_multi,3207,0.04427814156532585,0.5824758341128781
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,first_last,10480,0.6317748091603054,0.9376908396946565
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,entity,38700,0.14635658914728683,0.5475193798449612
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,time,15884,0.7394233190632082,0.9690254343993956
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,stated period,12449,0.08450477950036148,0.5055827777331513
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,no stated period,42135,0.3882045805150113,0.7188085914323009
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow,"equal, entity answer",11288,0.08318568391211907,0.5100106307583274
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,all,54584,0.398065367140554,0.7574380770921881
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,after_first,6266,0.04532397063517395,0.2920523459942547
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,before_after,11073,0.35717511062945906,0.8695927029711912
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,before_last,6247,0.04738274371698415,0.2889386905714743
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,equal,17311,0.5999075732193403,0.9331638842354573
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,equal_multi,3207,0.05830994699095728,0.6545057686311194
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,first_last,10480,0.6317748091603054,0.9376908396946565
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,entity,38700,0.2579586563307494,0.6705943152454781
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,time,15884,0.7394233190632082,0.9690254343993956
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,stated period,12449,0.4314402763274159,0.8881837898626396
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,no stated period,42135,0.3882045805150113,0.7188085914323009
+multitq_orig,MultiTQ (all-mpnet-base-v2),hardwindow_date,"equal, entity answer",11288,0.4618178596739901,0.9114989369241673
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,all,54584,0.36648102007914407,0.6444745713029459
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,after_first,6266,0.06591126715608044,0.27561442706670924
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,before_after,11073,0.4159667660074054,0.8235347241036756
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,before_last,6247,0.07123419241235793,0.2735713142308308
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,equal,17311,0.4297845300675871,0.661140315406389
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,equal_multi,3207,0.1350171499844091,0.4212659806672903
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,first_last,10480,0.6361641221374046,0.9376908396946565
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,entity,38700,0.2134108527131783,0.5113695090439276
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,time,15884,0.7394233190632082,0.9687736086628054
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,stated period,12449,0.1990521327014218,0.4912844405173106
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,no stated period,42135,0.4159487362050552,0.6897353743918357
+multitq_orig,MultiTQ (all-mpnet-base-v2),atc,"equal, entity answer",11288,0.20092133238837703,0.49441885187810064
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,all,54584,0.5015022717279789,0.7561006888465485
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,after_first,6266,0.24704755825087776,0.583625917650814
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,before_after,11073,0.6505012191817936,0.916011920888648
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,before_last,6247,0.2553225548263166,0.5890827597246678
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,equal,17311,0.4297845300675871,0.661140315406389
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,equal_multi,3207,0.2488306828811974,0.6354848768319301
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,first_last,10480,0.8387404580152672,0.983587786259542
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,entity,38700,0.35403100775193797,0.6618863049095607
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,time,15884,0.860803324099723,0.9856459330143541
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,stated period,12449,0.19945377138726003,0.49955819744557795
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,no stated period,42135,0.5907440370238519,0.8318974724101104
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window,"equal, entity answer",11288,0.20092133238837703,0.49441885187810064
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,all,54584,0.6334090575992964,0.8493880990766525
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,after_first,6266,0.24704755825087776,0.583625917650814
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,before_after,11073,0.6505012191817936,0.916011920888648
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,before_last,6247,0.2553225548263166,0.5890827597246678
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,equal,17311,0.8179192421003986,0.9325284501184218
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,equal_multi,3207,0.39881509198628,0.758341128780792
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,first_last,10480,0.8387404580152672,0.983587786259542
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,entity,38700,0.5400775193798449,0.7934625322997416
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,time,15884,0.860803324099723,0.9856459330143541
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,stated period,12449,0.7778134789942968,0.9085870351032211
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,no stated period,42135,0.5907440370238519,0.8318974724101104
+multitq_orig,MultiTQ (all-mpnet-base-v2),tear_window_date,"equal, entity answer",11288,0.7961552090715804,0.9106130403968816
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,all,54584,0.33006009086911914,0.729499487029166
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,after_first,6266,0.004149377593360996,0.22757740185126077
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,before_after,11073,0.24952587374695204,0.8312110539149282
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,before_last,6247,0.004161997758924283,0.2241075716343845
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,equal,17311,0.46559990757321934,0.932008549477211
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,equal_multi,3207,0.05643903960087309,0.49579045837231056
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,first_last,10480,0.6641221374045801,0.9604007633587787
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,entity,38700,0.14886304909560724,0.6247286821705427
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,time,15884,0.7715311004784688,0.9847645429362881
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,stated period,12449,0.22965700056229416,0.8844083862157603
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,no stated period,42135,0.35972469443455557,0.6837308650765397
+multitq_bge,MultiTQ (bge-base-en-v1.5),none,"equal, entity answer",11288,0.23874911410347271,0.9029943302622254
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,all,54584,0.3665543016268504,0.780430162685036
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,after_first,6266,0.04580274497286945,0.3247685924034472
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,before_after,11073,0.3815587465004967,0.913483247539059
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,before_last,6247,0.04626220585881223,0.3145509844725468
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,equal,17311,0.46559990757321934,0.932008549477211
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,equal_multi,3207,0.05830994699095728,0.7125038977237294
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,first_last,10480,0.6641221374045801,0.9604007633587787
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,entity,38700,0.2003359173126615,0.69656330749354
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,time,15884,0.7715311004784688,0.9847645429362881
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,stated period,12449,0.22965700056229416,0.8844083862157603
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,no stated period,42135,0.407001305328112,0.7497092678295953
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow,"equal, entity answer",11288,0.23874911410347271,0.9029943302622254
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,all,54584,0.40365308515315845,0.8006192290781181
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,after_first,6266,0.04580274497286945,0.3247685924034472
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,before_after,11073,0.3815587465004967,0.913483247539059
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,before_last,6247,0.04626220585881223,0.3145509844725468
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,equal,17311,0.5821154179423488,0.9932412916642597
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,equal_multi,3207,0.0608044901777362,0.7256002494543187
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,first_last,10480,0.6641221374045801,0.9604007633587787
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,entity,38700,0.25266149870801036,0.7250387596899225
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,time,15884,0.7715311004784688,0.9847645429362881
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,stated period,12449,0.39232066832677326,0.972929552574504
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,no stated period,42135,0.407001305328112,0.7497092678295953
+multitq_bge,MultiTQ (bge-base-en-v1.5),hardwindow_date,"equal, entity answer",11288,0.41743444365698085,0.9968993621545004
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,all,54584,0.4874871757291514,0.7780118716107284
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,after_first,6266,0.07724225981487393,0.3268432812001277
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,before_after,11073,0.5066377675426713,0.90264607604082
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,before_last,6247,0.07843765007203457,0.32591643989114777
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,equal,17311,0.7164808503263821,0.9491075038992548
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,equal_multi,3207,0.19083255378858746,0.5855940130963517
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,first_last,10480,0.6688931297709924,0.9618320610687023
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,entity,38700,0.37090439276485787,0.6932558139534883
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,time,15884,0.7715311004784688,0.9845127171996978
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,stated period,12449,0.5900875572335127,0.9122821110129328
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,no stated period,42135,0.45717337130651475,0.7383410466358135
+multitq_bge,MultiTQ (bge-base-en-v1.5),atc,"equal, entity answer",11288,0.6234939759036144,0.9293940467753367
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,all,54584,0.6155283599589624,0.8648688260296058
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,after_first,6266,0.23874880306415577,0.6053303542930099
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,before_after,11073,0.7122730967217556,0.9502393208705862
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,before_last,6247,0.24171602369137185,0.6121338242356331
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,equal,17311,0.7164808503263821,0.9491075038992548
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,equal_multi,3207,0.3464296850639227,0.7090739008419084
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,first_last,10480,0.8770038167938932,0.9890267175572519
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,entity,38700,0.5013695090439276,0.8125064599483204
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,time,15884,0.8936665827247545,0.9924452279022916
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,stated period,12449,0.5849465820547836,0.8991886898546068
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,no stated period,42135,0.624563901744393,0.8547288477512757
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window,"equal, entity answer",11288,0.6234939759036144,0.9293940467753367
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,all,54584,0.6820130441154917,0.8862487175729151
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,after_first,6266,0.23874880306415577,0.6053303542930099
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,before_after,11073,0.7122730967217556,0.9502393208705862
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,before_last,6247,0.24171602369137185,0.6121338242356331
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,equal,17311,0.8960776384957542,0.9937611923054706
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,equal_multi,3207,0.5085749922045525,0.8319301527907702
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,first_last,10480,0.8770038167938932,0.9890267175572519
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,entity,38700,0.5951421188630491,0.8426614987080103
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,time,15884,0.8936665827247545,0.9924452279022916
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,stated period,12449,0.8764559402361636,0.9929311591292473
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,no stated period,42135,0.624563901744393,0.8547288477512757
+multitq_bge,MultiTQ (bge-base-en-v1.5),tear_window_date,"equal, entity answer",11288,0.8989192062367115,0.9978738483345145
+icews18,ICEWS18 generated,none,all,6000,0.20716666666666667,0.5921666666666666
+icews18,ICEWS18 generated,none,after_first,1000,0.002,0.307
+icews18,ICEWS18 generated,none,before_after,1000,0.167,0.78
+icews18,ICEWS18 generated,none,before_last,1000,0.011,0.312
+icews18,ICEWS18 generated,none,equal,1000,0.4,0.704
+icews18,ICEWS18 generated,none,equal_multi,1000,0.012,0.521
+icews18,ICEWS18 generated,none,first_last,1000,0.651,0.929
+icews18,ICEWS18 generated,none,entity,4664,0.05381646655231561,0.48434819897084047
+icews18,ICEWS18 generated,none,time,1336,0.7425149700598802,0.968562874251497
+icews18,ICEWS18 generated,none,stated period,611,0.08346972176759411,0.5204582651391162
+icews18,ICEWS18 generated,none,no stated period,5389,0.22119131564297642,0.6002969010948228
+icews18,ICEWS18 generated,none,"equal, entity answer",611,0.08346972176759411,0.5204582651391162
+icews18,ICEWS18 generated,hardwindow,all,6000,0.2675,0.7046666666666667
+icews18,ICEWS18 generated,hardwindow,after_first,1000,0.081,0.443
+icews18,ICEWS18 generated,hardwindow,before_after,1000,0.376,0.889
+icews18,ICEWS18 generated,hardwindow,before_last,1000,0.085,0.427
+icews18,ICEWS18 generated,hardwindow,equal,1000,0.4,0.704
+icews18,ICEWS18 generated,hardwindow,equal_multi,1000,0.012,0.836
+icews18,ICEWS18 generated,hardwindow,first_last,1000,0.651,0.929
+icews18,ICEWS18 generated,hardwindow,entity,4664,0.13143224699828474,0.6290737564322469
+icews18,ICEWS18 generated,hardwindow,time,1336,0.7425149700598802,0.968562874251497
+icews18,ICEWS18 generated,hardwindow,stated period,611,0.08346972176759411,0.5204582651391162
+icews18,ICEWS18 generated,hardwindow,no stated period,5389,0.28836518834663205,0.7255520504731862
+icews18,ICEWS18 generated,hardwindow,"equal, entity answer",611,0.08346972176759411,0.5204582651391162
+icews18,ICEWS18 generated,hardwindow_date,all,6000,0.308,0.7503333333333333
+icews18,ICEWS18 generated,hardwindow_date,after_first,1000,0.081,0.443
+icews18,ICEWS18 generated,hardwindow_date,before_after,1000,0.376,0.889
+icews18,ICEWS18 generated,hardwindow_date,before_last,1000,0.085,0.427
+icews18,ICEWS18 generated,hardwindow_date,equal,1000,0.643,0.978
+icews18,ICEWS18 generated,hardwindow_date,equal_multi,1000,0.012,0.836
+icews18,ICEWS18 generated,hardwindow_date,first_last,1000,0.651,0.929
+icews18,ICEWS18 generated,hardwindow_date,entity,4664,0.1835334476843911,0.6878216123499142
+icews18,ICEWS18 generated,hardwindow_date,time,1336,0.7425149700598802,0.968562874251497
+icews18,ICEWS18 generated,hardwindow_date,stated period,611,0.48117839607201307,0.9689034369885434
+icews18,ICEWS18 generated,hardwindow_date,no stated period,5389,0.28836518834663205,0.7255520504731862
+icews18,ICEWS18 generated,hardwindow_date,"equal, entity answer",611,0.48117839607201307,0.9689034369885434
+icews18,ICEWS18 generated,atc,all,6000,0.30616666666666664,0.6551666666666667
+icews18,ICEWS18 generated,atc,after_first,1000,0.091,0.409
+icews18,ICEWS18 generated,atc,before_after,1000,0.384,0.836
+icews18,ICEWS18 generated,atc,before_last,1000,0.078,0.383
+icews18,ICEWS18 generated,atc,equal,1000,0.442,0.74
+icews18,ICEWS18 generated,atc,equal_multi,1000,0.186,0.631
+icews18,ICEWS18 generated,atc,first_last,1000,0.656,0.932
+icews18,ICEWS18 generated,atc,entity,4664,0.18117495711835335,0.5653945111492281
+icews18,ICEWS18 generated,atc,time,1336,0.7425149700598802,0.968562874251497
+icews18,ICEWS18 generated,atc,stated period,611,0.15220949263502456,0.5793780687397708
+icews18,ICEWS18 generated,atc,no stated period,5389,0.323622193356838,0.6637595101131936
+icews18,ICEWS18 generated,atc,"equal, entity answer",611,0.15220949263502456,0.5793780687397708
+icews18,ICEWS18 generated,tear_window,all,6000,0.4716666666666667,0.815
+icews18,ICEWS18 generated,tear_window,after_first,1000,0.288,0.703
+icews18,ICEWS18 generated,tear_window,before_after,1000,0.623,0.916
+icews18,ICEWS18 generated,tear_window,before_last,1000,0.256,0.674
+icews18,ICEWS18 generated,tear_window,equal,1000,0.442,0.74
+icews18,ICEWS18 generated,tear_window,equal_multi,1000,0.399,0.877
+icews18,ICEWS18 generated,tear_window,first_last,1000,0.822,0.98
+icews18,ICEWS18 generated,tear_window,entity,4664,0.3604202401372213,0.7643653516295026
+icews18,ICEWS18 generated,tear_window,time,1336,0.8600299401197605,0.9917664670658682
+icews18,ICEWS18 generated,tear_window,stated period,611,0.15220949263502456,0.5793780687397708
+icews18,ICEWS18 generated,tear_window,no stated period,5389,0.5078864353312302,0.8417146038226015
+icews18,ICEWS18 generated,tear_window,"equal, entity answer",611,0.15220949263502456,0.5793780687397708
+icews18,ICEWS18 generated,tear_window_date,all,6000,0.5393333333333333,0.8548333333333333
+icews18,ICEWS18 generated,tear_window_date,after_first,1000,0.288,0.703
+icews18,ICEWS18 generated,tear_window_date,before_after,1000,0.623,0.916
+icews18,ICEWS18 generated,tear_window_date,before_last,1000,0.256,0.674
+icews18,ICEWS18 generated,tear_window_date,equal,1000,0.848,0.979
+icews18,ICEWS18 generated,tear_window_date,equal_multi,1000,0.399,0.877
+icews18,ICEWS18 generated,tear_window_date,first_last,1000,0.822,0.98
+icews18,ICEWS18 generated,tear_window_date,entity,4664,0.44746998284734135,0.8156089193825042
+icews18,ICEWS18 generated,tear_window_date,time,1336,0.8600299401197605,0.9917664670658682
+icews18,ICEWS18 generated,tear_window_date,stated period,611,0.8166939443535188,0.9705400981996727
+icews18,ICEWS18 generated,tear_window_date,no stated period,5389,0.5078864353312302,0.8417146038226015
+icews18,ICEWS18 generated,tear_window_date,"equal, entity answer",611,0.8166939443535188,0.9705400981996727

@@ -1,0 +1,7 @@
+{
+ "questions": 54584,
+ "pairs_k100": 6794583,
+ "pairs_k50": 3484730,
+ "check": "hardwindow_date over the pool reproduces the saved top-30 list on every row",
+ "valid_share_top100_hwdate": 0.7703325150227173
+}

@@ -1,0 +1,5 @@
+dataset,sample,setting,n,main lookup applicable,top-15 list changed,top-1 fact changed,changed after_first,changed before_last,changed equal_multi
+multitq_para,all questions,kg_hardwindow_date,600,351,338,338,180,158,0
+multitq_para,all questions,kg_tear_window_date,600,351,303,297,161,142,0
+multitq_para,all questions,kgp_hardwindow_date,600,351,447,445,180,158,109
+multitq_para,all questions,kgp_tear_window_date,600,351,396,375,161,142,93

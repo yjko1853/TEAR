@@ -1,0 +1,5 @@
+dataset,sample,setting,n,top-15 list differs from kgp,top-1 fact differs from kgp,differs: after_first,differs: before_after,differs: before_last,differs: equal,differs: equal_multi,differs: first_last
+multitq_bge,all questions,kgx0_tear_window_date,54584,11442,667,18,3908,12,7296,0,208
+multitq_bge,all questions,kgx_tear_window_date,54584,12448,1610,418,4047,433,7296,46,208
+multitq_bge,"reader sample (6,000)",kgx0_tear_window_date,6000,781,53,2,341,1,420,0,17
+multitq_bge,"reader sample (6,000)",kgx_tear_window_date,6000,935,195,57,351,74,420,16,17

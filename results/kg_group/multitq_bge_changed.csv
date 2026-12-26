@@ -1,0 +1,9 @@
+dataset,sample,setting,n,main lookup applicable,top-15 list changed,top-1 fact changed,changed after_first,changed before_after,changed before_last,changed equal,changed equal_multi,changed first_last
+multitq_bge,all questions,kg_hardwindow_date,54584,16864,16156,16129,6007,4167,5982,0,0,0
+multitq_bge,all questions,kg_tear_window_date,54584,16864,13569,13335,4848,3870,4851,0,0,0
+multitq_bge,all questions,kgp_hardwindow_date,54584,16864,18917,18881,6007,4167,5982,0,2761,0
+multitq_bge,all questions,kgp_tear_window_date,54584,16864,15002,14345,4848,3870,4851,0,1433,0
+multitq_bge,"reader sample (6,000)",kg_hardwindow_date,6000,2399,2306,2304,953,390,963,0,0,0
+multitq_bge,"reader sample (6,000)",kg_tear_window_date,6000,2399,1938,1911,770,369,799,0,0,0
+multitq_bge,"reader sample (6,000)",kgp_hardwindow_date,6000,2399,3174,3168,953,390,963,0,868,0
+multitq_bge,"reader sample (6,000)",kgp_tear_window_date,6000,2399,2392,2240,770,369,799,0,454,0

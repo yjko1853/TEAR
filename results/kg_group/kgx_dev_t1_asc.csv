@@ -1,0 +1,10 @@
+candidate,qtype,answer_type,n,changed_top1,kgp_hits,new_hits,gains,losses,hit1_kgp,hit1_new
+T1 ties by fact id asc,after_first,entity,1000,36,789,815,28,2,0.789,0.815
+T1 ties by fact id asc,before_after,entity,1000,10,772,772,0,0,0.772,0.772
+T1 ties by fact id asc,before_last,entity,1000,50,808,776,0,32,0.808,0.776
+T1 ties by fact id asc,equal,entity,1000,0,796,796,0,0,0.796,0.796
+T1 ties by fact id asc,equal,time,600,0,537,537,0,0,0.895,0.895
+T1 ties by fact id asc,equal_multi,entity,600,0,437,437,0,0,0.7283333333333334,0.7283333333333334
+T1 ties by fact id asc,first_last,entity,432,0,218,218,0,0,0.5046296296296297,0.5046296296296297
+T1 ties by fact id asc,first_last,time,1568,0,1357,1357,0,0,0.8654336734693877,0.8654336734693877
+T1 ties by fact id asc,ALL,,7200,96,5714,5708,28,34,0.7936111111111112,0.7927777777777778

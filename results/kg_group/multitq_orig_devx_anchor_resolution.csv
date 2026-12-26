@@ -1,0 +1,8 @@
+qtype,anchor_type,n_qtype,n_anchored,resolved,by_mention,n_with_timer4_date,resolved_with_timer4_date,agree_day,agree_month,agree_year,status_resolved,status_no_anchor_entity,status_anchor_is_topic,status_no_topic
+after_first,after,1000,992,0.9899193548387096,0.8258655804480651,0,0,,,,982,10,0,0
+before_after,after,1000,197,0.9441624365482234,0.8333333333333334,0,0,,,,186,11,0,0
+before_after,before,1000,215,0.9813953488372092,0.8625592417061612,0,0,,,,211,4,0,0
+before_last,before,1000,998,0.9979959919839679,0.8504016064257028,0,0,,,,996,2,0,0
+equal_multi,day,600,79,1.0,0.8354430379746836,0,0,,,,79,0,0,0
+equal_multi,month,600,204,1.0,0.8676470588235294,0,0,,,,204,0,0,0
+equal_multi,year,600,67,0.9850746268656716,0.9090909090909091,0,0,,,,66,1,0,0

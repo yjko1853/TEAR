@@ -1,0 +1,16 @@
+{
+ "minilm": {
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "K": 100,
+  "pairs_per_question": 124.4793895647076,
+  "s_per_question": 0.136,
+  "truncated_pairs": 0
+ },
+ "bge": {
+  "model": "BAAI/bge-reranker-base",
+  "K": 50,
+  "pairs_per_question": 63.84160193463286,
+  "s_per_question": 0.405,
+  "truncated_pairs": 0
+ }
+}

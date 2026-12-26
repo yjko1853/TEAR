@@ -1,0 +1,25 @@
+{
+ "questions": 54584,
+ "topic_resolved": 54583,
+ "fallback_unresolved_topic": 1,
+ "fallback_quids": [
+  "3027645"
+ ],
+ "unique_topics": 1733,
+ "subgraph_size_mean": 16316.366506055,
+ "subgraph_size_median": 5334.0,
+ "subgraph_size_max": 52890,
+ "subgraph_lt30": 2314,
+ "subgraph_lt15": 1302,
+ "padded_questions": 2314,
+ "no_valid_fact": 16,
+ "with_window": 37368,
+ "chrono_cue": 24158,
+ "chrono_cue_first": 12102,
+ "chrono_cue_last": 12056,
+ "chrono_sorted_fewer_than_30": 1435,
+ "chrono_sorted_none": 2,
+ "top1_differs_between_B1_settings": 22328,
+ "seconds_checks": 17.8,
+ "seconds_total": 68.3
+}

@@ -1,0 +1,53 @@
+dataset,setting,group,n,llmfree_hit1
+multitq_para,tear_window_date,all,600,0.16333333333333333
+multitq_para,tear_window_date,after_first,200,0.16
+multitq_para,tear_window_date,before_last,200,0.15
+multitq_para,tear_window_date,equal_multi,200,0.18
+multitq_para,tear_window_date,after_first / entity,200,0.16
+multitq_para,tear_window_date,before_last / entity,200,0.15
+multitq_para,tear_window_date,equal_multi / entity,200,0.18
+multitq_para,tear_window_date,Multiple,600,0.16333333333333333
+multitq_para,tear_window_date,entity,600,0.16333333333333333
+multitq_para,tear_window_date,list differs from kgp (kgx),46,0.0
+multitq_para,tear_window_date,valid paraphrases,439,0.1845102505694761
+multitq_para,tear_window_date,"valid, anchor phrase found",387,0.20930232558139536
+multitq_para,tear_window_date,"valid, no anchor phrase",52,0.0
+multitq_para,kgp_tear_window_date,all,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,after_first,200,0.51
+multitq_para,kgp_tear_window_date,before_last,200,0.535
+multitq_para,kgp_tear_window_date,equal_multi,200,0.46
+multitq_para,kgp_tear_window_date,after_first / entity,200,0.51
+multitq_para,kgp_tear_window_date,before_last / entity,200,0.535
+multitq_para,kgp_tear_window_date,equal_multi / entity,200,0.46
+multitq_para,kgp_tear_window_date,Multiple,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,entity,600,0.5016666666666667
+multitq_para,kgp_tear_window_date,list differs from kgp (kgx),46,0.043478260869565216
+multitq_para,kgp_tear_window_date,valid paraphrases,439,0.5785876993166287
+multitq_para,kgp_tear_window_date,"valid, anchor phrase found",387,0.6563307493540051
+multitq_para,kgp_tear_window_date,"valid, no anchor phrase",52,0.0
+multitq_para,kgx0_tear_window_date,all,600,0.5033333333333333
+multitq_para,kgx0_tear_window_date,after_first,200,0.515
+multitq_para,kgx0_tear_window_date,before_last,200,0.535
+multitq_para,kgx0_tear_window_date,equal_multi,200,0.46
+multitq_para,kgx0_tear_window_date,after_first / entity,200,0.515
+multitq_para,kgx0_tear_window_date,before_last / entity,200,0.535
+multitq_para,kgx0_tear_window_date,equal_multi / entity,200,0.46
+multitq_para,kgx0_tear_window_date,Multiple,600,0.5033333333333333
+multitq_para,kgx0_tear_window_date,entity,600,0.5033333333333333
+multitq_para,kgx0_tear_window_date,list differs from kgp (kgx),46,0.06521739130434782
+multitq_para,kgx0_tear_window_date,valid paraphrases,439,0.5808656036446469
+multitq_para,kgx0_tear_window_date,"valid, anchor phrase found",387,0.6563307493540051
+multitq_para,kgx0_tear_window_date,"valid, no anchor phrase",52,0.019230769230769232
+multitq_para,kgx_tear_window_date,all,600,0.53
+multitq_para,kgx_tear_window_date,after_first,200,0.535
+multitq_para,kgx_tear_window_date,before_last,200,0.595
+multitq_para,kgx_tear_window_date,equal_multi,200,0.46
+multitq_para,kgx_tear_window_date,after_first / entity,200,0.535
+multitq_para,kgx_tear_window_date,before_last / entity,200,0.595
+multitq_para,kgx_tear_window_date,equal_multi / entity,200,0.46
+multitq_para,kgx_tear_window_date,Multiple,600,0.53
+multitq_para,kgx_tear_window_date,entity,600,0.53
+multitq_para,kgx_tear_window_date,list differs from kgp (kgx),46,0.41304347826086957
+multitq_para,kgx_tear_window_date,valid paraphrases,439,0.6150341685649203
+multitq_para,kgx_tear_window_date,"valid, anchor phrase found",387,0.6950904392764858
+multitq_para,kgx_tear_window_date,"valid, no anchor phrase",52,0.019230769230769232

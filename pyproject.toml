@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tear-tkgqa"
-version = "2.0.0"
+version = "2.2.0"
 description = "TEAR: training-free temporal-constraint and answer-type aware reranking for temporal KGQA"
 readme = "README.md"
 license = {text = "MIT"}

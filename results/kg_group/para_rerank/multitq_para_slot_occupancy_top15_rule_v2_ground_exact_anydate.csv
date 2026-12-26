@@ -1,0 +1,9 @@
+reranker,qtype,n,topic_in_answer_slot_share_top15,questions_with_any_in_top15
+hardwindow_date,after_first,200,0.524,0.94
+hardwindow_date,before_last,200,0.49,0.9
+hardwindow_date,equal_multi,200,0.4383333333333333,0.895
+hardwindow_date,ALL,600,0.48411111111111116,0.9116666666666666
+tear_window_date,after_first,200,0.07800000000000001,0.33
+tear_window_date,before_last,200,0.041999999999999996,0.21
+tear_window_date,equal_multi,200,0.13566666666666666,0.56
+tear_window_date,ALL,600,0.08522222222222223,0.36666666666666664

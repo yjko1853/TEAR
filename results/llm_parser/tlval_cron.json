@@ -1,0 +1,602 @@
+[
+ {
+  "key": "352",
+  "question": "When did Benoît Melançon end award received Acfas Andre-Laurendeau Award?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "37779",
+  "question": "Who George Finch Member of the 24th Parliament of the United Kingdom, before Mike Quigley position held United States representative, before Micky Holmes member of sports team, Northampton Town F.C.?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "12402",
+  "question": "Before Franco Cacciatori member of sports team A.C. Perugia Calcio, which organisation is member of sports team by Ray Barlow?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "2644",
+  "question": "At what time did Pichichi Trophy finish winner Juanito?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "6208",
+  "question": "When did John Morris, Baron Morris of Aberavon end position held Member of the 51st Parliament of the United Kingdom?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "4801",
+  "question": "Who nominated for Broadcast Film Critics Association Award for Best Supporting Actress from 2005-01-01 to 2005-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "36588",
+  "question": "Baurzhan Momyshuly award received which organisation, 16436 days before Ian Ormondroyd member of sports team Oldham Athletic A.F.C., 25933 days before Andy Haworth member of sports team Rochdale A.F.C.?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "29548",
+  "question": "Lee Nogan member of sports team which organisation, after Garmisch-Partenkirchen country West Germany, after Mariano Ruiz-Funes academic degree Doctor of Science?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "4276",
+  "question": "At what time did Filmfare Award for Best Dialogue finish winner Akhtar-Ul-Iman?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "33138",
+  "question": "Louis XIV of France spouse which organisation, before Screen Actors Guild Award for Outstanding Performance by an Ensemble in a Drama Series winner Jon Hamm, before Navjot Singh Sidhu member of political party Bharatiya Janata Party?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "23647",
+  "question": "Who member of sports team Club Atlético River Plate 366 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tp', 'code': 'tp-26', 'semantic': 'after'} How to Survive a Plague nominated for Academy Award for Best Documentary Feature?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "5830",
+  "question": "At what time did Peter Waterhouse finish award received City of Vienna Literature Prize?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "1844",
+  "question": "Which organisation is academic degree by Gilles Chagnon from 1997-01-01 to 1997-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "28092",
+  "question": "Vladimir Zjablikov member of sports team which organisation, before Gareth Whalley member of sports team Swindon Town F.C., before Daniel Spagnou position held deputy?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "18467",
+  "question": "2922 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Vladimir Kurennoy position held People's Deputy of Ukraine, in which organisation, Vladimir Kurennoy position held?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "15762",
+  "question": "Who award received Calder Memorial Trophy {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tp', 'code': 'tp-26', 'semantic': 'after'} Marisa Tomei nominated for Broadcast Film Critics Association Award for Best Supporting Actress?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "25794",
+  "question": "John L. Hennessy award received which organisation, 23376 days after Cliff Mansley member of sports team Leyton Orient F.C., 45290 days after Tom Hutchinson member of sports team Darlington F.C.?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "7441",
+  "question": "Who position held President of Uruguay from 1839-01-01 to 1843-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "18965",
+  "question": "Who/Which Organisation position held member of the German Bundestag before Jürgen Ehlers award received Max Planck Medal?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "29990",
+  "question": "Kyoshi Takahama award received which organisation, 18262 days before Jo Tessem member of sports team Millwall F.C., 3287 days after Alexander Rodimtsev award received Hero of the Soviet Union?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "16",
+  "question": "When did Hanna Walz end position held member of the European Parliament?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "14341",
+  "question": "André Capron award received which ORGANISATION after Karl Kanka position held member of the German Bundestag?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "3136",
+  "question": "At what time did The Sacrifice finish award received Cannes Film Festival Grand Prix?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "41601",
+  "question": "Who I Was a Communist for the FBI Academy Award for Best Documentary Feature, before Carlo Crippa member of sports team Como 1907, before Paddy Tipping position held, Member of the 54th Parliament of the United Kingdom?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "8786",
+  "question": "Gilbert Cesbron nominated for which organisation from 1965-01-01 to 1965-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "16138",
+  "question": "{'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Giuseppe Iachini member of sports team Como 1907, who award received Order of the Patriotic War 1st class?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "32914",
+  "question": "Philip Hammond position held which organisation, after Copley Medal winner Jacques Charles François Sturm, after Randy Neugebauer position held United States representative?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "38928",
+  "question": "Colin Lee member of sports team which organisation, before Stockard Channing nominated for Tony Award for Best Actress in a Play, after Howard Matthews member of sports team Port Vale F.C.?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "30360",
+  "question": "German submarine U-73 commanded by which organisation, before National Board of Review Award for Best Actor winner Peter O'Toole, before Edmond Jabès significant event funeral?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "22863",
+  "question": "Which organisation is award receiveded by Siegfried Lenz before Marco Maciel member of political party Democrats?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "8486",
+  "question": "Henrik Bakhchinyan employer which organisation from 1976-01-01 to 1980-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "4312",
+  "question": "When did Basil Lanneau Gildersleeve end position held President of the Society for Classical Studies?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "39444",
+  "question": "Guido Reni work location which organisation, 135505 days before Mauro Della Martira member of sports team ACF Fiorentina, 116877 days before Sir Austin Hudson, 1st Baronet position held Member of the 32nd Parliament of the United Kingdom?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "6788",
+  "question": "Which organisation is position held by Julian C. Dixon from 1972-01-01 to 1978-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "26586",
+  "question": "Mario Varglien member of sports team which organisation, 3287 days before Nikifor Kalchenko award received Order of Bogdan Khmelnitsky, 1st class, 9131 days before Barry Hawkes member of sports team Darlington F.C.?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "1369",
+  "question": "German Democratic Republic is country of citizenship by who from 1985-01-01 to 1990-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "8265",
+  "question": "At what time did Philip Currie, 1st Baron Currie start position held ambassador of the United Kingdom to Italy?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "10909",
+  "question": "Who position held member of the Cortes franquistas from 1967-01-01 to 1971-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "15669",
+  "question": "Who owned by Charles II of England 109572 days {'relation': 'X < Y', 'description': 'X is before Y', 'category': 'tr&tp', 'code': 'trtp-19', 'semantic': 'before'} Yuri Aleksanyan academic degree Doctor of Sciences in Medicine?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "36179",
+  "question": "Who Miriam Roth Bialik Prize, 4383 days after John le Carré award received Helmerich Award, 1461 days before Adriana Barraza nominated for, Academy Award for Best Supporting Actress?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "1012",
+  "question": "At what time did Noor Inayat Khan finish award received George Cross?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "5239",
+  "question": "Maya Lin is winner by who from 2007-01-01 to 2007-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "31590",
+  "question": "Johann Sebastian Bach work location which organisation, before 1920 Summer Olympics significant event occurrence, before John Parsons position held Member of the South Australian House of Assembly?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "25423",
+  "question": "Who/Which Organisation member of sports team Watford F.C. earlier than Eddie Redmayne award received BAFTA Award for Best Actor in a Leading Role?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "31046",
+  "question": "Charles Barrie, 1st Baron Abertay position held which organisation, before Ralph Rayner position held Member of the 39th Parliament of the United Kingdom, after Karl Erich Hupka doctoral advisor Max Planck?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "13713",
+  "question": "Before John B. Larson position held United States representative, which organisation is award received by Red Hot Chili Peppers?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "21932",
+  "question": "63552 days {'relation': 'X < Y', 'description': 'X precedes Y', 'category': 'tr', 'code': 'tr-1', 'semantic': 'before'} Kevin Brady position held United States representative, in which organisation, Dudley Ryder, 2nd Earl of Harrowby position held?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "9229",
+  "question": "Soviet Union is country by who from 1922-01-01 to 1991-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "23859",
+  "question": "Before 2009 Skate America significant event occurrence, which organisation is award received by André Capron?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "25045",
+  "question": "Which organisation is position helded by Sir Joseph Nall, 1st Baronet after George Windsor-Clive position held Member of the 21st Parliament of the United Kingdom?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "18646",
+  "question": "{'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tp&tr', 'code': 'tptr-18', 'semantic': 'after'} Séamus Coleman member of sports team Everton F.C., who chairperson Jürgen Echternach?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "7977",
+  "question": "At what time did Jason Rowbotham start member of sports team Plymouth Argyle F.C.?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "39924",
+  "question": "Mel Rees member of sports team which organisation, 6574 days after National Board of Review Award for Best Actor winner Peter O'Toole, 1096 days after Wolf Lepenies award received Gay-Lussac-Humboldt-Prize?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "15495",
+  "question": "12784 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Kristiina Ojuland position held member of the European Parliament, in which organisation, Kristiina Ojuland position held?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "14712",
+  "question": "Who position held United States representative, at the same time Jeff Whitley member of sports team Sunderland A.F.C.?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "30670",
+  "question": "Pichichi Trophy winner which organisation, 8766 days before Søren Sveistrup award received Danish Dramatics' Honorary Award, 10593 days before Andy Haworth member of sports team Rochdale A.F.C.?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "602",
+  "question": "Which organisation is position held by Augustine of Canterbury from 597-01-01 to 604-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "4995",
+  "question": "At what time did Suzanne Ploux start position held member of the French National Assembly?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "16564",
+  "question": "Who/Which Organisation employer Michigan State University in advance of Danny Philliskirk member of sports team Oldham Athletic A.F.C.?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "29434",
+  "question": "Leena Krohn award received which organisation, 18628 days after William Mainwaring position held Member of the 36th Parliament of the United Kingdom, 2191 days before Luc Besson spouse Maïwenn?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "8407",
+  "question": "Andy Serkis is winner by who from 2003-01-01 to 2003-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "28619",
+  "question": "Who Giovanni Messe lieutenant, before Ruud Gullit member of sports team A.C. Milan, before Gore Vidal award received, National Book Award for Nonfiction?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "17477",
+  "question": "Who member of sports team Spain national football team 3287 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Steven Soderbergh award received Satellite Award for Best Director?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "819",
+  "question": "When did Robinho member of sports team Manchester City F.C. start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "31572",
+  "question": "Raymond Davis Jr. award received which organisation, 51499 days after George Robinson, 1st Marquess of Ripon position held Member of the 16th Parliament of the United Kingdom, 48943 days after Boyle Finniss position held Member of the South Australian House of Assembly?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "7849",
+  "question": "Who award received Order of Saint Anna, 1st class from 1821-01-01 to 1821-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "22766",
+  "question": "Who commander of 31st U-boat Flotilla at the same time Tamar Shahnazaryan employer Yerevan Opera Theater?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "8180",
+  "question": "Paul Uhlenhuth award received which organisation from 1937-01-01 to 1937-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "2846",
+  "question": "Which organisation is member of sports team by Septimus Atterbury from 1903-01-01 to 1907-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "39653",
+  "question": "Who Veronica Palm member of the Riksdag, after Isaac Johnson position held Governor of Louisiana, after Bernd Schuster member of sports team, Germany national under-21 football team?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "1551",
+  "question": "When did Montreal Canadiens award received Prince of Wales Trophy start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "35193",
+  "question": "Who Kevin Brady United States representative, after Norman Winn member of sports team Bradford City A.F.C., after Twenty-five Year Award winner, Maya Lin?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "30413",
+  "question": "Who Otto Ruff Nobel Prize in Chemistry, 2922 days before Viktor Schütze military casualty classification prisoner of war, 731 days after Sir Joseph Nall, 1st Baronet position held, Member of the 36th Parliament of the United Kingdom?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "9610",
+  "question": "At what time did Colin Waldron finish member of sports team Sunderland A.F.C.?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "25265",
+  "question": "Which organisation is significant evented by AchE Inhibitor and Insulin after Hartmut Nassauer position held member of the European Parliament?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "28594",
+  "question": "Dean Edwards member of sports team which organisation, 18262 days after German submarine U-73 commanded by Helmut Rosenbaum, 8035 days after Burnaby Drayson position held Member of the 44th Parliament of the United Kingdom?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "21540",
+  "question": "Before David Stockdale member of sports team Brighton & Hove Albion F.C., which organisation is member of sports team by Chris Eagles?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "21815",
+  "question": "Before Markus Söder employer Bayerischer Rundfunk, which organisation is position held by Sir Arthur Markham, 1st Baronet?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "21708",
+  "question": "In the midst of Cyril Svoboda position held Member of the Chamber of Deputies of the Parliament of the Czech Republic, who position held member of the French National Assembly?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "11942",
+  "question": "Gianluca Lamacchi member of sports team which organisation from 2003-01-01 to 2003-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "26570",
+  "question": "Angela Merkel award received which organisation, 20819 days after I Was a Communist for the FBI nominated for Academy Award for Best Documentary Feature, during Ashkan Dejagah member of sports team Germany national under-21 football team?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "4269",
+  "question": "At what time did Alcide De Gasperi start position held minister of Foreign Affairs of the Kingdom of Italy?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "14065",
+  "question": "8401 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Debbie Stabenow position held United States senator, in which organisation, Debbie Stabenow position held?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "15401",
+  "question": "36891 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} Peter Robinson position held Member of the 54th Parliament of the United Kingdom, in which organisation, Peter Robinson position held?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "1783",
+  "question": "New York City is work location by who from 1850-01-01 to 1863-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "19144",
+  "question": "At the same time Erik Durm start member of sports team Germany national under-21 football team, in which organisation Eric Smaling starts position held",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "12270",
+  "question": "{'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tp', 'code': 'tp-26', 'semantic': 'after'} Angela Merkel award received Honorary doctor of the Leipzig University, who award received Aniara Award?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "14705",
+  "question": "Who member of sports team Blackburn Rovers F.C. {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Mel Rees member of sports team Watford F.C.?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "7867",
+  "question": "England national football team is member of sports team by who from 1908-01-01 to 1908-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "35661",
+  "question": "Who Richard Baker United States representative, 1096 days before Benoît Melançon award received Acfas Andre-Laurendeau Award, during Max Martin award received, Golden Raspberry Award for Worst Original Song?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "7028",
+  "question": "Raimondo Marino member of sports team which organisation from 1980-01-01 to 1980-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "27669",
+  "question": "Who Mary Jean Harrold Fellow of the Association for Computing Machinery, 12784 days after Suzanne Ploux position held member of the French National Assembly, 14245 days after Walter Elliot position held, Member of the 42nd Parliament of the United Kingdom?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "6805",
+  "question": "Royal Medal is award received by who from 2017-01-01 to 2017-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "24878",
+  "question": "Who position held United States representative 69032 days {'relation': 'X > Y', 'description': 'X is after Y', 'category': 'tr&tp', 'code': 'trtp-23', 'semantic': 'after'} William Hyde Wollaston position held president of the Royal Society?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "2348",
+  "question": "Galina Voronina on focus list of Wikimedia project which organisation from 2018-01-01 to 2018-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "37643",
+  "question": "Who Filmfare Award for Best Performance in a Comic Role Asrani, before Anna Balletbò i Puig position held Member of the Congress of Deputies of Spain, before John L. Hennessy award received, Turing Award?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "9811",
+  "question": "Who nominated for BBC Sports Personality of the Year Award from 1990-01-01 to 1990-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "27623",
+  "question": "Who Christian Schad Italy, 29951 days before Bodo Ramelow position held member of the German Bundestag, 30681 days before Philip Hammond position held, Shadow Chief Secretary to the Treasury?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "40108",
+  "question": "Boyle Finniss position held which organisation, 52961 days before Jon Porter position held United States representative, 40542 days before Daniel Taradash award received Valentine Davies Award?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "5173",
+  "question": "Who award received Knight of the Legion of Honour from 2009-01-01 to 2009-01-01?",
+  "answer_type": "subject",
+  "level": "simple"
+ }
+]

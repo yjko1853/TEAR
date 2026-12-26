@@ -1,0 +1,13 @@
+base,variant,group,n,base_hit1,variant_hit1,diff,ci_lo,ci_hi,mcnemar_p,gained,lost
+kgx0_tear_window_date,kgx0_tear_window_date_dr,all,600,0.5033333333333333,0.505,0.0016666666666666668,0.0,0.005,1.0,1,0
+kgx0_tear_window_date,kgx0_tear_window_date_dr,time,0,,,,,,1.0,0,0
+kgx0_tear_window_date,kgx0_tear_window_date_dr,entity,600,0.5033333333333333,0.505,0.0016666666666666668,0.0,0.005,1.0,1,0
+tear_window_date,tear_window_date_dr,all,600,0.16333333333333333,0.18166666666666667,0.018333333333333333,0.005,0.03166666666666667,0.01529337103019895,14,3
+tear_window_date,tear_window_date_dr,time,0,,,,,,1.0,0,0
+tear_window_date,tear_window_date_dr,entity,600,0.16333333333333333,0.18166666666666667,0.018333333333333333,0.005,0.03166666666666667,0.01529337103019895,14,3
+kgx_tear_window_date,kgx_tear_window_date_dr,all,600,0.53,0.5316666666666666,0.0016666666666666668,0.0,0.005,1.0,1,0
+kgx_tear_window_date,kgx_tear_window_date_dr,time,0,,,,,,1.0,0,0
+kgx_tear_window_date,kgx_tear_window_date_dr,entity,600,0.53,0.5316666666666666,0.0016666666666666668,0.0,0.005,1.0,1,0
+kgx0_tear_window_date,kgx_tear_window_date_dr,all,600,0.5033333333333333,0.5316666666666666,0.028333333333333332,0.015,0.041666666666666664,0.00010421194515808898,17,0
+kgx0_tear_window_date,kgx_tear_window_date_dr,time,0,,,,,,1.0,0,0
+kgx0_tear_window_date,kgx_tear_window_date_dr,entity,600,0.5033333333333333,0.5316666666666666,0.028333333333333332,0.015,0.041666666666666664,0.00010421194515808898,17,0

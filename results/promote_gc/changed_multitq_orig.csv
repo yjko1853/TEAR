@@ -1,0 +1,13 @@
+dataset,sample,setting,against,n,top-15 list differs,top-15 set differs,first fact differs,differs: after_first,differs: before_after,differs: before_last,differs: equal,differs: equal_multi,differs: first_last
+multitq_orig,all questions,tear_window_promote_date,tear_window_date,54584,24048,23827,8494,6222,3,6209,1,1155,10458
+multitq_orig,all questions,kgp_tear_window_promote_date,kgp_tear_window_date,54584,24040,23833,1120,6218,3,6206,1,1154,10458
+multitq_orig,all questions,kgx0_tear_window_promote_date,kgx0_tear_window_date,54584,24039,23832,1028,6218,3,6206,1,1154,10457
+multitq_orig,all questions,kgx0_tear_window_promote_date,kgx0_hardwindow_date,54584,34375,30584,4101,6160,4628,6125,4668,2809,9985
+multitq_orig,"reader sample (6,000)",tear_window_promote_date,tear_window_date,6000,3353,3328,1360,994,0,992,0,368,999
+multitq_orig,"reader sample (6,000)",kgp_tear_window_promote_date,kgp_tear_window_date,6000,3352,3329,171,993,0,992,0,368,999
+multitq_orig,"reader sample (6,000)",kgx0_tear_window_promote_date,kgx0_tear_window_date,6000,3352,3329,166,993,0,992,0,368,999
+multitq_orig,"reader sample (6,000)",kgx0_tear_window_promote_date,kgx0_hardwindow_date,6000,4469,4075,474,989,427,975,257,862,959
+multitq_orig,"stronger-reader sample (1,200)",tear_window_promote_date,tear_window_date,1200,663,659,284,199,0,200,0,65,199
+multitq_orig,"stronger-reader sample (1,200)",kgp_tear_window_promote_date,kgp_tear_window_date,1200,663,659,43,199,0,200,0,65,199
+multitq_orig,"stronger-reader sample (1,200)",kgx0_tear_window_promote_date,kgx0_tear_window_date,1200,663,659,41,199,0,200,0,65,199
+multitq_orig,"stronger-reader sample (1,200)",kgx0_tear_window_promote_date,kgx0_hardwindow_date,1200,889,829,105,198,79,193,54,171,194

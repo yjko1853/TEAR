@@ -1,0 +1,14 @@
+[
+ {
+  "quid": "3017879",
+  "prefix_tokens": 46,
+  "max_abs_diff": 0.09375,
+  "same_order": false
+ },
+ {
+  "quid": "3033905",
+  "prefix_tokens": 48,
+  "max_abs_diff": 0.0625,
+  "same_order": true
+ }
+]

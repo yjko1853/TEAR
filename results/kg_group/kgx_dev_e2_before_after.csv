@@ -1,0 +1,10 @@
+candidate,qtype,answer_type,n,changed_top1,kgp_hits,new_hits,gains,losses,hit1_kgp,hit1_new
+E2 explicit before / after date,after_first,entity,1000,0,789,789,0,0,0.789,0.789
+E2 explicit before / after date,before_after,entity,1000,30,772,790,19,1,0.772,0.79
+E2 explicit before / after date,before_last,entity,1000,0,808,808,0,0,0.808,0.808
+E2 explicit before / after date,equal,entity,1000,0,796,796,0,0,0.796,0.796
+E2 explicit before / after date,equal,time,600,0,537,537,0,0,0.895,0.895
+E2 explicit before / after date,equal_multi,entity,600,0,437,437,0,0,0.7283333333333334,0.7283333333333334
+E2 explicit before / after date,first_last,entity,432,0,218,218,0,0,0.5046296296296297,0.5046296296296297
+E2 explicit before / after date,first_last,time,1568,0,1357,1357,0,0,0.8654336734693877,0.8654336734693877
+E2 explicit before / after date,ALL,,7200,30,5714,5732,19,1,0.7936111111111112,0.7961111111111111

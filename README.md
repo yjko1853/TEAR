@@ -1,7 +1,8 @@
-# TEAR: training-free temporal-constraint and answer-type aware reranking for temporal KGQA
+# TEAR: training-free temporal-constraint execution and answer-slot-aware reranking for temporal KGQA
 
-TEAR reranks the facts that a retriever returns for a temporal question before an LLM reads them. It needs no
-training and no API; every rule reads the question text and the knowledge graph:
+TEAR executes the temporal constraints of a question on the knowledge graph and reranks the facts that a retriever
+returns, before an LLM (if any) answers from them. It needs no training and no API; hand-written rules parse the
+question, two KG lookups execute a fully specified constraint, and penalties order the retrieved facts:
 
 - **ATC (answer-slot penalty).** The question's answer slot (subject, object or timestamp) and its topic entity are
   predicted from the question grammar (`tear/labeling/rules.py`). Facts whose answer slot holds the topic entity
@@ -13,7 +14,19 @@ training and no API; every rule reads the question text and the knowledge graph:
   to visit Iraq?') are resolved in the KG: the anchor event's date becomes the reference date
   (`tear/labeling/anchor.py`; interval-valued graphs: `tear/labeling/interval_anchor.py`).
 - **Window.** `tear_window` adds a before/after (and, with `--equal_window`, same day/month/year) window for every
-  dated or grounded question.
+  dated or grounded question; the `_date` lists also read a period the question states after 'in' / 'on'
+  (`tear.temporal.explicit_period`).
+- **GC (group completion).** For a grounded anchor, a stated period or an explicit before/after date, the facts of the
+  answer group are taken from the KG itself rather than from the dense pool and placed at the head of the list
+  (`tear/rerank/kgexec.py`, `kgx.py`; the date supplement with the relation cues of DR in `kgxc.py`).
+- **DR (direction and relation cues).** For a date answer, facts that hold the question's two entities in reversed
+  roles are down-weighted (`score x lambda3`); for every question with an event word (visit, criticism, negotiation, ...),
+  facts whose relation does not fit it are down-weighted (`score x lambda4`; `tear/rerank/dirrel.py`,
+  lambda3 = lambda4 = 0.8).
+
+The final method of the paper, TEAR+GC+DR, is the list `kgxc_tear_window_date_dr` (tag
+`rule_v2_ground_exact_anydate`); `kgx0_tear_window_date_dr` is the same list with DR in the pool only, and
+`kgx0_tear_window_date` is TEAR+GC.
 
 All rerankers, including the baselines, operate on the same top-1000 candidate pool of an off-the-shelf retriever,
 so differences between them are not confounded by retrieval. The paper evaluates on MultiTQ, TimelineKGQA
@@ -38,12 +51,13 @@ tear/                       library (lower layers never import higher ones)
   labeling/                 rules.py (answer-slot + topic rules), ner.py (original NER port), oracle.py (diagnostic),
                             anchor.py (event-anchored constraints: reference date looked up in the KG),
                             interval_anchor.py (the same for interval facts), granularity.py (answer unit)
-  rerank/                   atc.py, tr.py, baselines.py, features.py, core.py (reranker registry)
+  rerank/                   atc.py, tr.py, baselines.py, features.py, core.py (reranker registry), kgexec.py and kgx.py
+                            (group completion), kgxc.py (relation cues in the date supplement), dirrel.py (DR)
   reader/                   prompt.py (reader prompts), parse.py, mlx_reader.py (local LLM reader)
   evaluation/               coverage.py (coverage@k, gold recall), hits.py (Hit@1), significance.py
   analysis/                 motivation.py, runs.py (per-question metrics of a run), qgen_fidelity.py
   reporting.py              results/results.md builder
-scripts/                    command-line stages 01-26 (table below)
+scripts/                    command-line stages 01-73 (tables below)
 logs/*.sh                   driver scripts that ran the stages for the paper; logs/timing.csv (wall-clock times);
                             logs/timeline_prompt_choice.json (TimelineKGQA prompt choice); the reader logs cited
                             for cost (qwen_ground_run.log, qwen_ground_dedup_run.log, timeline_reader.log)
@@ -89,8 +103,36 @@ external/   cache/          third-party data clones and generated intermediate f
 | `29_second_reader_report.py` | second reader next to the 7B reader on the same 1,000 questions (pre-registered; Qwen2.5-14B registered, Llama-3.1-8B-Instruct fallback at 48 and 256 tokens; `--label`, `--out_name`) |
 | `30_tear_on_timer4_lists.py` | the rules applied to the released top-15 lists of TimeR4's fine-tuned retriever (LLM-free) |
 
+Extensions after v2.1 (each script's docstring names its registration note in `results/prereg_*.md`; scripts marked
+post hoc were written after the result they extend was known):
+
+| scripts | stage |
+|---|---|
+| `31`-`33` | stated period ('in 2014', 'on 22 February 2010'): dev design, LLM-free and reader reports (`prereg_date_window.md`) |
+| `34_kg_group_*`-`38_kg_group_*` | group completion, first stage (KG lookup of grounded anchors): dev sample, dev design, test lists and paired tests, report, residual errors (`prereg_kg_group.md`) |
+| `39_kgx_*`-`42_kgx_*` | group completion, follow-up rules (`kgx`, `kgx0`): wider dev sample, dev design, test lists, report (`prereg_kgx.md`) |
+| `34_temp_r1_*`-`38_temp_r1_*`, `41_temp_r1_*`, `42_temp_r1_*` | TEAR inserted into Temp-R1's search calls: corpus encoding, retrieval server, agent loop on MLX, report, checkpoint conversion, two post hoc diagnostics (`prereg_plugin_strong_system.md`) |
+| `39_stronger_reader_*`, `40_stronger_reader_*`, `43`-`45` | 14B reader on 1,200 questions; token budget and post hoc checks; the stated-period lists and TimeR4's released predictions (`prereg_stronger_reader{,_date}.md`) |
+| `46`-`48` | readers on the group-completion lists (`prereg_kg_reader.md`) |
+| `49`-`53` | TR-promote under group completion; prompt exploration on dev questions (`prereg_promote_gc_reader.md`) |
+| `54_head_prompt_reader.py` | the head prompt (`heada`) on the test questions (`prereg_head_prompt_reader.md`) |
+| `55`-`57` | DR: held-out dev sample, lists and paired tests, readers (`prereg_dirrel.md`, `prereg_dirrel_reader.md`) |
+| `58`-`60` | baselines: topic-entity subgraph, pointwise LLM reranker, cross-encoders (`prereg_review_baselines.md`, `prereg_review3_ce_quant.md`) |
+| `61_reader_8bit.py` | the 7B reader with 8-bit weights (`prereg_review3_ce_quant.md`) |
+| `62_sensitivity_review4.py` | sensitivity to the remaining fixed parameters (`prereg_review4_sensitivity.md`) |
+| `63_second_judge.py` | second meaning judge for the paraphrases (`prereg_review5_second_judge.md`) |
+| `64_timequestions.py` | TimeQuestions with TimeR4's KG release (`prereg_timeq.md`) |
+| `65`, `65b`-`65d` | leave-one-out, scope, group-completion branches, two baselines, answer-slot rule use (post hoc) |
+| `66_llm_parser.py`, `67_llm_parser_diag.py` | the rule parser replaced by a local LLM parser (`prereg_review9_llm_parser.md`); post hoc diagnosis |
+| `68_gc_iii_dr_dev.py`, `69_gc_cues_eval.py` | relation cues of DR in the date supplement of group completion: dev design, test lists (`prereg_gc_cues.md`) |
+| `70`-`73` | the analyses of `65`, the readers, the sensitivity and the LLM-parser test repeated on the final lists (post hoc) |
+| `74_llm_listwise_baseline.py` | listwise LLM reranker (RankGPT style, the local 7B reader, 20 facts per prompt) on the 1,200 questions of `59` (`prereg_review11_listwise.md`) |
+| `75_train_heldout.py` | the frozen final method once on 20,000 MultiTQ training questions that no design step used (`prereg_review11_train_heldout.md`) |
+| `76`-`80` | slot-blind measures for every row, grounded windows against gold answers, the reader's errors on date answers, group completion without the pool, run time per component (post hoc) |
+
 The two scripts numbered 14 are independent: `14_ground_anchors.py` is a CPU labelling stage, and
-`14_reuse_across_settings.py` is a reader utility used by the `logs/run_*` drivers.
+`14_reuse_across_settings.py` is a reader utility used by the `logs/run_*` drivers. Scripts 34 to 42 carry two
+independent series (`kg_group` / `kgx` and `temp_r1` / `stronger_reader`) that share numbers.
 
 ## Setup
 
@@ -127,7 +169,10 @@ Models are downloaded from the Hugging Face hub on first use: `sentence-transfor
 reader time) or that define the evaluation data: for the main setting (`multitq_orig`), the second retriever
 (`multitq_bge`) and ICEWS18, the reranked top-30 fact ids of every reranker (tag `rule_v2_ground_exact_anydate`),
 the rule-v2 labels, the anchor grounding output, the reader samples, the generated ICEWS18 questions and the
-paraphrase set. `artifacts/README.md` lists each file, its shape and the script that writes it.
+paraphrase set. Since v2.2 it also holds the lists of the extensions (stated period, group completion, DR and the
+final lists; `*_top30_ext.npz`), of the later baselines (`*_top30_baselines.npz`), the paraphrase lists
+(`multitq_para/`), the LLM-parser outputs and the 1,200-question sample of the 14B reader. `artifacts/README.md` lists
+each file, its shape and the script that writes it.
 
 ```bash
 .venv/bin/python -I artifacts/artifacts.py unpack     # -> cache/<ds>/..., byte-identical to the pipeline's files
@@ -196,6 +241,18 @@ $P scripts/06_llmfree_eval.py --dataset multitq_orig --tag rule_v2_ground_exact_
 | motivation, topic check, report | `scripts/09`, `scripts/25`, `scripts/10` | `results/multitq_same_sro_similarity.csv`, `results/topic_kg_check.csv`, `results/results.md` |
 | figures | `scripts/26_make_figures.py` | `figures/fig_overview.pdf`, `figures/fig_gains.pdf` and `fig_gains_values.csv` |
 | remaining paper cells | `paper/derived/*.py`, `paper/derived/llmfree_significance.sh` (run from the repository root) | `paper/derived/*.csv`, `*.txt` |
+| stated period (pre-registered) | `bash logs/run_date_window.sh`, `bash logs/run_date_window_reader.sh`, `scripts/31`-`33` | `results/date_window/`, `results/qwen_ground_date/` |
+| group completion (pre-registered) | `bash logs/build_kg_group_dev.sh`, `logs/run_kg_group.sh`, `logs/build_kgx_dev.sh`, `logs/run_kgx.sh`; `scripts/34`-`42` (`kg_group`, `kgx`) | `results/kg_group/` |
+| readers on the group-completion lists (pre-registered) | `logs/run_kg_reader*.sh`, `logs/run_promote_gc_reader.sh`, `logs/run_head_prompt_reader.sh`; `scripts/46`-`54` | `results/kg_reader/`, `results/promote_gc{,_reader}/`, `results/head_prompt_reader/` |
+| DR (pre-registered) | `bash logs/build_dirrel_devy.sh`, `logs/run_dirrel.sh`, `logs/run_dirrel_reader.sh`; `scripts/55`-`57` | `results/dirrel/`, `results/dirrel_reader/`, `results/time_err_dev/` |
+| final lists: relation cues in group completion (pre-registered) | `scripts/68_gc_iii_dr_dev.py` (dev), `scripts/69_gc_cues_eval.py <dataset>` (`multitq_orig`, `multitq_bge`, `icews18`, `multitq_para`) | `results/gc_iii_dr/`, `results/gc_cues/`, lists `kgxc_tear_window_date_dr` |
+| analyses on the final lists (post hoc) | `scripts/70_final_list_analyses.py`, `scripts/71_gc_cues_reader.py`, `scripts/72_sensitivity_final.py`, `scripts/73_llm_parser_final.py` | `results/final_lists/`, `results/gc_cues_reader/`, `results/sensitivity_final/`, `results/llm_parser/` |
+| baselines (pre-registered) | `scripts/58_entity_subgraph_baseline.py`, `scripts/59_llm_reranker_baseline.py` (`logs/run_llm_reranker.sh`), `scripts/60_cross_encoder_baseline.py` | `results/entity_subgraph/`, `results/llm_reranker/`, `results/cross_encoder/` |
+| TEAR inside Temp-R1 (pre-registered) | `logs/download_temp_r1.sh`, `logs/convert_temp_r1.sh`, `logs/run_plugin_temp_r1.sh`; `scripts/34`-`38`, `41`, `42` (`temp_r1`) | `results/plugin_strong_system/` |
+| 14B reader, 8-bit reader (pre-registered) | `logs/run_stronger_reader{,_date}.sh`, `logs/run_reader_8bit.sh`; `scripts/39`, `40`, `43`-`45` (`stronger_reader`), `scripts/61` | `results/stronger_reader{,_date}/`, `results/reader_8bit/` |
+| sensitivity, second judge, LLM parser, TimeQuestions (pre-registered) | `scripts/62`, `scripts/63`, `scripts/66` (`logs/run_llmparser_test.sh`), `scripts/64` | `results/sensitivity_review4/`, `results/paraphrase_second_judge_summary.csv`, `results/llm_parser/`, `results/timeq_*` |
+| review analyses (post hoc) | `scripts/65`, `65b`-`65d`, `67`, `76`-`80` | `results/review9/`, `results/llm_parser/`, `results/review11/` |
+| listwise LLM reranker, held-out training questions (pre-registered) | `bash logs/run_llm_listwise.sh` (`scripts/74`), `bash logs/run_train_heldout.sh` (`scripts/75`) | `results/llm_listwise/`, `results/train_heldout/` |
 
 ### Where each table's numbers come from
 
@@ -205,6 +262,11 @@ Unless stated otherwise the tag is `rule_v2_ground_exact_anydate`, `<ds>_` is `m
 | paper item | results files |
 |---|---|
 | MultiTQ data (`tab:data`) | `cache/multitq_orig/questions.json` (scripts/01); anchored counts `anchor_grounding_accuracy.csv`, `addendum_anchor_grounding.md`; samples `artifacts/multitq_orig/sample_6000.json.gz` |
+| Final method TEAR+GC+DR (`tab:main` row, `tab:gc`, `tab:leaderboard`; Supplementary Section S32) | lists `kgxc_tear_window_date_dr`: `gc_cues/<ds>_test_{llmfree,pairs,branch}.csv` (scripts/69); readers `gc_cues_reader/{summary,paired,per_question}.csv` (scripts/71); analyses `final_lists/`, `sensitivity_final/`, `llm_parser/` (scripts/70, 72, 73); registration `prereg_gc_cues.md`; derived: `gc_cues_main_row.csv`, `final_stats.csv`, `final_pairs.csv`, `final_paraphrase.csv`, `final_reader_values.csv` (re-weighted reader values) |
+| Group completion and DR (`tab:gc`, `sec:gcresults`) | `kg_group/kgx_<ds>_{llmfree,coverage}.csv`, `kg_group/kgx_report.md`, `dirrel/`, `kg_reader/`, `head_prompt_reader/`, `dirrel_reader/`; derived: `group_completion_{stats,pairs,paraphrase}.csv`, `gc_hw_*.csv`, `dirrel_{stats,pairs,paraphrase,cue_stats,dir_gold}.csv`, `dr_main_row.csv` |
+| Baselines added in review (`sec:coverage`, `tab:ext`; Supplementary Sections S25, S36) | `entity_subgraph/`, `llm_reranker/`, `cross_encoder/`, `llm_listwise/` (`summary.csv`, `paired.csv`, `by_type.csv`); `review9/` (two further baselines, MRR); `review11/gc_without_pool*.csv` (group completion on the topic subgraph); `review11/slot_blind_all_rows.csv` (coverage@1, MRR@15 of every row) |
+| Held-out training questions (`sec:gcresults`; Supplementary Section S35) | `train_heldout/{summary,pairs,gains,test_pairs,branch_descriptive}.csv`, per-question `train_heldout/*_per_question.csv`; registration `prereg_review11_train_heldout.md` |
+| Grounded windows and reader date errors (Supplementary Section S34), run time per component (Table S19) | `review11/grounding_gold_window.csv`, `review11/reader_time_errors.csv`, `review11/time_gc_dr.csv` |
 | Rerankers on MultiTQ (`tab:main`) | `<ds>_coverage_main_<tag>.csv` (k = 15), `<ds>_llmfree_hit1_<tag>.csv`, `<ds>_llmfree_significance_<tag>.csv`, `<ds>_slot_occupancy_top15_<tag>.csv`, reader `qwen_ground_final_summary.csv` / `qwen_ground_final_significance.csv`, reference row `multitq_timer4_public_top15.csv`; derived: `llmfree_significance_vs_distance_penalty_ground.csv` (difference to the distance penalty), `timer4_released_rescored_sample6000.csv` (fine-tuned TimeR4 reader row) |
 | Hard window reader (Tables 3, 4; S14, S15, S21) | `scripts/27_hardwindow_reader_report.py` -> `hardwindow_reader.md`, `hardwindow_reader_summary.csv`, `hardwindow_reader_significance.csv`; pre-registration `prereg_hardwindow_reader.md` |
 | Rules on the fine-tuned retriever's lists (Table S7) | `scripts/30_tear_on_timer4_lists.py` -> `timer4_lists_tear.md`, `timer4_lists_tear_llmfree.csv`, `timer4_lists_tear_significance.csv` |
@@ -234,8 +296,10 @@ Pre-registration notes: `results/prereg_retriever_and_granularity.md` (second re
 `results/prereg_paraphrase_robustness.md` (paraphrase robustness, with its amendments and deviation) and
 `results/prereg_hardwindow_reader.md` (reader with the hard window and anchor grounding; `scripts/27`),
 `results/prereg_tr_promote.md` (the within-group variant of TR; `scripts/28`) and `results/prereg_second_reader.md`
-(the second reader: Qwen 14B registered, the Llama-3.1-8B fallback and the 256-token deviation; `scripts/29`). Each was written before the outputs it covers existed; later changes are listed in the
-note itself.
+(the second reader: Qwen 14B registered, the Llama-3.1-8B fallback and the 256-token deviation; `scripts/29`). The
+notes of the later extensions are listed in the table of scripts above. Each was written before the outputs it covers
+existed; later changes are listed in the note itself. Some notes and result summaries of the extensions are written
+in Korean (the first author's working language); their tables and file names are self-explanatory.
 
 ### Outputs and settings
 
@@ -348,12 +412,13 @@ last -> latest representative, `lambda1 = lambda2 = 0.8`.
 
 ## Verification
 
-`pytest` (151 tests) covers the answer-slot rules (hand-judged cases; rule v2 fixes with the v1 error each
+`pytest` (193 tests) covers the answer-slot rules (hand-judged cases; rule v2 fixes with the v1 error each
 documents), the query fallback, date parsing, ATC exact vs substring, TR representatives, the TimeR4 phi, anchor and
 interval-anchor parsing, answer granularity, answer-list parsing, the significance tests, the multitq_orig variant,
 prediction reuse and paraphrase handling (synthetic fixtures), and the question generator (`tests/test_qgen.py`: date
 formats, surface forms, every answer procedure, alignment, generator rules, RE-NET loading, the frozen-file hash
-check). The tests need no data in `cache/` or `external/`.
+check), the KG lookup and its follow-up rules (`tests/test_kgexec.py`, `tests/test_kgx.py`) and the stated-period
+parser. The tests need no data in `cache/` or `external/`.
 
 The library reproduces the outputs of the flat scripts that produced the first results of this reimplementation
 (not released) exactly: data preparation (MultiTQ, ICEWS, Cron), search (first 300 questions, ids and scores), rule /

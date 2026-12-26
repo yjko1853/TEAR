@@ -1,0 +1,10 @@
+(Q) 7B, 6000 questions, strict, 7B / kgx0_tear_window_date / heada - 7B / kgx0_tear_window_date / v3: +0.1968 [0.1852, 0.2085], McNemar p 2.81e-199, gains 1358, losses 177 -> heada raises the reader's accuracy (re-weighted +0.1191 [0.1110, 0.1271])
+(R) 7B, 6000 questions, strict, 7B / kgx0_tear_window_promote_date / heada - 7B / kgx0_tear_window_date / v3: +0.2175 [0.2052, 0.2302], McNemar p 2.44e-210, gains 1540, losses 235 -> heada raises the reader's accuracy (re-weighted +0.1384 [0.1287, 0.1482])
+(R2) 7B, 6000 questions, strict, 7B / kgx0_tear_window_promote_date / heada - 7B / kgx0_tear_window_date / heada: +0.0207 [0.0152, 0.0263], McNemar p 1.04e-12, gains 211, losses 87 -> heada raises the reader's accuracy (re-weighted +0.0193 [0.0136, 0.0251])
+(Q14) 14B, 1200 questions, strict, 14B / kgx0_tear_window_date / heada - 14B / kgx0_tear_window_date / v3: +0.1442 [0.1200, 0.1700], McNemar p 2.8e-26, gains 218, losses 45 -> heada raises the reader's accuracy (re-weighted +0.0959 [0.0771, 0.1147])
+(R) 14B, 1200 questions, strict, 14B / kgx0_tear_window_promote_date / heada - 14B / kgx0_tear_window_date / v3: +0.1742 [0.1483, 0.2008], McNemar p 2.5e-33, gains 254, losses 45 -> heada raises the reader's accuracy (re-weighted +0.1214 [0.1000, 0.1429])
+(R2) 14B, 1200 questions, strict, 14B / kgx0_tear_window_promote_date / heada - 14B / kgx0_tear_window_date / heada: +0.0300 [0.0192, 0.0417], McNemar p 1.21e-06, gains 44, losses 8 -> heada raises the reader's accuracy (re-weighted +0.0255 [0.0142, 0.0369])
+check: 7B kgx0_tear_window_date v3 strict 0.4950 reproduces the stored value
+check: 7B kgx0_tear_window_promote_date v3 strict 0.5055 reproduces the stored value
+check: 14B kgx0_tear_window_date v3 strict 0.5858 reproduces the stored value
+check: 14B kgx0_tear_window_promote_date v3 strict 0.5900 reproduces the stored value

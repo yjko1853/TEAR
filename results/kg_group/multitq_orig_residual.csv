@@ -1,0 +1,25 @@
+qtype,outcome,n,share
+after_first,empty: no valid fact (list unchanged),68,0.010852218321097989
+after_first,"hit, tie",277,0.04420683051388446
+after_first,"hit, unique",4301,0.6864028088094478
+after_first,miss: a tied fact names a gold answer (tie order),290,0.046281519310564956
+after_first,"miss: gold in the group, not in the valid window (anchor date)",82,0.013086498563676987
+after_first,"miss: gold in the valid window, not at the extreme date",643,0.1026172997127354
+after_first,miss: gold not in the group (relation / topic of the reference event),520,0.08298755186721991
+after_first,not applicable (no resolved anchor / slot / KG item),85,0.013565272901372487
+before_after,empty: no valid fact (list unchanged),107,0.009663144585929739
+before_after,"hit, tie",163,0.01472049128510792
+before_after,"hit, unique",3380,0.3052469972003974
+before_after,miss: a tied fact names a gold answer (tie order),15,0.00135464643727987
+before_after,"miss: gold in the group, not in the valid window (anchor date)",64,0.005779824799060779
+before_after,"miss: gold in the valid window, not at the extreme date",524,0.047322315542310124
+before_after,miss: gold not in the group (relation / topic of the reference event),251,0.02266775038381649
+before_after,not applicable (no resolved anchor / slot / KG item),6569,0.5932448297660977
+before_last,empty: no valid fact (list unchanged),59,0.00944453337602049
+before_last,"hit, tie",293,0.04690251320633904
+before_last,"hit, unique",4429,0.7089803105490635
+before_last,miss: a tied fact names a gold answer (tie order),315,0.050424203617736515
+before_last,"miss: gold in the group, not in the valid window (anchor date)",83,0.013286377461181368
+before_last,"miss: gold in the valid window, not at the extreme date",536,0.08580118456859293
+before_last,miss: gold not in the group (relation / topic of the reference event),464,0.0742756523131103
+before_last,not applicable (no resolved anchor / slot / KG item),68,0.010885224907955819

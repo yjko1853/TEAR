@@ -1,0 +1,3 @@
+dataset,sample,setting,n,top-15 list differs from kgp,top-1 fact differs from kgp,differs: after_first,differs: before_last,differs: equal_multi
+multitq_para,all questions,kgx0_tear_window_date,600,17,17,5,12,0
+multitq_para,all questions,kgx_tear_window_date,600,46,42,18,28,0

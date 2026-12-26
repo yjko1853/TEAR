@@ -1,0 +1,10 @@
+candidate,qtype,answer_type,n,changed_top1,kgp_hits,new_hits,gains,losses,hit1_kgp,hit1_new
+kgp + ties,after_first,entity,1000,36,789,815,28,2,0.789,0.815
+kgp + ties,before_after,entity,1000,5,772,772,0,0,0.772,0.772
+kgp + ties,before_last,entity,1000,50,808,846,40,2,0.808,0.846
+kgp + ties,equal,entity,1000,0,796,796,0,0,0.796,0.796
+kgp + ties,equal,time,600,0,537,537,0,0,0.895,0.895
+kgp + ties,equal_multi,entity,600,7,437,441,4,0,0.7283333333333334,0.735
+kgp + ties,first_last,entity,432,0,218,218,0,0,0.5046296296296297,0.5046296296296297
+kgp + ties,first_last,time,1568,0,1357,1357,0,0,0.8654336734693877,0.8654336734693877
+kgp + ties,ALL,,7200,98,5714,5782,72,4,0.7936111111111112,0.8030555555555555

@@ -1,0 +1,31 @@
+multitq_orig kgx0_tear_window_date 0.8219
+multitq_orig kgx0_tear_window_date_dr 0.8467
+multitq_orig kgxc_tear_window_date_dr 0.8664
+multitq_bge kgx0_tear_window_date 0.8466
+multitq_bge kgx0_tear_window_date_dr 0.8636
+multitq_bge kgxc_tear_window_date_dr 0.8817
+icews18 kgx0_tear_window_date 0.8463
+icews18 kgx0_tear_window_date_dr 0.86
+icews18 kgxc_tear_window_date_dr 0.874
+     dataset                 baseline                  setting  group     n   base    var   diff  ci_low  ci_high  gains  losses  mcnemar_p
+multitq_orig kgx0_tear_window_date_dr kgxc_tear_window_date_dr    all 54584 0.8467 0.8664 0.0197  0.0185   0.0209   1136      61        0.0
+multitq_orig kgx0_tear_window_date_dr kgxc_tear_window_date_dr   time 15884 0.9297 0.9297 0.0000  0.0000   0.0000      0       0        1.0
+multitq_orig kgx0_tear_window_date_dr kgxc_tear_window_date_dr entity 38700 0.8127 0.8405 0.0278  0.0261   0.0295   1136      61        0.0
+multitq_orig    kgx0_tear_window_date kgxc_tear_window_date_dr    all 54584 0.8219 0.8664 0.0445  0.0427   0.0464   2569     139        0.0
+multitq_orig    kgx0_tear_window_date kgxc_tear_window_date_dr   time 15884 0.8608 0.9297 0.0689  0.0648   0.0731   1154      59        0.0
+multitq_orig    kgx0_tear_window_date kgxc_tear_window_date_dr entity 38700 0.8060 0.8405 0.0345  0.0326   0.0364   1415      80        0.0
+ multitq_bge kgx0_tear_window_date_dr kgxc_tear_window_date_dr    all 54584 0.8636 0.8817 0.0180  0.0169   0.0193   1049      64        0.0
+ multitq_bge kgx0_tear_window_date_dr kgxc_tear_window_date_dr   time 15884 0.9418 0.9418 0.0000  0.0000   0.0000      0       0        1.0
+ multitq_bge kgx0_tear_window_date_dr kgxc_tear_window_date_dr entity 38700 0.8316 0.8570 0.0255  0.0238   0.0271   1049      64        0.0
+ multitq_bge    kgx0_tear_window_date kgxc_tear_window_date_dr    all 54584 0.8466 0.8817 0.0351  0.0335   0.0367   2044     130        0.0
+ multitq_bge    kgx0_tear_window_date kgxc_tear_window_date_dr   time 15884 0.8937 0.9418 0.0481  0.0446   0.0516    813      49        0.0
+ multitq_bge    kgx0_tear_window_date kgxc_tear_window_date_dr entity 38700 0.8273 0.8570 0.0297  0.0279   0.0315   1231      81        0.0
+     icews18 kgx0_tear_window_date_dr kgxc_tear_window_date_dr    all  6000 0.8600 0.8740 0.0140  0.0110   0.0172     86       2        0.0
+     icews18 kgx0_tear_window_date_dr kgxc_tear_window_date_dr   time  1336 0.9147 0.9147 0.0000  0.0000   0.0000      0       0        1.0
+     icews18 kgx0_tear_window_date_dr kgxc_tear_window_date_dr entity  4664 0.8443 0.8623 0.0180  0.0142   0.0221     86       2        0.0
+     icews18    kgx0_tear_window_date kgxc_tear_window_date_dr    all  6000 0.8463 0.8740 0.0277  0.0232   0.0323    182      16        0.0
+     icews18    kgx0_tear_window_date kgxc_tear_window_date_dr   time  1336 0.8600 0.9147 0.0546  0.0404   0.0696     86      13        0.0
+     icews18    kgx0_tear_window_date kgxc_tear_window_date_dr entity  4664 0.8424 0.8623 0.0199  0.0159   0.0242     96       3        0.0
+                 setting   n  original  paraphrase    diff  ci_low  ci_high
+kgx0_tear_window_date_dr 439    0.7517      0.5831 -0.1686 -0.2118  -0.1276
+kgxc_tear_window_date_dr 439    0.7517      0.5831 -0.1686 -0.2118  -0.1276

@@ -1,0 +1,13 @@
+arm,group_type,group,n,em,sys,sys_us,em_date
+none,all,all,24,0.75,0.75,0.75,0.75
+none,qtype,after_first,4,0.25,0.25,0.25,0.25
+none,qtype,before_after,4,1.0,1.0,1.0,1.0
+none,qtype,before_last,4,0.5,0.5,0.5,0.5
+none,qtype,equal,4,1.0,1.0,1.0,1.0
+none,qtype,equal_multi,4,0.75,0.75,0.75,0.75
+none,qtype,first_last,4,1.0,1.0,1.0,1.0
+none,qlabel,Multiple,12,0.5,0.5,0.5,0.5
+none,qlabel,Single,12,1.0,1.0,1.0,1.0
+none,answer_type,entity,18,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+none,answer_type,time,6,1.0,1.0,1.0,1.0
+none,reweighted,test distribution,24,0.8419912428550491,0.8419912428550491,0.8419912428550491,0.8419912428550491

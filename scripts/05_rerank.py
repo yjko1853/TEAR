@@ -19,7 +19,7 @@ from tear.data import is_multitq  # noqa: E402
 from tear.data.candidates import CandidatePool  # noqa: E402
 from tear.evaluation.coverage import answer_hit_features, coverage_rows, timer4_public_coverage  # noqa: E402
 from tear.paths import RESULTS, ensure_dirs  # noqa: E402
-from tear.rerank.core import PROMOTE, RERANKERS, rerank  # noqa: E402
+from tear.rerank.core import DATE, PROMOTE, RERANKERS, rerank  # noqa: E402
 from tear.rerank.features import build_features  # noqa: E402
 from tear.utils.io import load_json, save_json  # noqa: E402
 from tear.utils.timing import timed  # noqa: E402
@@ -50,10 +50,18 @@ def main():
     ap.add_argument("--anchors", default=None, help="anchor dates JSON (scripts/14_ground_anchors.py) for event-anchored"
                     " before/after/same-period constraints")
     ap.add_argument("--equal_window", action="store_true", help="window + TR validity for same-period constraints")
+    ap.add_argument("--date_window", action="store_true", help="post-hoc extension (results/prereg_date_window.md): also "
+                    "build window_date / tr_date, where the period a question states with 'in' or 'on' joins the window "
+                    "and TR's valid candidates; needs --rerankers (e.g. " + ",".join(DATE) + ")")
     ap.add_argument("--rerankers", default=None, help="comma-separated subset (default: the standard list); e.g. the "
-                    "TR-promote variants " + ",".join(PROMOTE) + ". With this option the chrono pool variants, the "
+                    "TR-promote variants " + ",".join(PROMOTE) + " or the stated-period variants " + ",".join(DATE) +
+                    ". With this option the chrono pool variants, the "
                     "ablation file and the TimeR4 reference are skipped and only the named arrays are written.")
     args = ap.parse_args()
+    if args.date_window and not args.rerankers:
+        ap.error("--date_window needs --rerankers (the standard arrays are not rewritten)")
+    if args.rerankers and set(args.rerankers.split(",")) & set(DATE) and not args.date_window:
+        ap.error("the stated-period rerankers need --date_window")
     ensure_dirs()
     ds = args.dataset
     pool = CandidatePool(ds, args.topn, questions_file=args.questions, suffix=args.suffix)
@@ -65,7 +73,7 @@ def main():
     tag = args.tag + ("" if args.date_granularity == "full" else "_anydate")
     with timed("S5_features", ds, tag):
         F = build_features(pool, slots, topics, args.date_granularity, args.atc_match, args.date_parser,
-                           load_json(args.anchors) if args.anchors else None, args.equal_window)
+                           load_json(args.anchors) if args.anchors else None, args.equal_window, args.date_window)
         F.update(answer_hit_features(pool))
     qdf = pd.DataFrame(pool.qs)
     if is_multitq(ds):

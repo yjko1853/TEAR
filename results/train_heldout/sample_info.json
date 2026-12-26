@@ -1,0 +1,16 @@
+{
+ "n": 20000,
+ "seed": 20261226,
+ "train_size": 386787,
+ "same_text_as_a_test_question": 0,
+ "cells": {
+  "after_first/entity": 2296,
+  "before_after/entity": 4057,
+  "before_last/entity": 2289,
+  "equal/entity": 4136,
+  "equal/time": 2207,
+  "equal_multi/entity": 1175,
+  "first_last/entity": 227,
+  "first_last/time": 3613
+ }
+}

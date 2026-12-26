@@ -1,0 +1,7 @@
+dataset,sample,setting,n,top-15 list differs from kgp,top-1 fact differs from kgp,differs: after_first,differs: before_after,differs: before_last,differs: equal,differs: equal_multi,differs: first_last
+multitq_orig,all questions,kgx0_tear_window_date,54584,12536,2009,18,3185,12,9097,0,224
+multitq_orig,all questions,kgx_tear_window_date,54584,13552,2945,458,3307,417,9097,49,224
+multitq_orig,"reader sample (6,000)",kgx0_tear_window_date,6000,822,134,2,285,1,517,0,17
+multitq_orig,"reader sample (6,000)",kgx_tear_window_date,6000,974,275,70,295,61,517,14,17
+multitq_orig,"stronger-reader sample (1,200)",kgx0_tear_window_date,1200,162,31,0,59,1,97,0,5
+multitq_orig,"stronger-reader sample (1,200)",kgx_tear_window_date,1200,192,61,17,60,10,97,3,5

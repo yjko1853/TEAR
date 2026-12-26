@@ -1,0 +1,61 @@
+setting,qtype,n,applicable,changed,base,new,gain,loss,ties,multi_date,hit1_base,hit1_new
+final,after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+final,before_last,1000,996,985,250,808,568,10,90,106,0.25,0.808
+final,before_after,1000,397,391,633,772,142,3,19,63,0.633,0.772
+final,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+final,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+final,ALL,4000,2375,2350,1657,2902,1265,20,194,269,0.41425,0.7255
+tie: answer entity id,after_first,1000,982,974,241,778,552,15,85,100,0.241,0.778
+tie: answer entity id,before_last,1000,996,985,250,809,571,12,90,106,0.25,0.809
+tie: answer entity id,before_after,1000,397,391,633,772,142,3,19,63,0.633,0.772
+tie: answer entity id,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+tie: answer entity id,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+tie: answer entity id,ALL,4000,2375,2350,1657,2892,1265,30,194,269,0.41425,0.723
+"tie: rank in the main list, then similarity",after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+"tie: rank in the main list, then similarity",before_last,1000,996,985,250,808,568,10,90,106,0.25,0.808
+"tie: rank in the main list, then similarity",before_after,1000,397,391,633,772,142,3,19,63,0.633,0.772
+"tie: rank in the main list, then similarity",equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+"tie: rank in the main list, then similarity",first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+"tie: rank in the main list, then similarity",ALL,4000,2375,2350,1657,2902,1265,20,194,269,0.41425,0.7255
+no cue: similarity over all valid facts,after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+no cue: similarity over all valid facts,before_last,1000,996,985,250,807,567,10,92,106,0.25,0.807
+no cue: similarity over all valid facts,before_after,1000,397,391,633,763,132,2,362,63,0.633,0.763
+no cue: similarity over all valid facts,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+no cue: similarity over all valid facts,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+no cue: similarity over all valid facts,ALL,4000,2375,2350,1657,2892,1254,19,539,269,0.41425,0.723
+no cue: keep the list (lookup only with first/last),after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+no cue: keep the list (lookup only with first/last),before_last,1000,994,983,250,807,567,10,90,105,0.25,0.807
+no cue: keep the list (lookup only with first/last),before_after,1000,0,0,633,633,0,0,0,0,0.633,0.633
+no cue: keep the list (lookup only with first/last),equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+no cue: keep the list (lookup only with first/last),first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+no cue: keep the list (lookup only with first/last),ALL,4000,1976,1957,1657,2762,1122,17,175,205,0.41425,0.6905
+anchor date: earliest of the event's days,after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+anchor date: earliest of the event's days,before_last,1000,996,977,250,810,566,6,84,106,0.25,0.81
+anchor date: earliest of the event's days,before_after,1000,397,385,633,770,139,2,21,63,0.633,0.77
+anchor date: earliest of the event's days,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+anchor date: earliest of the event's days,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+anchor date: earliest of the event's days,ALL,4000,2375,2336,1657,2902,1260,15,190,269,0.41425,0.7255
+anchor date: latest of the event's days,after_first,1000,982,968,241,786,553,8,87,100,0.241,0.786
+anchor date: latest of the event's days,before_last,1000,996,985,250,808,568,10,90,106,0.25,0.808
+anchor date: latest of the event's days,before_after,1000,397,391,633,775,145,3,16,63,0.633,0.775
+anchor date: latest of the event's days,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+anchor date: latest of the event's days,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+anchor date: latest of the event's days,ALL,4000,2375,2344,1657,2902,1266,21,193,269,0.41425,0.7255
+"anchor date: narrowest (after: latest, before: earliest)",after_first,1000,982,968,241,786,553,8,87,100,0.241,0.786
+"anchor date: narrowest (after: latest, before: earliest)",before_last,1000,996,977,250,810,566,6,84,106,0.25,0.81
+"anchor date: narrowest (after: latest, before: earliest)",before_after,1000,397,385,633,773,142,2,18,63,0.633,0.773
+"anchor date: narrowest (after: latest, before: earliest)",equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+"anchor date: narrowest (after: latest, before: earliest)",first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+"anchor date: narrowest (after: latest, before: earliest)",ALL,4000,2375,2330,1657,2902,1261,16,189,269,0.41425,0.7255
+anchor entity not excluded,after_first,1000,982,975,241,786,553,8,87,100,0.241,0.786
+anchor entity not excluded,before_last,1000,996,986,250,805,566,11,94,106,0.25,0.805
+anchor entity not excluded,before_after,1000,397,392,633,771,142,4,23,63,0.633,0.771
+anchor entity not excluded,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+anchor entity not excluded,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+anchor entity not excluded,ALL,4000,2375,2353,1657,2895,1261,23,204,269,0.41425,0.72375
+cue from the dataset's type label,after_first,1000,982,974,241,789,555,7,85,100,0.241,0.789
+cue from the dataset's type label,before_last,1000,996,985,250,808,568,10,90,106,0.25,0.808
+cue from the dataset's type label,before_after,1000,397,391,633,772,142,3,19,63,0.633,0.772
+cue from the dataset's type label,equal_multi,600,0,0,212,212,0,0,0,0,0.35333333333333333,0.35333333333333333
+cue from the dataset's type label,first_last,400,0,0,321,321,0,0,0,0,0.8025,0.8025
+cue from the dataset's type label,ALL,4000,2375,2350,1657,2902,1265,20,194,269,0.41425,0.7255

@@ -1,0 +1,13 @@
+wording,setting,group,n,llmfree_hit1
+original,tear_window_date,valid paraphrases,439,0.25740318906605925
+original,tear_window_date,"valid, anchor phrase found in the paraphrase",387,0.2558139534883721
+original,tear_window_date,"valid, no anchor phrase in the paraphrase",52,0.2692307692307692
+original,kg_tear_window_date,valid paraphrases,439,0.5945330296127562
+original,kg_tear_window_date,"valid, anchor phrase found in the paraphrase",387,0.6253229974160207
+original,kg_tear_window_date,"valid, no anchor phrase in the paraphrase",52,0.36538461538461536
+paraphrase,tear_window_date,valid paraphrases,439,0.1845102505694761
+paraphrase,tear_window_date,"valid, anchor phrase found in the paraphrase",387,0.2093023255813953
+paraphrase,tear_window_date,"valid, no anchor phrase in the paraphrase",52,0.0
+paraphrase,kg_tear_window_date,valid paraphrases,439,0.4510250569476082
+paraphrase,kg_tear_window_date,"valid, anchor phrase found in the paraphrase",387,0.5116279069767442
+paraphrase,kg_tear_window_date,"valid, no anchor phrase in the paraphrase",52,0.0

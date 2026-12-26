@@ -1,0 +1,36 @@
+setting,qtype,n,n_entity,mentions_year,period,miss,false_fire,consistent,day,month,year,period_share_of_year_mentions,gold_consistent_share
+"final: in/on + all forms, dotted day-first",equal_multi,3213,3213,1063,1063,0,0,1063,0,0,1063,1.0,1.0
+"final: in/on + all forms, dotted day-first",first_last,11097,698,0,0,0,0,0,0,0,0,,
+"final: in/on + all forms, dotted day-first",equal,18983,11968,11968,11968,0,0,11968,7012,3975,981,1.0,1.0
+"final: in/on + all forms, dotted day-first",before_after,11655,11655,0,0,0,0,0,0,0,0,,
+"final: in/on + all forms, dotted day-first",after_first,6499,6499,0,0,0,0,0,0,0,0,,
+"final: in/on + all forms, dotted day-first",before_last,6532,6532,0,0,0,0,0,0,0,0,,
+"final: in/on + all forms, dotted day-first",ALL,57979,40565,13031,13031,0,0,13031,7012,3975,2044,1.0,1.0
+dotted date read month-first,equal_multi,3213,3213,1063,1063,0,0,1063,0,0,1063,1.0,1.0
+dotted date read month-first,first_last,11097,698,0,0,0,0,0,0,0,0,,
+dotted date read month-first,equal,18983,11968,11968,11891,77,0,11888,6935,3975,981,0.9935661764705882,0.9997477083508536
+dotted date read month-first,before_after,11655,11655,0,0,0,0,0,0,0,0,,
+dotted date read month-first,after_first,6499,6499,0,0,0,0,0,0,0,0,,
+dotted date read month-first,before_last,6532,6532,0,0,0,0,0,0,0,0,,
+dotted date read month-first,ALL,57979,40565,13031,12954,77,0,12951,6935,3975,2044,0.9940910137364746,0.9997684113015285
+no 'the year (of)' before the year,equal_multi,3213,3213,1063,1063,0,0,1063,0,0,1063,1.0,1.0
+no 'the year (of)' before the year,first_last,11097,698,0,0,0,0,0,0,0,0,,
+no 'the year (of)' before the year,equal,18983,11968,11968,11821,147,0,11821,7012,3863,946,0.9877172459893048,1.0
+no 'the year (of)' before the year,before_after,11655,11655,0,0,0,0,0,0,0,0,,
+no 'the year (of)' before the year,after_first,6499,6499,0,0,0,0,0,0,0,0,,
+no 'the year (of)' before the year,before_last,6532,6532,0,0,0,0,0,0,0,0,,
+no 'the year (of)' before the year,ALL,57979,40565,13031,12884,147,0,12884,7012,3863,2009,0.9887192080423606,1.0
+no before/after guard,equal_multi,3213,3213,1063,1063,0,0,1063,0,0,1063,1.0,1.0
+no before/after guard,first_last,11097,698,0,0,0,0,0,0,0,0,,
+no before/after guard,equal,18983,11968,11968,11968,0,0,11968,7012,3975,981,1.0,1.0
+no before/after guard,before_after,11655,11655,0,14,0,14,0,0,0,0,,
+no before/after guard,after_first,6499,6499,0,0,0,0,0,0,0,0,,
+no before/after guard,before_last,6532,6532,0,0,0,0,0,0,0,0,,
+no before/after guard,ALL,57979,40565,13031,13045,0,14,13031,7012,3975,2044,1.0,1.0
+date anywhere (not only after in/on),equal_multi,3213,3213,1063,1063,0,0,1063,0,0,1063,1.0,1.0
+date anywhere (not only after in/on),first_last,11097,698,0,0,0,0,0,0,0,0,,
+date anywhere (not only after in/on),equal,18983,11968,11968,11968,0,0,11968,7012,3975,981,1.0,1.0
+date anywhere (not only after in/on),before_after,11655,11655,0,0,0,0,0,0,0,0,,
+date anywhere (not only after in/on),after_first,6499,6499,0,0,0,0,0,0,0,0,,
+date anywhere (not only after in/on),before_last,6532,6532,0,0,0,0,0,0,0,0,,
+date anywhere (not only after in/on),ALL,57979,40565,13031,13031,0,0,13031,7012,3975,2044,1.0,1.0

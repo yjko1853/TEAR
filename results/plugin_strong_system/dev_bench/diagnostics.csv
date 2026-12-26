@@ -1,0 +1,2 @@
+arm,n,answered,valid_format,searches_per_question,search_calls_changed,questions_with_changed_call,shown_facts_contain_gold,cap_hits,truncated_contexts,new_tokens_per_question,secs_per_question,fully_cached_trajectories
+none,24,1.0,0.9583333333333334,1.5,0.0,0.0,1.0,1,0,365.4583333333333,56.09166666666667,0

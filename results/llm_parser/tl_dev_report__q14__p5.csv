@@ -1,0 +1,3 @@
+set,n,valid_json,llm_slot_acc
+tlval_icews,100,0.97,0.79
+tlval_cron,100,0.96,0.82

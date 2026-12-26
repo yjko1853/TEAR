@@ -1,0 +1,9 @@
+graph,labels,n,slot_acc,slot_and_end_acc,topic_eq_oracle,coverage15_tear
+icews,rule,500,0.688,0.688,0.536,0.488
+icews,llm,500,0.83,0.83,0.85,0.532
+icews,oracle,500,1.0,0.88,1.0,0.554
+icews,none (no reranking),500,,,,0.554
+cron,rule,500,0.642,0.642,0.698,0.442
+cron,llm,500,0.76,0.76,0.732,0.51
+cron,oracle,500,1.0,0.918,1.0,0.516
+cron,none (no reranking),500,,,,0.518

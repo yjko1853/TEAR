@@ -1,0 +1,8 @@
+(P) 7B, 6000 questions, strict, 7B / kgx0_tear_window_date_dr / heada - 7B / kgx0_tear_window_date / heada: +0.0168 [0.0110, 0.0227], McNemar p 2.63e-08, gains 212, losses 111 -> DR raises the reader's accuracy (re-weighted +0.0153 [0.0082, 0.0225])
+(S) 7B, 6000 questions, strict, 7B / kgx0_tear_window_date_dr / v3 - 7B / kgx0_tear_window_date / v3: -0.0102 [-0.0193, -0.0010], McNemar p 0.0329, gains 365, losses 426 -> DR lowers the reader's accuracy (re-weighted -0.0016 [-0.0105, 0.0075])
+(P14) 14B, 1200 questions, strict, 14B / kgx0_tear_window_date_dr / heada - 14B / kgx0_tear_window_date / heada: +0.0208 [0.0075, 0.0342], McNemar p 0.00291, gains 45, losses 20 -> DR raises the reader's accuracy (re-weighted +0.0164 [0.0020, 0.0308])
+(S14) 14B, 1200 questions, strict, 14B / kgx0_tear_window_date_dr / v3 - 14B / kgx0_tear_window_date / v3: -0.0075 [-0.0284, 0.0133], McNemar p 0.533, gains 78, losses 87 -> no change confirmed (re-weighted -0.0006 [-0.0196, 0.0179])
+check: 7B kgx0_tear_window_date heada strict 0.6918 reproduces the stored value
+check: 7B kgx0_tear_window_date v3 strict 0.4950 reproduces the stored value
+check: 14B kgx0_tear_window_date heada strict 0.7300 reproduces the stored value
+check: 14B kgx0_tear_window_date v3 strict 0.5858 reproduces the stored value

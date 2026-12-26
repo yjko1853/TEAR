@@ -7,14 +7,17 @@ pipeline's files after unpacking (`SHA256SUMS` lists the packed files):
 .venv/bin/python -I artifacts/artifacts.py unpack            # -> cache/<ds>/...; existing files are kept (--force)
 ```
 
-`artifacts.py pack --cache <cache>` rebuilds this folder from a full `cache/` (numpy only), and `pack-extra` adds the TR-promote files (`*_top30_promote.npz`, three settings) and the first/last-cue samples. Each `.npz` holds one
-reranking run with tag `rule_v2_ground_exact_anydate` (rule-v2 labels, date parser v2, exact-match ATC, anchor
-grounding with the equal window, lambda1 = lambda2 = 0.8):
+`artifacts.py pack --cache <cache>` rebuilds this folder from a full `cache/` (numpy only), `pack-extra` adds the
+TR-promote files (`*_top30_promote.npz`, three settings) and the first/last-cue samples, and `pack-ext` adds the files
+of the extensions after v2.1 (`*_top30_ext.npz`, `*_top30_baselines.npz`, `multitq_para/`, the LLM-parser outputs and
+the 14B reader's sample). Each `.npz` holds settings of one reranking run with tag `rule_v2_ground_exact_anydate`
+(rule-v2 labels, date parser v2, exact-match ATC, anchor grounding with the equal window, lambda1 = lambda2 = 0.8;
+lambda3 = lambda4 = 0.8 for the `_dr` lists):
 
 | key | content |
 |---|---|
-| `ids` | int32, questions x 9 settings x 30: top-30 fact ids of each reranker, best first; fact *i* is line *i* of `cache/<ds>/sentences.txt` |
-| `settings` | reranker names along axis 1: `none, timer4, timer4_sym, chrono, hardwindow, atc, tr, tear, tear_window` |
+| `ids` | int32, questions x settings x 30: top-30 fact ids of each reranker, best first; fact *i* is line *i* of `cache/<ds>/sentences.txt` |
+| `settings` | reranker names along axis 1; in `*_top30.npz`: `none, timer4, timer4_sym, chrono, hardwindow, atc, tr, tear, tear_window` |
 | `question_ids` | row order (= `rerank/question_order.json`) |
 | `tag`, `rerank_dir` | run tag and the `cache/<ds>/` sub-folder that `unpack` writes `<setting>_<tag>_top30_ids.npy` to |
 
@@ -22,7 +25,20 @@ grounding with the equal window, lambda1 = lambda2 = 0.8):
 import numpy as np
 z = np.load("artifacts/multitq_orig/rerank_rule_v2_ground_exact_anydate_top30.npz")
 top15 = z["ids"][:, list(z["settings"]).index("tear_window"), :15]
+# the final method of the paper, TEAR+GC+DR:
+z = np.load("artifacts/multitq_orig/rerank_rule_v2_ground_exact_anydate_top30_ext.npz")
+final15 = z["ids"][:, list(z["settings"]).index("kgxc_tear_window_date_dr"), :15]
 ```
+
+Setting names of the extensions: `_date` = with the stated period; `kg_` / `kgp_` = group completion, first stage
+(`kgp_` adds the two period variants; `scripts/36`); `kgx_` / `kgx0_` = its follow-up rules with and without the tie
+order (`scripts/41`; `kgx0_tear_window_date` is TEAR+GC); `_dr` = DR in the pool (`scripts/56`);
+`kgxc_tear_window_date_dr` = DR also in the date supplement of group completion, the final method TEAR+GC+DR
+(`scripts/69`); `_promote` = TR-promote in the base list (`scripts/49`). Baselines: `ce_minilm_*`, `ce_bge_*` =
+cross-encoders on the plain pool (`_none`) or after the hard window with the stated period (`_hwdate`; `scripts/60`);
+`entsub_*` = topic-entity subgraph (`scripts/58`); `llmrr_none` = pointwise LLM reranker (`scripts/59`, 1,200
+questions scored; the other rows keep the plain order, see `results/llm_reranker/`); `llmlw_none` = listwise LLM
+reranker on the same 1,200 questions (`scripts/74`, `results/llm_listwise/`).
 
 ## Files
 
@@ -48,6 +64,17 @@ top15 = z["ids"][:, list(z["settings"]).index("tear_window"), :15]
 | `icews18/sample_reader2000_first_last.json.gz` | the 354 `first_last` questions among the first 2,000 of the reader order, read for the TR-promote variant | selected for `logs/run_tr_promote_reader.sh` |
 | `icews18/sample_6000.json.gz` | reader order source (all 6,000 test questions; the reader read the first 2,000 of its fixed shuffle) | `scripts/07_read_with_llm.py --dataset icews18 --make_sample` |
 | `multitq_para_src/sample.json.gz` | paraphrase-robustness sample: 600 multi-constraint test quids (200 per type, seed 2026) | `scripts/21_paraphrase_questions.py --select` |
+| `multitq_orig/rerank_rule_v2_ground_exact_anydate_top30_ext.npz` | `ids` 54,584 x 17 x 30: stated period, group completion, DR, the final lists and their TR-promote variants | `logs/run_date_window.sh`, `logs/run_kg_group.sh`, `logs/run_kgx.sh`, `logs/run_dirrel.sh`, `scripts/49`, `scripts/69` |
+| `multitq_orig/rerank_rule_v2_ground_exact_anydate_top30_baselines.npz` | `ids` 54,584 x 8 x 30: cross-encoders, topic-entity subgraph, pointwise and listwise LLM rerankers | `scripts/58`-`60`, `scripts/74` |
+| `multitq_orig/sample_stronger_reader.json.gz` | the 1,200 questions read by the 14B reader (200 per type) | `scripts/39_stronger_reader_sample.py` |
+| `multitq_orig/llmparse_test_orig439__q14__p5{,_fields}.json.gz` | LLM-parser output (Qwen2.5-14B-Instruct-4bit, prompt p5) for the 439 original questions of the paraphrase set, and the fields resolved from it | `scripts/66_llm_parser.py parse` / `resolve` |
+| `multitq_orig/llmparser_dev_paraphrases.json.gz` | dev paraphrases for the parser's design and check | `scripts/66_llm_parser.py gen_dev_para` |
+| `multitq_bge/rerank_rule_v2_ground_exact_anydate_top30_ext.npz` | `ids` 54,584 x 14 x 30: the extensions with the bge retriever | as for `multitq_orig` |
+| `icews18/rerank_rule_v2_ground_exact_anydate_top30_ext.npz` | `ids` 6,000 x 14 x 30: the extensions on ICEWS18 | as for `multitq_orig` |
+| `multitq_para/rerank_rule_v2_ground_exact_anydate_top30.npz` | `ids` 600 x 21 x 30: every setting on the paraphrased questions (the 439 valid ones are those of `multitq_para_src/paraphrases.json`) | `logs/run_paraphrase_pipeline.sh` and the scripts of the extensions with `multitq_para` |
+| `multitq_para/slots_rule_v2.json.gz`, `anchors.json.gz` | rule-v2 labels and anchor grounding of the paraphrases | `logs/run_paraphrase_pipeline.sh` |
+| `multitq_para/llmparse_test_para439__q14__p5{,_fields}.json.gz` | LLM-parser output for the 439 valid paraphrases | `scripts/66_llm_parser.py` |
+| `cron/`, `icews/llmparse_tl_*__q14__p5{,_fields}.json.gz` | LLM-parser output for the TimelineKGQA test questions | `scripts/66_llm_parser.py` (`eval_tl`) |
 | `multitq_para_src/paraphrases.json.gz` | {quid: paraphrase, raw output, valid, reasons, lost entities, constraints of original and paraphrase}; 439 of 600 valid | `scripts/21_paraphrase_questions.py --generate` (local Qwen2.5-7B-Instruct-4bit, greedy); `valid` is the pre-registered automatic filter (`--recheck` recomputes it) |
 
 ## Not included
@@ -59,4 +86,8 @@ top15 = z["ids"][:, list(z["settings"]).index("tear_window"), :15]
   (`fact_emb.npy`, 1.4 GB per retriever): `scripts/02_encode_facts.py` and `scripts/03_search.py`.
 - Other tags (v1 rules, rewrite runs, runs without grounding, substring ATC) and the TimelineKGQA rerank arrays: rerun
   `scripts/05_rerank.py` / `scripts/16_timeline_grounding.py` after search (CPU).
-- Reader predictions are not here but in `results/qwen*/` (one JSON line per question).
+- Reader predictions are not here but in `results/qwen*/` and `results/*/pred/` (one JSON line per question). The
+  reader prompts (`prompts.json`) of the later reader runs are rebuilt by the `prepare` step of each reader script.
+- Cross-encoder scores (`results/cross_encoder/scores_*`, `none_top100_ids.npy`) and the phrase embeddings of the
+  sensitivity run: rebuilt by `scripts/60 prep` / `score` and `scripts/62`; the reranked lists are in
+  `*_top30_baselines.npz`.

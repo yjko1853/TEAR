@@ -1,0 +1,602 @@
+[
+ {
+  "key": "64185",
+  "question": "Who Bacar Dia Sénégalaise Des Eaux, after James Soong Affiliation To Opposition Major Party (Out Of Government) (Taiwan), after Zainal Hazari Affiliation To, Protestors / Popular Opposition / Mobs (Bangladesh)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "71232",
+  "question": "Botswana Mine Workers Union Affiliation To which organisation, equal Peter Chitengi Affiliation To Supreme Court of Zambia, equal Jim Knight Affiliation To Labour Party?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "1449",
+  "question": "When did Padmna Seth Affiliation To Elite (India) start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "42278",
+  "question": "Who Affiliation To Military (Philippines) at the same start and end time Don Sundquist start and end Affiliation To U.S. Republican Party?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "88266",
+  "question": "Levy Fidelix Affiliation To which organisation, during Nikolai Platonovich Patrushev Affiliation To Federal Security Service, finishedby Jonas Mukamba Kadiata Nzemba Affiliation To Mining Company of Bakwanga?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "8342",
+  "question": "Which organisation is Affiliation To by Maite Nkoana-Mashabane from 2009-05-10 to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "68151",
+  "question": "Who Charities Aid Foundation India Charity IGOs (Non-Governmental Organizations), equal Shoaib Ghansar Affiliation To D Company, equal Padmna Seth Affiliation To, Elite (India)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "49557",
+  "question": "{'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} András Simonyi Affiliation To Ministry of Foreign Affairs, who Affiliation To Executive Office (Bosnia and Herzegovina)?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "81759",
+  "question": "Who Sinhalese Nationalist Parties Opposition Major Party (Out Of Government) (Sri Lanka), finishedby Martin Alcides Monestel Affiliation To Legislative Assembly of Costa Rica, equal Verisign Inc. Affiliation To, Science / Tech / Knowledge / Innovation Business (Multi-National Corporations)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "58964",
+  "question": "Network of East West Women Poland Affiliation To which organisation, equal Kinzang Dorji Affiliation To Elite (Bhutan), during Domitien Ndayizeye Affiliation To Executive Office (Burundi)?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "35598",
+  "question": "702 days {'relation': 'X < Y', 'description': 'X precedes Y', 'category': 'tr', 'code': 'tr-1', 'semantic': 'before'} Rémy Pagani Affiliation To Geneva (City), in which organisation, András Simonyi Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "86995",
+  "question": "Who Rosemary Goto Zimbabwe African National Union Patriotic Front, equal PRISA Televisión Affiliation To Promotora de Informaciones, S.A, equal Ignacio Urrutia Affiliation To, Independent Democrat Union?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "25113",
+  "question": "When did Ministry of Labour Affiliation To Labor Ministry (Japan) start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "46145",
+  "question": "Which organisation is Affiliation Toed by Ernesto Augusto Santos Silva before Alfredo Pereira do Nascimento Affiliation To Senate of Brazil?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "25165",
+  "question": "Who Affiliation To Elite (Guatemala) from 1981-03-23 to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "20414",
+  "question": "Which organisation is Affiliation To by François Baroin from beginning of time to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "4094",
+  "question": "Thongbin Affiliation To which organisation from beginning of time to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "25892",
+  "question": "Which organisation is Affiliation To by Grupo Aeroportuario Del Pacifico from beginning of time to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "50688",
+  "question": "Who starts Affiliation To People's Democratic Party, at the same time Shoaib Ghansar start Affiliation To D Company?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "20806",
+  "question": "At what time did Communist Party of Belarus finish Affiliation To Far Left?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "18099",
+  "question": "At what time did Andreas Christou start Affiliation To Elite (Cyprus)?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "53867",
+  "question": "Who Affiliation To Department of Science and Technology while Nika Gvaramia Affiliation To Telasi?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "80914",
+  "question": "Ben Ngubane Affiliation To which organisation, after Wendell H. Ford Affiliation To United States Senate, finishedby Japheth Mwania Affiliation To National Youth Service?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "20991",
+  "question": "When did Juan Carlos Maqueda Affiliation To Supreme Court of Argentina start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "58004",
+  "question": "Mohammad Atrianfar Affiliation To which organisation, before Ali Lankoandé Affiliation To Party for Democracy and Progress / Socialist Party, before Dil Bahadur Gharti Affiliation To Government Major Party (In Government) (Nepal)?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "73637",
+  "question": "Who Mohammad Abu Hena Elite (Bangladesh), finishedby Kenneth Kaunda Affiliation To Elite (Zambia), finishedby Danny Philip Affiliation To, Elite (Solomon Islands)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "51588",
+  "question": "4778 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Yitzhak Cohen Affiliation To Women / Children / Social / Welfare / Development / Religion Ministry (Israel), in which organisation, Yitzhak Cohen Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "33278",
+  "question": "Who Affiliation To Opposition Major Party (Out Of Government) (Madagascar) in the course of Kevin Brady Affiliation To U.S. Republican Party?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "81812",
+  "question": "Ehsan-ul-Haq Piracha Affiliation To which organisation, finishes Peter Munya Affiliation To Party of National Unity, finishedby Vartan Khachatryan Affiliation To Executive Office (Armenia)?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "75100",
+  "question": "Ireland Affiliation To which organisation, 6207 days before Jacqui Smith Affiliation To Privy Council, during AED Satellife Center for Health Information and Technology Affiliation To Information / Communication / Transparency IGOs (Non-Governmental Organizations)?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "9298",
+  "question": "When did RLI Corporation end Affiliation To Consulting / Financial Services Business (Multi-National Corporations)?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "42534",
+  "question": "Which organisation is Affiliation Toed Zakalia Koté in the course of Abdul-Nasser Al-Munebari Affiliation To General People's Congress?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "16838",
+  "question": "Lutfullah Mashal Affiliation To which organisation from 2008-04-01 to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "11590",
+  "question": "When did Paul Kagame end Affiliation To Executive Office (Rwanda)?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "20281",
+  "question": "Who Affiliation To Secretary of State for the Home Department from 2005-05-06 to 2006-05-22?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "6688",
+  "question": "At what time did Frederick Chiluba finish Affiliation To Executive Office (Zambia)?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "10154",
+  "question": "Secretariat of Social Communications Affiliation To which organisation from beginning of time to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "84881",
+  "question": "Who Lutfullah Mashal Laghman Province, during Marcos Galvão Affiliation To Ministry of External Relations, finishedby Emran Hossasin Affiliation To, Government Major Party (In Government) (Bangladesh)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "54314",
+  "question": "Which organisation is Affiliation Toed Luis Chavit Singson in the course of Wilfried Martens Affiliation To CD&V?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "39821",
+  "question": "Who Affiliation To Ministry of Economic Planning and Development 367 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Sani Zangon Daura Affiliation To Ministry of Rural Development?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "53049",
+  "question": "Who Affiliation To Progressive Labour Party during Cemil Çiçek Affiliation To Ministry of Justice?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "16929",
+  "question": "When did Margarita Sucari Affiliation To Congress of the Republic of Peru start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "31067",
+  "question": "At the same time Joanas Gue finish Affiliation To Cabinet (Haiti), who finishes Affiliation To U.S. Republican Party?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "36172",
+  "question": "Who/Which Organisation Affiliation To Government (Germany) preceding José Condungua António Pacheco Affiliation To Ministry of Foreign Affairs?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "38948",
+  "question": "6747 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Birendra Gagan Affiliation To Opposition Major Party (Out Of Government) (India), in which organisation, Birendra Gagan Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "25473",
+  "question": "When did José Antonio Galilea Affiliation To Ministry of Agriculture start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "76111",
+  "question": "Who Agim Çeku Cabinet (Kosovo), finishes Union for Change Party Affiliation To (National) Minor Party (Costa Rica), 397 days after Alfredo Rada Affiliation To, Ministry of Government?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "19964",
+  "question": "Which organisation is Affiliation To by Ivonne Ortega Pacheco from 2003-09-01 to 2006-08-31?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "18814",
+  "question": "At what time did Platinum Group Metals Ltd finish Affiliation To Heavy Industrial / Chemical Business (Multi-National Corporations)?",
+  "answer_type": "timestamp_end",
+  "level": "simple"
+ },
+ {
+  "key": "52211",
+  "question": "Who Affiliation To Ministry of Justice 891 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Raenette Taljaard Affiliation To Democratic Alliance?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "87535",
+  "question": "Who Lawrence Murray Greig Elite (Cook Islands), during Sola N'Quilim Na Bitchita Affiliation To Cabinet (Guinea-Bissau), startedby Imamuddin Ahmed Affiliation To, Opposition Major Party (Out Of Government) (Bangladesh)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "84047",
+  "question": "Who Hossein Mousavian Tehran Times, during Henri Grethen Affiliation To Elite (Luxembourg), during Vincent Censu Tabone Affiliation To, House of Representatives of Malta?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "219",
+  "question": "At what time did al-Itihaad al-Islamiya start Affiliation To Darod (ethnic)?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "4927",
+  "question": "National Democratic Congress is Affiliation To by who from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "47686",
+  "question": "Mariatou Jallow Affiliation To which ORGANISATION after Pedro Bordaberry Affiliation To Ministry of Tourism and Sports?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "23576",
+  "question": "Crimson Exploration Inc. Affiliation To which organisation from beginning of time to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "54262",
+  "question": "At the same time Beijing National Railway Research and Design Institute of Signal and Communication finish Affiliation To Transportation Business (China), in which organisation Ben Ngubane finishes Affiliation To",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "33044",
+  "question": "Who Affiliation To Transnistria 4787 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Gagik Khachatryan Affiliation To State Revenue Committee?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "47059",
+  "question": "Who Affiliation To Transportation Business (Multi-National Corporations) while Babatunde Osotimehin Affiliation To United Nations Population Fund?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "75493",
+  "question": "Who Khairat El-Shater Freedom and Justice Party, equal Kunio Lemari Affiliation To Elite (Marshall Islands), during Chirau Ali Mwakwere Affiliation To, Cabinet (Kenya)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "20025",
+  "question": "When did Chirau Ali Mwakwere Affiliation To Cabinet (Kenya) start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "64090",
+  "question": "Bardia Nepal Dalit Sangh Affiliation To which organisation, equal Ulla-Maj WIDEROOS Affiliation To Parliament of Finland, finishedby José Antonio Galilea Affiliation To Ministry of Agriculture?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "51704",
+  "question": "5601 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Matteo Fiorini Affiliation To Captain Regent, in which organisation, Matteo Fiorini Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "39471",
+  "question": "At the same time Daniel Gérard Rouzier start Affiliation To Business (Haiti), who starts Affiliation To Christian?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "47531",
+  "question": "Which organisation is Affiliation Toed Osman Günes in the course of Union for Change Party Affiliation To (National) Minor Party (Costa Rica)?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "29947",
+  "question": "Government (China) is Affiliation To by who from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "3085",
+  "question": "Justice / Law Ministry (Montenegro) is Affiliation To by who from 2006-11-10 to 2010-12-29?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "3039",
+  "question": "At what time did Abdul Majid al-Zindani start Affiliation To Religious Majority (Yemen)?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "13705",
+  "question": "Consulting / Financial Services Business (Multi-National Corporations) is Affiliation To by who from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "42464",
+  "question": "Who Affiliation To Elite (India), at the same time Abdullah Abdullah Affiliation To Tajik?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "81754",
+  "question": "Abdou Soule Elbak Affiliation To which organisation, finishes Origin Agritech L Affiliation To Agricultural Business (Multi-National Corporations), finishedby Themba Joina Affiliation To Marx, Engels, Lenin, Stalin Movement?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "17552",
+  "question": "Tamba Kaingbanja Affiliation To which organisation from 2008-01-01 to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "19772",
+  "question": "Which organisation is Affiliation To by Sir Serei Eri from 1991-10-04 to 1993-01-01?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "24133",
+  "question": "Who Affiliation To Central African Armed Forces from 1997-01-01 to 2001-10-31?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "26157",
+  "question": "At what time did Telewizja Polska start Affiliation To State Media (Poland)?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "14301",
+  "question": "At what time did Rudik Hyusnunts start Affiliation To Republic of Artsakh?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "1879",
+  "question": "Who Affiliation To Human Rights IGOs (Non-Governmental Organizations) from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "65431",
+  "question": "Who Thongbin Elite (Laos), startedby Jacques Saada Affiliation To House of Commons of Canada, equal Adv Moulana Abdur Rakib Affiliation To, Protestors / Popular Opposition / Mobs (Bangladesh)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "9681",
+  "question": "At what time did Jorge Heine start Affiliation To Ministry of National Assets?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "45066",
+  "question": "Who Affiliation To Smallholders, at the same time Augusta Ogakwu Affiliation To Independent National Electoral Commission?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "9361",
+  "question": "Brazilian Labour Party is Affiliation To by who from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "3843",
+  "question": "At what time did Sergio Diez start Affiliation To National Renewal?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "35000",
+  "question": "At the same time Pablo Pacheco Avila Affiliation To Protestors / Popular Opposition / Mobs (Cuba), in which organisation Tereza Ganza Aras Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "7100",
+  "question": "Which organisation is Affiliation To by Gérard Larcher from 2008-10-01 to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "44952",
+  "question": "At the same time Avtar Singh finish Affiliation To Babbar Khalsa, in which organisation Jose Antonio Alvarado finishes Affiliation To",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "76696",
+  "question": "AED Satellife Center for Health Information and Technology Affiliation To which organisation, during Albert Besse Affiliation To Ministry of Finance & Budget, startedby Humayun Rahsid Chowdhury Affiliation To Government (Bangladesh)?",
+  "answer_type": "object",
+  "level": "complex"
+ },
+ {
+  "key": "84729",
+  "question": "Who Manila Times Print News (Philippines), finishedby Maite Nkoana-Mashabane Affiliation To Cabinet (South Africa), during Ezra Suruma Affiliation To, Ministry of Finance?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "58863",
+  "question": "Who David Parirenyatwa Zimbabwe African National Union Patriotic Front, during Shamsa Mwangunga Affiliation To Ministry of Water, finishedby Frans Weisglas Affiliation To, Elite (Netherlands)?",
+  "answer_type": "subject",
+  "level": "complex"
+ },
+ {
+  "key": "19004",
+  "question": "Jeffrey Lane Fortenberry Affiliation To which organisation from 2005-01-03 to end of time?",
+  "answer_type": "object",
+  "level": "simple"
+ },
+ {
+  "key": "52854",
+  "question": "while S.J. Reddy Affiliation To Opposition Major Party (Out Of Government) (India), who Affiliation To Christian Democratic Party?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "22515",
+  "question": "When did Sami Hafez Anan Affiliation To Supreme Council of the Armed Forces start?",
+  "answer_type": "timestamp_start",
+  "level": "simple"
+ },
+ {
+  "key": "8353",
+  "question": "Cabinet (Sierra Leone) is Affiliation To by who from beginning of time to 2001-12-31?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "54648",
+  "question": "At the same time Ana Comoana finish Affiliation To Manica, in which organisation Artis Pabriks finishes Affiliation To",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "31004",
+  "question": "Which organisation is Affiliation Toed Shoeb Ali while Einars Repse Affiliation To Ministry of Finance?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "39627",
+  "question": "At the same time Islamic Student Forum Affiliation To Education (Bangladesh), in which organisation Ceylon Workers Congress Affiliation To?",
+  "answer_type": "object",
+  "level": "medium"
+ },
+ {
+  "key": "11809",
+  "question": "Who Affiliation To Development NGOs (Armenia) from beginning of time to end of time?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "44283",
+  "question": "Who Affiliation To Senate of Brazil 4395 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} James Soong Affiliation To Opposition Major Party (Out Of Government) (Taiwan)?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "22717",
+  "question": "Who Affiliation To (National) Major Party (South Korea) from 2007-08-05 to 2008-02-16?",
+  "answer_type": "subject",
+  "level": "simple"
+ },
+ {
+  "key": "35990",
+  "question": "Who Affiliation To Government Major Party (In Government) (Thailand) 161 days {'relation': 'X > Y', 'description': 'X is preceded by Y', 'category': 'tr', 'code': 'tr-13', 'semantic': 'after'} Thomas William Cain Affiliation To Elite (United Kingdom)?",
+  "answer_type": "subject",
+  "level": "medium"
+ },
+ {
+  "key": "61846",
+  "question": "Mohamed Noor Affiliation To which organisation, equal Rentrak Corp Affiliation To Consulting / Financial Services Business (Multi-National Corporations), equal Sampson Parker Affiliation To Government (Nigeria)?",
+  "answer_type": "object",
+  "level": "complex"
+ }
+]

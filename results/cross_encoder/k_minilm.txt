@@ -1,0 +1,1 @@
+100  (rule of the registration: K=100 unless more than 4 h; measured 2.09 h)

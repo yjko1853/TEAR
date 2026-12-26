@@ -1,0 +1,16 @@
+base,variant,group,n,base_hit1,variant_hit1,diff,ci_lo,ci_hi,mcnemar_p,gained,lost
+kgx0_tear_window_date_dr,kgxc_tear_window_date_dr,all,600,0.505,0.505,0.0,0.0,0.0,1.0,0,0
+kgx0_tear_window_date_dr,kgxc_tear_window_date_dr,entity,600,0.505,0.505,0.0,0.0,0.0,1.0,0,0
+kgx0_tear_window_date_dr,kgxc_tear_window_date_dr,qtype=after_first,200,0.52,0.52,0.0,0.0,0.0,1.0,0,0
+kgx0_tear_window_date_dr,kgxc_tear_window_date_dr,qtype=before_last,200,0.535,0.535,0.0,0.0,0.0,1.0,0,0
+kgx0_tear_window_date_dr,kgxc_tear_window_date_dr,qtype=equal_multi,200,0.46,0.46,0.0,0.0,0.0,1.0,0,0
+tear_window_date_dr,kgxc_tear_window_date_dr,all,600,0.18166666666666667,0.505,0.3233333333333333,0.2833333333333333,0.36333333333333334,1.812705181904088e-40,202,8
+tear_window_date_dr,kgxc_tear_window_date_dr,entity,600,0.18166666666666667,0.505,0.3233333333333333,0.2833333333333333,0.36333333333333334,1.812705181904088e-40,202,8
+tear_window_date_dr,kgxc_tear_window_date_dr,qtype=after_first,200,0.185,0.52,0.335,0.265,0.405,2.516720124944167e-14,71,4
+tear_window_date_dr,kgxc_tear_window_date_dr,qtype=before_last,200,0.165,0.535,0.37,0.3,0.44,3.3048379840887954e-16,77,3
+tear_window_date_dr,kgxc_tear_window_date_dr,qtype=equal_multi,200,0.195,0.46,0.265,0.205,0.33,2.3547569682742985e-12,54,1
+tear_window_date_dr,kgx0_tear_window_date_dr,all,600,0.18166666666666667,0.505,0.3233333333333333,0.2833333333333333,0.36333333333333334,1.812705181904088e-40,202,8
+tear_window_date_dr,kgx0_tear_window_date_dr,entity,600,0.18166666666666667,0.505,0.3233333333333333,0.2833333333333333,0.36333333333333334,1.812705181904088e-40,202,8
+tear_window_date_dr,kgx0_tear_window_date_dr,qtype=after_first,200,0.185,0.52,0.335,0.265,0.405,2.516720124944167e-14,71,4
+tear_window_date_dr,kgx0_tear_window_date_dr,qtype=before_last,200,0.165,0.535,0.37,0.3,0.44,3.3048379840887954e-16,77,3
+tear_window_date_dr,kgx0_tear_window_date_dr,qtype=equal_multi,200,0.195,0.46,0.265,0.205,0.33,2.3547569682742985e-12,54,1

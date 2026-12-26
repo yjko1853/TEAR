@@ -1,0 +1,10 @@
+candidate,qtype,answer_type,n,changed_top1,kgp_hits,new_hits,gains,losses,hit1_kgp,hit1_new
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),after_first,entity,1000,7,789,790,1,0,0.789,0.79
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),before_after,entity,1000,30,772,790,19,1,0.772,0.79
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),before_last,entity,1000,2,808,808,0,0,0.808,0.808
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),equal,entity,1000,123,796,898,102,0,0.796,0.898
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),equal,time,600,0,537,537,0,0,0.895,0.895
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),equal_multi,entity,600,0,437,437,0,0,0.7283333333333334,0.7283333333333334
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),first_last,entity,432,121,218,285,69,2,0.5046296296296297,0.6597222222222222
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),first_last,time,1568,7,1357,1357,0,0,0.8654336734693877,0.8654336734693877
+kgx0 = kgp + E1 + E2 + F1 (no tie rule),ALL,,7200,290,5714,5902,191,3,0.7936111111111112,0.8197222222222222

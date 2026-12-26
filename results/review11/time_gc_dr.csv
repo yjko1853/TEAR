@@ -1,0 +1,4 @@
+stage,total_s,per_question_ms,n
+"DR masks (direction, relation cues) on the top-1000 pool",81.48024920898024,1.4927496923820212,54584
+TEAR+GC+DR pool scores and top-30 sort,6.899560249992646,0.12640261340306036,54584
+group completion with relation cues (KG lookups),66.06631037499756,1.210360368880946,54584

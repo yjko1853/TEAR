@@ -1,0 +1,13 @@
+dataset,sample,setting,n,main lookup applicable,top-15 list changed,top-1 fact changed,changed after_first,changed before_after,changed before_last,changed equal,changed equal_multi,changed first_last
+icews18,all questions,kg_hardwindow_date,6000,2410,2201,2186,902,391,908,0,0,0
+icews18,all questions,kg_tear_window_date,6000,2410,1791,1772,691,371,729,0,0,0
+icews18,all questions,kgp_hardwindow_date,6000,2410,3088,3066,902,391,908,0,887,0
+icews18,all questions,kgp_tear_window_date,6000,2410,2506,2300,691,371,729,0,715,0
+icews18,"reader sample (6,000)",kg_hardwindow_date,6000,2410,2201,2186,902,391,908,0,0,0
+icews18,"reader sample (6,000)",kg_tear_window_date,6000,2410,1791,1772,691,371,729,0,0,0
+icews18,"reader sample (6,000)",kgp_hardwindow_date,6000,2410,3088,3066,902,391,908,0,887,0
+icews18,"reader sample (6,000)",kgp_tear_window_date,6000,2410,2506,2300,691,371,729,0,715,0
+icews18,"reader slice (first 2,000 of the shuffle)",kg_hardwindow_date,2000,800,723,718,299,131,293,0,0,0
+icews18,"reader slice (first 2,000 of the shuffle)",kg_tear_window_date,2000,800,586,580,233,126,227,0,0,0
+icews18,"reader slice (first 2,000 of the shuffle)",kgp_hardwindow_date,2000,800,1026,1019,299,131,293,0,303,0
+icews18,"reader slice (first 2,000 of the shuffle)",kgp_tear_window_date,2000,800,827,756,233,126,227,0,241,0

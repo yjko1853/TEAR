@@ -1,0 +1,128 @@
+setting,set,cause,n,share
+TEAR+GC,lost,A anchor phrase not found,25,0.28735632183908044
+TEAR+GC,lost,"B found, not resolved",2,0.022988505747126436
+TEAR+GC,lost,C other anchor entity,3,0.034482758620689655
+TEAR+GC,lost,D other topic entity,19,0.21839080459770116
+TEAR+GC,lost,E other answer slot,21,0.2413793103448276
+TEAR+GC,lost,F other anchor relation,13,0.14942528735632185
+TEAR+GC,lost,H other first/last cue,2,0.022988505747126436
+TEAR+GC,lost,I same inputs,2,0.022988505747126436
+TEAR+GC,gained,C other anchor entity,1,0.07692307692307693
+TEAR+GC,gained,E other answer slot,5,0.38461538461538464
+TEAR+GC,gained,F other anchor relation,7,0.5384615384615384
+TEAR+GC,all valid,A anchor phrase not found,33,0.07517084282460136
+TEAR+GC,all valid,"B found, not resolved",4,0.009111617312072893
+TEAR+GC,all valid,C other anchor entity,7,0.015945330296127564
+TEAR+GC,all valid,D other topic entity,29,0.06605922551252848
+TEAR+GC,all valid,E other answer slot,54,0.12300683371298406
+TEAR+GC,all valid,F other anchor relation,24,0.05466970387243736
+TEAR+GC,all valid,H other first/last cue,50,0.11389521640091116
+TEAR+GC,all valid,I same inputs,218,0.49658314350797267
+TEAR+GC,all valid,Z no anchor phrase in the original,20,0.04555808656036447
+TEAR+GC+DR,lost,A anchor phrase not found,25,0.28735632183908044
+TEAR+GC+DR,lost,"B found, not resolved",1,0.011494252873563218
+TEAR+GC+DR,lost,C other anchor entity,3,0.034482758620689655
+TEAR+GC+DR,lost,D other topic entity,20,0.22988505747126436
+TEAR+GC+DR,lost,E other answer slot,21,0.2413793103448276
+TEAR+GC+DR,lost,F other anchor relation,13,0.14942528735632185
+TEAR+GC+DR,lost,H other first/last cue,2,0.022988505747126436
+TEAR+GC+DR,lost,I same inputs,2,0.022988505747126436
+TEAR+GC+DR,gained,C other anchor entity,1,0.07692307692307693
+TEAR+GC+DR,gained,E other answer slot,5,0.38461538461538464
+TEAR+GC+DR,gained,F other anchor relation,7,0.5384615384615384
+TEAR+GC+DR,all valid,A anchor phrase not found,33,0.07517084282460136
+TEAR+GC+DR,all valid,"B found, not resolved",4,0.009111617312072893
+TEAR+GC+DR,all valid,C other anchor entity,7,0.015945330296127564
+TEAR+GC+DR,all valid,D other topic entity,29,0.06605922551252848
+TEAR+GC+DR,all valid,E other answer slot,54,0.12300683371298406
+TEAR+GC+DR,all valid,F other anchor relation,24,0.05466970387243736
+TEAR+GC+DR,all valid,H other first/last cue,50,0.11389521640091116
+TEAR+GC+DR,all valid,I same inputs,218,0.49658314350797267
+TEAR+GC+DR,all valid,Z no anchor phrase in the original,20,0.04555808656036447
+TEAR+GC+DR,lost-detail,E other answer slot,3036861,object -> subject
+TEAR+GC+DR,lost-detail,F other anchor relation,3044007,"Return, release person(s) -> Host a visit"
+TEAR+GC+DR,lost-detail,D other topic entity,3045686,leading Following/Prior to: Ivan Gasparovic -> Cambodia
+TEAR+GC+DR,lost-detail,D other topic entity,3032370,leading Following/Prior to: Nguyen Xuan Phuc -> China
+TEAR+GC+DR,lost-detail,D other topic entity,3017597,leading Following/Prior to: Cabinet / Council of Ministers / Advisors (Australia) -> China
+TEAR+GC+DR,lost-detail,D other topic entity,3015343,leading Following/Prior to: UN Security Council -> Kuwait
+TEAR+GC+DR,lost-detail,E other answer slot,3026200,object -> subject
+TEAR+GC+DR,lost-detail,D other topic entity,3005415,leading Following/Prior to: Xi Jinping -> Thailand
+TEAR+GC+DR,lost-detail,I same inputs,3039455,
+TEAR+GC+DR,lost-detail,E other answer slot,3033646,object -> subject
+TEAR+GC+DR,lost-detail,F other anchor relation,3031092,Praise or endorse -> Criticize or denounce
+TEAR+GC+DR,lost-detail,E other answer slot,3008454,object -> subject
+TEAR+GC+DR,lost-detail,F other anchor relation,3019141,Praise or endorse -> Make a visit
+TEAR+GC+DR,lost-detail,E other answer slot,3037471,object -> subject
+TEAR+GC+DR,lost-detail,D other topic entity,3040609,leading Following/Prior to: Government (Sudan) -> Sudan
+TEAR+GC+DR,lost-detail,F other anchor relation,3048902,Make optimistic comment -> Make statement
+TEAR+GC+DR,lost-detail,F other anchor relation,3032225,Make an appeal or request -> Engage in negotiation
+TEAR+GC+DR,lost-detail,D other topic entity,3037797,leading Following/Prior to: South Sudan -> China
+TEAR+GC+DR,lost-detail,D other topic entity,3033271,leading Following/Prior to: Business (Germany) -> Iraq
+TEAR+GC+DR,lost-detail,D other topic entity,3006634,leading Following/Prior to: Moro Islamic Liberation Front -> Malaysia
+TEAR+GC+DR,lost-detail,D other topic entity,3005964,leading Following/Prior to: Mulatu Teshome -> Iraq
+TEAR+GC+DR,lost-detail,D other topic entity,3049225,leading Following/Prior to: Abdel Fattah Al-Sisi -> China
+TEAR+GC+DR,lost-detail,D other topic entity,3035965,leading Following/Prior to: United Arab Emirates -> Oman
+TEAR+GC+DR,lost-detail,F other anchor relation,3050721,Host a visit -> Make a visit
+TEAR+GC+DR,lost-detail,D other topic entity,3028354,leading Following/Prior to: Kuwait -> Men (United States)
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3037921,preceding
+TEAR+GC+DR,lost-detail,E other answer slot,3047564,object -> subject
+TEAR+GC+DR,lost-detail,D other topic entity,3045425,other: Head of Government (Bahrain) -> Kuwait
+TEAR+GC+DR,lost-detail,D other topic entity,3012299,other: Men (United States) -> Iraq
+TEAR+GC+DR,lost-detail,H other first/last cue,3010944,last -> None
+TEAR+GC+DR,lost-detail,F other anchor relation,3014933,Express intent to engage in diplomatic cooperation (such as policy support) -> Express intent to meet or negotiate
+TEAR+GC+DR,lost-detail,E other answer slot,3016832,subject -> object
+TEAR+GC+DR,lost-detail,E other answer slot,3047663,subject -> object
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3032896,preceding
+TEAR+GC+DR,lost-detail,C other anchor entity,3013380,phrase changed: Economist (China) (mention) -> Der Spiegel (embedding)
+TEAR+GC+DR,lost-detail,E other answer slot,3005826,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3019078,preceding
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3033800,preceding
+TEAR+GC+DR,lost-detail,E other answer slot,3034107,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3037783,other
+TEAR+GC+DR,lost-detail,F other anchor relation,3019729,Express intent to meet or negotiate -> Make a visit
+TEAR+GC+DR,lost-detail,I same inputs,3016706,
+TEAR+GC+DR,lost-detail,E other answer slot,3039763,object -> subject
+TEAR+GC+DR,lost-detail,F other anchor relation,3041845,Express intent to cooperate -> Consult
+TEAR+GC+DR,lost-detail,F other anchor relation,3039262,Express intent to engage in diplomatic cooperation (such as policy support) -> Engage in diplomatic cooperation
+TEAR+GC+DR,lost-detail,E other answer slot,3053728,object -> subject
+TEAR+GC+DR,lost-detail,E other answer slot,3007837,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3019905,preceding
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3022659,preceding
+TEAR+GC+DR,lost-detail,E other answer slot,3008792,subject -> object
+TEAR+GC+DR,lost-detail,E other answer slot,3044567,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3002730,preceding
+TEAR+GC+DR,lost-detail,E other answer slot,3044604,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3049631,preceding
+TEAR+GC+DR,lost-detail,H other first/last cue,3008579,last -> None
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3027301,preceding
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3039618,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3014964,same period without preposition
+TEAR+GC+DR,lost-detail,E other answer slot,3040393,object -> subject
+TEAR+GC+DR,lost-detail,D other topic entity,3053396,"In which ..., read as leading phrase: Mahmoud Ahmadinejad -> Thailand"
+TEAR+GC+DR,lost-detail,D other topic entity,3042677,"In which ..., read as leading phrase: Head of Government (Uruguay) -> China"
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3050431,same period without preposition
+TEAR+GC+DR,lost-detail,D other topic entity,3003055,other: Citizen (United Kingdom) -> China
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3006196,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3006602,same period without preposition
+TEAR+GC+DR,lost-detail,F other anchor relation,3012583,Make optimistic comment -> Praise or endorse
+TEAR+GC+DR,lost-detail,F other anchor relation,3023068,Make an appeal or request -> Praise or endorse
+TEAR+GC+DR,lost-detail,"B found, not resolved",3036294,no_anchor_entity (orig resolved); phrase 'the dissident of China' -> 'when a dissident was dissipated'
+TEAR+GC+DR,lost-detail,D other topic entity,3009678,other: Governor (Kenya) -> Head of Government (Kenya)
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3029750,same period without preposition
+TEAR+GC+DR,lost-detail,F other anchor relation,3037412,Express intent to meet or negotiate -> Engage in negotiation
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3001395,same period without preposition
+TEAR+GC+DR,lost-detail,D other topic entity,3026123,other: Citizen (Thailand) -> Thailand
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3045472,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3028537,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3036122,same period without preposition
+TEAR+GC+DR,lost-detail,E other answer slot,3043688,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3047501,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3044984,same period without preposition
+TEAR+GC+DR,lost-detail,E other answer slot,3016583,subject -> object
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3008444,same period without preposition
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3026326,same period without preposition
+TEAR+GC+DR,lost-detail,E other answer slot,3000479,subject -> object
+TEAR+GC+DR,lost-detail,C other anchor entity,3045161,phrase changed: Media Personnel (Liberia) (mention) -> Media (Liberia) (mention)
+TEAR+GC+DR,lost-detail,E other answer slot,3053291,object -> subject
+TEAR+GC+DR,lost-detail,A anchor phrase not found,3043847,same period without preposition
+TEAR+GC+DR,lost-detail,C other anchor entity,3039608,phrase changed: Justice Department/Ministery (Vietnam) (mention) -> Vietnam (mention)

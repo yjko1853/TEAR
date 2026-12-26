@@ -1,0 +1,239 @@
+dataset,setting,group,n,llmfree_hit1
+multitq_orig,tear_window_date,all,54584,0.6334090575992964
+multitq_orig,tear_window_date,after_first,6266,0.24704755825087776
+multitq_orig,tear_window_date,before_after,11073,0.6505012191817936
+multitq_orig,tear_window_date,before_last,6247,0.2553225548263166
+multitq_orig,tear_window_date,equal,17311,0.8179192421003986
+multitq_orig,tear_window_date,equal_multi,3207,0.39881509198628
+multitq_orig,tear_window_date,first_last,10480,0.8387404580152672
+multitq_orig,tear_window_date,Multiple,15720,0.2812977099236641
+multitq_orig,tear_window_date,Single,38864,0.7758336764100453
+multitq_orig,tear_window_date,entity,38700,0.5400775193798449
+multitq_orig,tear_window_date,time,15884,0.860803324099723
+multitq_orig,tear_window_date,after_first / entity,6266,0.24704755825087776
+multitq_orig,tear_window_date,before_after / entity,11073,0.6505012191817936
+multitq_orig,tear_window_date,before_last / entity,6247,0.2553225548263166
+multitq_orig,tear_window_date,equal / entity,11288,0.7961552090715804
+multitq_orig,tear_window_date,equal / time,6023,0.8587082849078532
+multitq_orig,tear_window_date,equal_multi / entity,3207,0.39881509198628
+multitq_orig,tear_window_date,first_last / entity,619,0.4668820678513732
+multitq_orig,tear_window_date,first_last / time,9861,0.8620829530473583
+multitq_orig,tear_window_date,top-15 list differs from the list without promote,24039,0.5229418861017513
+multitq_orig,tear_window_date,"reader sample (6,000)",6000,0.526
+multitq_orig,tear_window_date,"reader sample (6,000): after_first",1000,0.218
+multitq_orig,tear_window_date,"reader sample (6,000): before_after",1000,0.627
+multitq_orig,tear_window_date,"reader sample (6,000): before_last",1000,0.262
+multitq_orig,tear_window_date,"reader sample (6,000): equal",1000,0.823
+multitq_orig,tear_window_date,"reader sample (6,000): equal_multi",1000,0.378
+multitq_orig,tear_window_date,"reader sample (6,000): first_last",1000,0.848
+multitq_orig,tear_window_date,"stronger-reader sample (1,200)",1200,0.5216666666666666
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): after_first",200,0.195
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): before_after",200,0.615
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): before_last",200,0.28
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): equal",200,0.83
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): equal_multi",200,0.355
+multitq_orig,tear_window_date,"stronger-reader sample (1,200): first_last",200,0.855
+multitq_orig,tear_window_promote_date,all,54584,0.6688223655283599
+multitq_orig,tear_window_promote_date,after_first,6266,0.38461538461538464
+multitq_orig,tear_window_promote_date,before_after,11073,0.6505012191817936
+multitq_orig,tear_window_promote_date,before_last,6247,0.39522971026092524
+multitq_orig,tear_window_promote_date,equal,17311,0.8179192421003986
+multitq_orig,tear_window_promote_date,equal_multi,3207,0.44059869036482696
+multitq_orig,tear_window_promote_date,first_last,10480,0.8447519083969466
+multitq_orig,tear_window_promote_date,Multiple,15720,0.40025445292620865
+multitq_orig,tear_window_promote_date,Single,38864,0.7774547138740222
+multitq_orig,tear_window_promote_date,entity,38700,0.5909043927648578
+multitq_orig,tear_window_promote_date,time,15884,0.8586628053387056
+multitq_orig,tear_window_promote_date,after_first / entity,6266,0.38461538461538464
+multitq_orig,tear_window_promote_date,before_after / entity,11073,0.6505012191817936
+multitq_orig,tear_window_promote_date,before_last / entity,6247,0.39522971026092524
+multitq_orig,tear_window_promote_date,equal / entity,11288,0.7961552090715804
+multitq_orig,tear_window_promote_date,equal / time,6023,0.8587082849078532
+multitq_orig,tear_window_promote_date,equal_multi / entity,3207,0.44059869036482696
+multitq_orig,tear_window_promote_date,first_last / entity,619,0.6235864297253635
+multitq_orig,tear_window_promote_date,first_last / time,9861,0.8586350268735422
+multitq_orig,tear_window_promote_date,top-15 list differs from the list without promote,24039,0.6033944839635592
+multitq_orig,tear_window_promote_date,"reader sample (6,000)",6000,0.5803333333333334
+multitq_orig,tear_window_promote_date,"reader sample (6,000): after_first",1000,0.366
+multitq_orig,tear_window_promote_date,"reader sample (6,000): before_after",1000,0.627
+multitq_orig,tear_window_promote_date,"reader sample (6,000): before_last",1000,0.385
+multitq_orig,tear_window_promote_date,"reader sample (6,000): equal",1000,0.823
+multitq_orig,tear_window_promote_date,"reader sample (6,000): equal_multi",1000,0.426
+multitq_orig,tear_window_promote_date,"reader sample (6,000): first_last",1000,0.855
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200)",1200,0.5616666666666666
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): after_first",200,0.295
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): before_after",200,0.615
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): before_last",200,0.34
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): equal",200,0.83
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): equal_multi",200,0.43
+multitq_orig,tear_window_promote_date,"stronger-reader sample (1,200): first_last",200,0.86
+multitq_orig,kgp_tear_window_date,all,54584,0.7939506082368459
+multitq_orig,kgp_tear_window_date,after_first,6266,0.7328439195659112
+multitq_orig,kgp_tear_window_date,before_after,11073,0.7896685631716789
+multitq_orig,kgp_tear_window_date,before_last,6247,0.7582839763086281
+multitq_orig,kgp_tear_window_date,equal,17311,0.8179192421003986
+multitq_orig,kgp_tear_window_date,equal_multi,3207,0.7218584346741503
+multitq_orig,kgp_tear_window_date,first_last,10480,0.8387404580152672
+multitq_orig,kgp_tear_window_date,Multiple,15720,0.7407124681933842
+multitq_orig,kgp_tear_window_date,Single,38864,0.8154847673939893
+multitq_orig,kgp_tear_window_date,entity,38700,0.7665116279069767
+multitq_orig,kgp_tear_window_date,time,15884,0.860803324099723
+multitq_orig,kgp_tear_window_date,after_first / entity,6266,0.7328439195659112
+multitq_orig,kgp_tear_window_date,before_after / entity,11073,0.7896685631716789
+multitq_orig,kgp_tear_window_date,before_last / entity,6247,0.7582839763086281
+multitq_orig,kgp_tear_window_date,equal / entity,11288,0.7961552090715804
+multitq_orig,kgp_tear_window_date,equal / time,6023,0.8587082849078532
+multitq_orig,kgp_tear_window_date,equal_multi / entity,3207,0.7218584346741503
+multitq_orig,kgp_tear_window_date,first_last / entity,619,0.4668820678513732
+multitq_orig,kgp_tear_window_date,first_last / time,9861,0.8620829530473583
+multitq_orig,kgp_tear_window_date,top-15 list differs from the list without promote,24039,0.7825616706185782
+multitq_orig,kgp_tear_window_date,"reader sample (6,000)",6000,0.7726666666666666
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): after_first",1000,0.726
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): before_after",1000,0.769
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): before_last",1000,0.768
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): equal",1000,0.823
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): equal_multi",1000,0.702
+multitq_orig,kgp_tear_window_date,"reader sample (6,000): first_last",1000,0.848
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200)",1200,0.7633333333333333
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): after_first",200,0.685
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): before_after",200,0.77
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): before_last",200,0.755
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): equal",200,0.83
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): equal_multi",200,0.685
+multitq_orig,kgp_tear_window_date,"stronger-reader sample (1,200): first_last",200,0.855
+multitq_orig,kgp_tear_window_promote_date,all,54584,0.7973215594313352
+multitq_orig,kgp_tear_window_promote_date,after_first,6266,0.7330035110118097
+multitq_orig,kgp_tear_window_promote_date,before_after,11073,0.7896685631716789
+multitq_orig,kgp_tear_window_promote_date,before_last,6247,0.7586041299823916
+multitq_orig,kgp_tear_window_promote_date,equal,17311,0.8179192421003986
+multitq_orig,kgp_tear_window_promote_date,equal_multi,3207,0.7586529466791394
+multitq_orig,kgp_tear_window_promote_date,first_last,10480,0.8447519083969466
+multitq_orig,kgp_tear_window_promote_date,Multiple,15720,0.7484096692111959
+multitq_orig,kgp_tear_window_promote_date,Single,38864,0.8171058048579662
+multitq_orig,kgp_tear_window_promote_date,entity,38700,0.7721447028423772
+multitq_orig,kgp_tear_window_promote_date,time,15884,0.8586628053387056
+multitq_orig,kgp_tear_window_promote_date,after_first / entity,6266,0.7330035110118097
+multitq_orig,kgp_tear_window_promote_date,before_after / entity,11073,0.7896685631716789
+multitq_orig,kgp_tear_window_promote_date,before_last / entity,6247,0.7586041299823916
+multitq_orig,kgp_tear_window_promote_date,equal / entity,11288,0.7961552090715804
+multitq_orig,kgp_tear_window_promote_date,equal / time,6023,0.8587082849078532
+multitq_orig,kgp_tear_window_promote_date,equal_multi / entity,3207,0.7586529466791394
+multitq_orig,kgp_tear_window_promote_date,first_last / entity,619,0.6235864297253635
+multitq_orig,kgp_tear_window_promote_date,first_last / time,9861,0.8586350268735422
+multitq_orig,kgp_tear_window_promote_date,top-15 list differs from the list without promote,24039,0.7902158991638587
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000)",6000,0.7805
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): after_first",1000,0.726
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): before_after",1000,0.769
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): before_last",1000,0.766
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): equal",1000,0.823
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): equal_multi",1000,0.744
+multitq_orig,kgp_tear_window_promote_date,"reader sample (6,000): first_last",1000,0.855
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200)",1200,0.7741666666666667
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): after_first",200,0.685
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): before_after",200,0.77
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): before_last",200,0.75
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): equal",200,0.83
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): equal_multi",200,0.75
+multitq_orig,kgp_tear_window_promote_date,"stronger-reader sample (1,200): first_last",200,0.86
+multitq_orig,kgx0_tear_window_date,all,54584,0.8219258390737212
+multitq_orig,kgx0_tear_window_date,after_first,6266,0.7326843281200127
+multitq_orig,kgx0_tear_window_date,before_after,11073,0.8059243204190373
+multitq_orig,kgx0_tear_window_date,before_last,6247,0.7582839763086281
+multitq_orig,kgx0_tear_window_date,equal,17311,0.8907630986078217
+multitq_orig,kgx0_tear_window_date,equal_multi,3207,0.7218584346741503
+multitq_orig,kgx0_tear_window_date,first_last,10480,0.8470419847328244
+multitq_orig,kgx0_tear_window_date,Multiple,15720,0.7406488549618321
+multitq_orig,kgx0_tear_window_date,Single,38864,0.8548013585837794
+multitq_orig,kgx0_tear_window_date,entity,38700,0.8059689922480621
+multitq_orig,kgx0_tear_window_date,time,15884,0.860803324099723
+multitq_orig,kgx0_tear_window_date,after_first / entity,6266,0.7326843281200127
+multitq_orig,kgx0_tear_window_date,before_after / entity,11073,0.8059243204190373
+multitq_orig,kgx0_tear_window_date,before_last / entity,6247,0.7582839763086281
+multitq_orig,kgx0_tear_window_date,equal / entity,11288,0.9078667611622963
+multitq_orig,kgx0_tear_window_date,equal / time,6023,0.8587082849078532
+multitq_orig,kgx0_tear_window_date,equal_multi / entity,3207,0.7218584346741503
+multitq_orig,kgx0_tear_window_date,first_last / entity,619,0.6074313408723748
+multitq_orig,kgx0_tear_window_date,first_last / time,9861,0.8620829530473583
+multitq_orig,kgx0_tear_window_date,top-15 list differs from the list without promote,24039,0.7860143932775906
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000)",6000,0.7898333333333334
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): after_first",1000,0.726
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): before_after",1000,0.784
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): before_last",1000,0.768
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): equal",1000,0.903
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): equal_multi",1000,0.702
+multitq_orig,kgx0_tear_window_date,"reader sample (6,000): first_last",1000,0.856
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200)",1200,0.7825
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): after_first",200,0.685
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): before_after",200,0.785
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): before_last",200,0.755
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): equal",200,0.915
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): equal_multi",200,0.685
+multitq_orig,kgx0_tear_window_date,"stronger-reader sample (1,200): first_last",200,0.87
+multitq_orig,kgx0_tear_window_promote_date,all,54584,0.824417411695735
+multitq_orig,kgx0_tear_window_promote_date,after_first,6266,0.7328439195659112
+multitq_orig,kgx0_tear_window_promote_date,before_after,11073,0.8059243204190373
+multitq_orig,kgx0_tear_window_promote_date,before_last,6247,0.7586041299823916
+multitq_orig,kgx0_tear_window_promote_date,equal,17311,0.8907630986078217
+multitq_orig,kgx0_tear_window_promote_date,equal_multi,3207,0.7586529466791394
+multitq_orig,kgx0_tear_window_promote_date,first_last,10480,0.8484732824427481
+multitq_orig,kgx0_tear_window_promote_date,Multiple,15720,0.7483460559796438
+multitq_orig,kgx0_tear_window_promote_date,Single,38864,0.8551873198847262
+multitq_orig,kgx0_tear_window_promote_date,entity,38700,0.8103617571059432
+multitq_orig,kgx0_tear_window_promote_date,time,15884,0.8586628053387056
+multitq_orig,kgx0_tear_window_promote_date,after_first / entity,6266,0.7328439195659112
+multitq_orig,kgx0_tear_window_promote_date,before_after / entity,11073,0.8059243204190373
+multitq_orig,kgx0_tear_window_promote_date,before_last / entity,6247,0.7586041299823916
+multitq_orig,kgx0_tear_window_promote_date,equal / entity,11288,0.9078667611622963
+multitq_orig,kgx0_tear_window_promote_date,equal / time,6023,0.8587082849078532
+multitq_orig,kgx0_tear_window_promote_date,equal_multi / entity,3207,0.7586529466791394
+multitq_orig,kgx0_tear_window_promote_date,first_last / entity,619,0.6865912762520194
+multitq_orig,kgx0_tear_window_promote_date,first_last / time,9861,0.8586350268735422
+multitq_orig,kgx0_tear_window_promote_date,top-15 list differs from the list without promote,24039,0.7916718665501893
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000)",6000,0.7973333333333333
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): after_first",1000,0.726
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): before_after",1000,0.784
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): before_last",1000,0.766
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): equal",1000,0.903
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): equal_multi",1000,0.744
+multitq_orig,kgx0_tear_window_promote_date,"reader sample (6,000): first_last",1000,0.861
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200)",1200,0.7916666666666666
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): after_first",200,0.685
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): before_after",200,0.785
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): before_last",200,0.75
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): equal",200,0.915
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): equal_multi",200,0.75
+multitq_orig,kgx0_tear_window_promote_date,"stronger-reader sample (1,200): first_last",200,0.865
+multitq_orig,kgx0_hardwindow_date,all,54584,0.7876483951341052
+multitq_orig,kgx0_hardwindow_date,after_first,6266,0.7317267794446217
+multitq_orig,kgx0_hardwindow_date,before_after,11073,0.8003251151449472
+multitq_orig,kgx0_hardwindow_date,before_last,6247,0.7565231311029295
+multitq_orig,kgx0_hardwindow_date,equal,17311,0.8907630986078217
+multitq_orig,kgx0_hardwindow_date,equal_multi,3207,0.748051138135329
+multitq_orig,kgx0_hardwindow_date,first_last,10480,0.6680343511450382
+multitq_orig,kgx0_hardwindow_date,Multiple,15720,0.7449109414758269
+multitq_orig,kgx0_hardwindow_date,Single,38864,0.8049351585014409
+multitq_orig,kgx0_hardwindow_date,entity,38700,0.8074418604651162
+multitq_orig,kgx0_hardwindow_date,time,15884,0.7394233190632082
+multitq_orig,kgx0_hardwindow_date,after_first / entity,6266,0.7317267794446217
+multitq_orig,kgx0_hardwindow_date,before_after / entity,11073,0.8003251151449472
+multitq_orig,kgx0_hardwindow_date,before_last / entity,6247,0.7565231311029295
+multitq_orig,kgx0_hardwindow_date,equal / entity,11288,0.9078667611622963
+multitq_orig,kgx0_hardwindow_date,equal / time,6023,0.8587082849078532
+multitq_orig,kgx0_hardwindow_date,equal_multi / entity,3207,0.748051138135329
+multitq_orig,kgx0_hardwindow_date,first_last / entity,619,0.691437802907916
+multitq_orig,kgx0_hardwindow_date,first_last / time,9861,0.6665652570733192
+multitq_orig,kgx0_hardwindow_date,top-15 list differs from the list without promote,24039,0.7111360705520197
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000)",6000,0.7631666666666667
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): after_first",1000,0.725
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): before_after",1000,0.777
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): before_last",1000,0.763
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): equal",1000,0.903
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): equal_multi",1000,0.723
+multitq_orig,kgx0_hardwindow_date,"reader sample (6,000): first_last",1000,0.688
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200)",1200,0.7525
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): after_first",200,0.685
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): before_after",200,0.78
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): before_last",200,0.75
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): equal",200,0.915
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): equal_multi",200,0.71
+multitq_orig,kgx0_hardwindow_date,"stronger-reader sample (1,200): first_last",200,0.675

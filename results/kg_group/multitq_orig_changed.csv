@@ -1,0 +1,13 @@
+dataset,sample,setting,n,main lookup applicable,top-15 list changed,top-1 fact changed,changed after_first,changed before_after,changed before_last,changed equal,changed equal_multi,changed first_last
+multitq_orig,all questions,kg_hardwindow_date,54584,16864,16164,16141,5976,4202,5986,0,0,0
+multitq_orig,all questions,kg_tear_window_date,54584,16864,13490,13136,4788,3953,4749,0,0,0
+multitq_orig,all questions,kgp_hardwindow_date,54584,16864,18908,18869,5976,4202,5986,0,2744,0
+multitq_orig,all questions,kgp_tear_window_date,54584,16864,15176,14479,4788,3953,4749,0,1686,0
+multitq_orig,"reader sample (6,000)",kg_hardwindow_date,6000,2399,2309,2305,955,391,963,0,0,0
+multitq_orig,"reader sample (6,000)",kg_tear_window_date,6000,2399,1924,1871,787,376,761,0,0,0
+multitq_orig,"reader sample (6,000)",kgp_hardwindow_date,6000,2399,3164,3156,955,391,963,0,855,0
+multitq_orig,"reader sample (6,000)",kgp_tear_window_date,6000,2399,2452,2301,787,376,761,0,528,0
+multitq_orig,"stronger-reader sample (1,200)",kg_hardwindow_date,1200,471,456,455,192,71,193,0,0,0
+multitq_orig,"stronger-reader sample (1,200)",kg_tear_window_date,1200,471,379,364,164,68,147,0,0,0
+multitq_orig,"stronger-reader sample (1,200)",kgp_hardwindow_date,1200,471,626,625,192,71,193,0,170,0
+multitq_orig,"stronger-reader sample (1,200)",kgp_tear_window_date,1200,471,486,453,164,68,147,0,107,0

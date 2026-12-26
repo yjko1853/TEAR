@@ -238,3 +238,85 @@ def period_bounds(days: int, granularity: str) -> tuple[int, int]:
     else:
         lo, hi = date(dt.year, 1, 1), date(dt.year, 12, 31)
     return (lo - _EPOCH).days, (hi - _EPOCH).days
+
+
+# --------------------------------------------------------------------------- stated period: 'in 2014', 'on 22 February 2010'
+# Added 2026-11-21 (results/prereg_date_window.md; forms and orders fixed on the MultiTQ dev split,
+# scripts/31_date_window_dev_design.py -> results/date_window_dev_design.csv; the test split was not used for them).
+# A date that follows 'in' or 'on' names the period the fact must lie in: a day, a month or a year. The window and TR's
+# valid candidates use it exactly like a same-period anchor (features.py, date_window=True).
+_MON_RX = r"(?:" + _MON_V2 + r")\b\.?"
+_YEAR_WORDS = r"(?:(?:the\s+)?year\s+(?:of\s+)?)?"
+_ORD = r"(?:st|nd|rd|th)?"
+
+
+def _period_patterns(anywhere: bool, year_phrase: bool, dotted: str):
+    lead = r"(?<![\w-])" if anywhere else r"(?<![\w-])(?:in|on)\s+"
+    yw = _YEAR_WORDS if year_phrase else ""
+    dd, mm = ("1", "2") if dotted == "dmy" else ("2", "1")
+    # (regex, kind); the groups of each kind are read in explicit_period
+    return [
+        (lead + r"(\d{4})-(\d{1,2})-(\d{1,2})(?!\d)", "iso"),
+        (lead + r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?!\d)", "dotted"),
+        (lead + r"(?:the\s+)?(\d{1,2})" + _ORD + r"\s+(?:of\s+)?" + _M + r",?\s+" + yw + r"(\d{4})(?!\d)", "dmy"),
+        (lead + _M + r"\s+(\d{1,2})" + _ORD + r",?\s+" + yw + r"(\d{4})(?!\d)", "mdy"),
+        (lead + _M + r",?\s+(?:of\s+)?" + yw + r"(\d{4})(?![\d-])", "my"),
+        (lead + yw + r"(\d{4})-(\d{1,2})(?![\d-])", "ym"),
+        (lead + yw + r"(\d{4})(?![\d-])", "y"),
+    ], dotted
+
+
+_BEFORE_AFTER = re.compile(r"\b(?:before|after)\b")
+
+
+def _explicit_period(question: str, anywhere: bool = False, year_phrase: bool = True, dotted: str = "dmy",
+                     guard: bool = True):
+    q = question.lower()
+    if guard and _BEFORE_AFTER.search(q):
+        return None
+    pats, dotted = _period_patterns(anywhere, year_phrase, dotted)
+    best = None
+    for rx, kind in pats:
+        for m in re.finditer(rx, q):
+            if best is None or (m.start(), -(m.end() - m.start())) < (best[0].start(), -(best[0].end() - best[0].start())):
+                best = (m, kind)
+            break                                   # first match of this form only; the earliest form overall wins
+    if best is None:
+        return None
+    m, kind = best
+    g = m.groups()
+    try:
+        if kind == "iso":
+            gran, d = "day", f"{int(g[0]):04d}-{int(g[1]):02d}-{int(g[2]):02d}"
+        elif kind == "dotted":
+            day, mon = (g[0], g[1]) if dotted == "dmy" else (g[1], g[0])
+            gran, d = "day", f"{int(g[2]):04d}-{int(mon):02d}-{int(day):02d}"
+        elif kind == "dmy":
+            gran, d = "day", f"{int(g[2]):04d}-{_MONTHS_V2[g[1]]:02d}-{int(g[0]):02d}"
+        elif kind == "mdy":
+            gran, d = "day", f"{int(g[2]):04d}-{_MONTHS_V2[g[0]]:02d}-{int(g[1]):02d}"
+        elif kind == "my":
+            gran, d = "month", f"{int(g[1]):04d}-{_MONTHS_V2[g[0]]:02d}-01"
+        elif kind == "ym":
+            gran, d = "month", f"{int(g[0]):04d}-{int(g[1]):02d}-01"
+        else:
+            gran, d = "year", f"{int(g[0]):04d}-01-01"
+    except (KeyError, ValueError):
+        return None
+    days = date_to_days(d)
+    return None if days is None else (gran, days)
+
+
+def explicit_period(question: str) -> tuple[str, int] | None:
+    """The period a question states with 'in' or 'on' followed by a date: (granularity, day number of its first day),
+    or None. Forms (after 'in'/'on'; month names may be abbreviated, 'Sep,' / 'Sep.' / 'Sept'; 'the year (of)' may
+    precede the year):
+      day    '2010-02-22' | '22.02.2010' (day first) | '22 February 2010' / 'the 21st of November 2015' |
+             'Feb 22, 2010' / 'Jun 4th, 2008'
+      month  'February 2010' / 'Feb, 2010' / 'February of 2010' / 'July, the year of 2007' | '2010-02'
+      year   '2010' / 'the year 2010'
+    A date after 'before' / 'after' is not a period (see extract_target_dates_v2), nor is 'in the same month as ...'
+    (same_period). A question with a before / after constraint states no period at all: its dates bound the constraint
+    or date the reference event ('Who visited Japan after Iran on 9 April 2005?'). Pair it with
+    period_bounds(days, granularity)."""
+    return _explicit_period(question)

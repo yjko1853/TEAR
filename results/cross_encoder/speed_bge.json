@@ -1,0 +1,10 @@
+{
+ "model": "BAAI/bge-reranker-base",
+ "device": "mps",
+ "dev_pairs": 20000,
+ "seconds": 89.57716298103333,
+ "pairs_per_s": 223.27119250511106,
+ "test_hours_k100": 8.453325955266088,
+ "test_hours_k50": 4.335447599373559,
+ "K": 50
+}

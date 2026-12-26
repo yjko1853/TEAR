@@ -1,0 +1,6 @@
+theta,anchored,resolved,resolved_by_mention,resolved_by_embedding,no_anchor_entity,records_changed_vs_paper
+0.3,18863,18782,15431,3351,81,153
+0.4,18863,18703,15431,3272,160,74
+0.5,18863,18629,15431,3198,234,0
+0.6,18863,18535,15431,3104,328,94
+0.7,18863,18352,15431,2921,511,277

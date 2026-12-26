@@ -1,0 +1,7 @@
+dataset,sample,setting,n,top-15 list differs from kgp,top-1 fact differs from kgp,differs: after_first,differs: before_after,differs: before_last,differs: equal,differs: equal_multi,differs: first_last
+icews18,all questions,kgx0_tear_window_date,6000,901,155,3,371,1,496,0,30
+icews18,all questions,kgx_tear_window_date,6000,1008,252,31,425,26,496,0,30
+icews18,"reader sample (6,000)",kgx0_tear_window_date,6000,901,155,3,371,1,496,0,30
+icews18,"reader sample (6,000)",kgx_tear_window_date,6000,1008,252,31,425,26,496,0,30
+icews18,"reader slice (first 2,000 of the shuffle)",kgx0_tear_window_date,2000,304,51,0,125,1,166,0,12
+icews18,"reader slice (first 2,000 of the shuffle)",kgx_tear_window_date,2000,340,84,12,145,5,166,0,12

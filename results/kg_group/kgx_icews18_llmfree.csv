@@ -1,0 +1,81 @@
+dataset,setting,group,n,llmfree_hit1
+icews18,tear_window_date,all,6000,0.5393333333333333
+icews18,tear_window_date,after_first,1000,0.288
+icews18,tear_window_date,before_after,1000,0.623
+icews18,tear_window_date,before_last,1000,0.256
+icews18,tear_window_date,equal,1000,0.848
+icews18,tear_window_date,equal_multi,1000,0.399
+icews18,tear_window_date,first_last,1000,0.822
+icews18,tear_window_date,after_first / entity,1000,0.288
+icews18,tear_window_date,before_after / entity,1000,0.623
+icews18,tear_window_date,before_last / entity,1000,0.256
+icews18,tear_window_date,equal / entity,611,0.8166939443535188
+icews18,tear_window_date,equal / time,389,0.897172236503856
+icews18,tear_window_date,equal_multi / entity,1000,0.399
+icews18,tear_window_date,first_last / entity,53,0.41509433962264153
+icews18,tear_window_date,first_last / time,947,0.8447729672650475
+icews18,tear_window_date,Multiple,3000,0.31433333333333335
+icews18,tear_window_date,Single,3000,0.7643333333333333
+icews18,tear_window_date,entity,4664,0.44746998284734135
+icews18,tear_window_date,time,1336,0.8600299401197605
+icews18,tear_window_date,list differs from kgp (kgx),1008,0.6815476190476191
+icews18,kgp_tear_window_date,all,6000,0.8315
+icews18,kgp_tear_window_date,after_first,1000,0.827
+icews18,kgp_tear_window_date,before_after,1000,0.801
+icews18,kgp_tear_window_date,before_last,1000,0.839
+icews18,kgp_tear_window_date,equal,1000,0.848
+icews18,kgp_tear_window_date,equal_multi,1000,0.852
+icews18,kgp_tear_window_date,first_last,1000,0.822
+icews18,kgp_tear_window_date,after_first / entity,1000,0.827
+icews18,kgp_tear_window_date,before_after / entity,1000,0.801
+icews18,kgp_tear_window_date,before_last / entity,1000,0.839
+icews18,kgp_tear_window_date,equal / entity,611,0.8166939443535188
+icews18,kgp_tear_window_date,equal / time,389,0.897172236503856
+icews18,kgp_tear_window_date,equal_multi / entity,1000,0.852
+icews18,kgp_tear_window_date,first_last / entity,53,0.41509433962264153
+icews18,kgp_tear_window_date,first_last / time,947,0.8447729672650475
+icews18,kgp_tear_window_date,Multiple,3000,0.8393333333333334
+icews18,kgp_tear_window_date,Single,3000,0.8236666666666667
+icews18,kgp_tear_window_date,entity,4664,0.823327615780446
+icews18,kgp_tear_window_date,time,1336,0.8600299401197605
+icews18,kgp_tear_window_date,list differs from kgp (kgx),1008,0.6984126984126984
+icews18,kgx0_tear_window_date,all,6000,0.8463333333333334
+icews18,kgx0_tear_window_date,after_first,1000,0.827
+icews18,kgx0_tear_window_date,before_after,1000,0.835
+icews18,kgx0_tear_window_date,before_last,1000,0.839
+icews18,kgx0_tear_window_date,equal,1000,0.892
+icews18,kgx0_tear_window_date,equal_multi,1000,0.852
+icews18,kgx0_tear_window_date,first_last,1000,0.833
+icews18,kgx0_tear_window_date,after_first / entity,1000,0.827
+icews18,kgx0_tear_window_date,before_after / entity,1000,0.835
+icews18,kgx0_tear_window_date,before_last / entity,1000,0.839
+icews18,kgx0_tear_window_date,equal / entity,611,0.8887070376432079
+icews18,kgx0_tear_window_date,equal / time,389,0.897172236503856
+icews18,kgx0_tear_window_date,equal_multi / entity,1000,0.852
+icews18,kgx0_tear_window_date,first_last / entity,53,0.6226415094339622
+icews18,kgx0_tear_window_date,first_last / time,947,0.8447729672650475
+icews18,kgx0_tear_window_date,Multiple,3000,0.8393333333333334
+icews18,kgx0_tear_window_date,Single,3000,0.8533333333333334
+icews18,kgx0_tear_window_date,entity,4664,0.842409948542024
+icews18,kgx0_tear_window_date,time,1336,0.8600299401197605
+icews18,kgx0_tear_window_date,list differs from kgp (kgx),1008,0.7867063492063492
+icews18,kgx_tear_window_date,all,6000,0.8465
+icews18,kgx_tear_window_date,after_first,1000,0.828
+icews18,kgx_tear_window_date,before_after,1000,0.834
+icews18,kgx_tear_window_date,before_last,1000,0.84
+icews18,kgx_tear_window_date,equal,1000,0.892
+icews18,kgx_tear_window_date,equal_multi,1000,0.852
+icews18,kgx_tear_window_date,first_last,1000,0.833
+icews18,kgx_tear_window_date,after_first / entity,1000,0.828
+icews18,kgx_tear_window_date,before_after / entity,1000,0.834
+icews18,kgx_tear_window_date,before_last / entity,1000,0.84
+icews18,kgx_tear_window_date,equal / entity,611,0.8887070376432079
+icews18,kgx_tear_window_date,equal / time,389,0.897172236503856
+icews18,kgx_tear_window_date,equal_multi / entity,1000,0.852
+icews18,kgx_tear_window_date,first_last / entity,53,0.6226415094339622
+icews18,kgx_tear_window_date,first_last / time,947,0.8447729672650475
+icews18,kgx_tear_window_date,Multiple,3000,0.84
+icews18,kgx_tear_window_date,Single,3000,0.853
+icews18,kgx_tear_window_date,entity,4664,0.8426243567753001
+icews18,kgx_tear_window_date,time,1336,0.8600299401197605
+icews18,kgx_tear_window_date,list differs from kgp (kgx),1008,0.7876984126984127

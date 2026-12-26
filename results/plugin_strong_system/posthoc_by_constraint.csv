@@ -1,0 +1,15 @@
+arm,form,n,base,with_arm,diff,gains,losses,base_answered,arm_answered,base_cap_hits,arm_cap_hits,base_first_in_year,arm_first_in_year,base_anchor_shown,arm_anchor_shown
+tear_window,"first/last, no date (first_last)",100,0.94,0.99,0.05,5,0,1.0,1.0,1,1,,,,
+tear_window,other (no grounded anchor),2,0.5,0.0,-0.5,0,1,1.0,0.5,0,0,,,,
+tear_window,"reference event, before/after",241,0.5768,0.1992,-0.3776,9,100,0.9419,0.5934,12,48,,,0.8631,0.0
+tear_window,"reference event, same day/month/year",59,0.7966,0.8136,0.0169,7,6,0.9831,0.9492,3,2,,,0.9322,0.8814
+tear_window,stated date or none (equal),100,0.91,0.92,0.01,1,0,0.99,0.99,4,2,0.8661,0.8431,,
+tear_window,"stated date, before/after",57,0.8246,0.9298,0.1053,8,2,0.9474,1.0,1,0,0.6298,0.5392,,
+tear_window,stated period with first/last,41,0.4878,0.0732,-0.4146,0,17,0.9756,0.8537,1,11,0.7635,0.625,,
+tear_window_top30,"first/last, no date (first_last)",100,0.94,0.9,-0.04,1,5,1.0,0.99,1,1,,,,
+tear_window_top30,other (no grounded anchor),2,0.5,0.5,0.0,0,0,1.0,1.0,0,0,,,,
+tear_window_top30,"reference event, before/after",241,0.5768,0.5436,-0.0332,12,20,0.9419,0.9585,12,18,,,0.8631,0.8672
+tear_window_top30,"reference event, same day/month/year",59,0.7966,0.8136,0.0169,3,2,0.9831,1.0,3,3,,,0.9322,0.9322
+tear_window_top30,stated date or none (equal),100,0.91,0.91,0.0,0,0,0.99,0.98,4,2,0.8661,0.8661,,
+tear_window_top30,"stated date, before/after",57,0.8246,0.8596,0.0351,3,1,0.9474,0.9825,1,1,0.6298,0.6298,,
+tear_window_top30,stated period with first/last,41,0.4878,0.4634,-0.0244,0,1,0.9756,0.9756,1,3,0.7635,0.7635,,

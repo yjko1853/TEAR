@@ -1,0 +1,28 @@
+1200 14B kgx0_tear_window_date heada n 1200 sample 0.7300 rw 0.7688 Mult_rw 0.6640 entity_rw 0.7769 time_rw 0.7517 {'equal': 0.885, 'before_after': 0.815, 'first_last': 0.685, 'equal_multi': 0.67, 'after_first': 0.63, 'before_last': 0.695}
+   list rule: sample 0.7608 rw 0.8061
+1200 14B kgx0_tear_window_date v3 n 1200 sample 0.5858 rw 0.6729 Mult_rw 0.3500 entity_rw 0.6381 time_rw 0.7582 {'equal': 0.865, 'before_after': 0.81, 'first_last': 0.695, 'equal_multi': 0.545, 'after_first': 0.29, 'before_last': 0.31}
+   list rule: sample 0.6133 rw 0.7101
+1200 14B kgx0_tear_window_date_dr heada n 1200 sample 0.7508 rw 0.7851 Mult_rw 0.6782 entity_rw 0.7856 time_rw 0.7856 {'equal': 0.89, 'before_after': 0.825, 'first_last': 0.73, 'equal_multi': 0.73, 'after_first': 0.635, 'before_last': 0.695}
+   list rule: sample 0.7842 rw 0.8253
+1200 14B kgx0_tear_window_date_dr v3 n 1200 sample 0.5783 rw 0.6722 Mult_rw 0.3122 entity_rw 0.6228 time_rw 0.7921 {'equal': 0.87, 'before_after': 0.81, 'first_last': 0.74, 'equal_multi': 0.545, 'after_first': 0.285, 'before_last': 0.22}
+   list rule: sample 0.6083 rw 0.7140
+1200 TimeR4 released - n 1200 sample 0.5525 rw 0.6582 Mult_rw 0.3169 entity_rw 0.5240 time_rw 0.9646 {'equal': 0.825, 'before_after': 0.62, 'first_last': 0.935, 'equal_multi': 0.285, 'after_first': 0.355, 'before_last': 0.295}
+   list rule: sample 0.6217 rw 0.7397
+1200 first fact kgx0_tear_window_date - n 1200 sample 0.7825 rw 0.8218 Mult_rw 0.7128 entity_rw 0.7955 time_rw 0.8860 {'equal': 0.915, 'before_after': 0.785, 'first_last': 0.87, 'equal_multi': 0.685, 'after_first': 0.685, 'before_last': 0.755}
+1200 first fact kgx0_tear_window_date_dr - n 1200 sample 0.8150 rw 0.8535 Mult_rw 0.7261 entity_rw 0.8038 time_rw 0.9693 {'equal': 0.945, 'before_after': 0.795, 'first_last': 0.955, 'equal_multi': 0.76, 'after_first': 0.685, 'before_last': 0.75}
+6000 7B kgx0_tear_window_date heada n 6000 sample 0.6918 rw 0.7343 Mult_rw 0.6407 entity_rw 0.7422 time_rw 0.7152 {'equal': 0.861, 'before_after': 0.762, 'first_last': 0.636, 'equal_multi': 0.579, 'after_first': 0.638, 'before_last': 0.675}
+   list rule: sample 0.7317 rw 0.7753
+6000 7B kgx0_tear_window_date v3 n 6000 sample 0.4950 rw 0.6152 Mult_rw 0.2534 entity_rw 0.5737 time_rw 0.7165 {'equal': 0.864, 'before_after': 0.724, 'first_last': 0.632, 'equal_multi': 0.233, 'after_first': 0.306, 'before_last': 0.211}
+   list rule: sample 0.5445 rw 0.6650
+6000 7B kgx0_tear_window_date_dr heada n 6000 sample 0.7087 rw 0.7495 Mult_rw 0.6504 entity_rw 0.7488 time_rw 0.7514 {'equal': 0.876, 'before_after': 0.764, 'first_last': 0.674, 'equal_multi': 0.623, 'after_first': 0.639, 'before_last': 0.676}
+   list rule: sample 0.7508 rw 0.7930
+6000 7B kgx0_tear_window_date_dr v3 n 6000 sample 0.4848 rw 0.6136 Mult_rw 0.2175 entity_rw 0.5562 time_rw 0.7527 {'equal': 0.877, 'before_after': 0.723, 'first_last': 0.657, 'equal_multi': 0.217, 'after_first': 0.264, 'before_last': 0.171}
+   list rule: sample 0.5395 rw 0.6686
+6000 TimeR4 released - n 6000 sample 0.5482 rw 0.6514 Mult_rw 0.3136 entity_rw 0.5242 time_rw 0.9566 {'equal': 0.828, 'before_after': 0.609, 'first_last': 0.911, 'equal_multi': 0.314, 'after_first': 0.337, 'before_last': 0.29}
+   list rule: sample 0.6155 rw 0.7313
+6000 first fact kgx0_tear_window_date - n 6000 sample 0.7898 rw 0.8223 Mult_rw 0.7378 entity_rw 0.7977 time_rw 0.8816 {'equal': 0.903, 'before_after': 0.784, 'first_last': 0.856, 'equal_multi': 0.702, 'after_first': 0.726, 'before_last': 0.768}
+6000 first fact kgx0_tear_window_date_dr - n 6000 sample 0.8157 rw 0.8472 Mult_rw 0.7478 entity_rw 0.8055 time_rw 0.9477 {'equal': 0.919, 'before_after': 0.789, 'first_last': 0.939, 'equal_multi': 0.755, 'after_first': 0.725, 'before_last': 0.767}
+6000 7B heada TEAR+GC -> TEAR+GC+DR: gains 212 losses 111 sample 0.6918 -> 0.7087
+6000 7B v3 TEAR+GC -> TEAR+GC+DR: gains 365 losses 426 sample 0.4950 -> 0.4848
+1200 14B heada TEAR+GC -> TEAR+GC+DR: gains 45 losses 20 sample 0.7300 -> 0.7508
+1200 14B v3 TEAR+GC -> TEAR+GC+DR: gains 78 losses 87 sample 0.5858 -> 0.5783

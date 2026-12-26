@@ -1,0 +1,7 @@
+check: 4-bit none v3 on the 6,000 questions 0.3090 reproduces 0.309
+check: 4-bit tear_window v3 on the 6,000 questions 0.3855 reproduces 0.386
+(Q8a) 8-bit gain of tear_window over none +0.0692 [+0.0458, +0.0925] -> supported: positive
+(Q8b) difference of gains 8bit - 4bit +0.0033 [-0.0142, +0.0208] -> quantisation does not change the gain
+(Q8c) none: 8bit - 4bit +0.0233 [+0.0108, +0.0367]
+(Q8c) tear_window: 8bit - 4bit +0.0267 [+0.0108, +0.0417]
+(Q8c) kgx0_tear_window_date_dr: 8bit - 4bit +0.0108 [-0.0050, +0.0258]

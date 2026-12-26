@@ -1,0 +1,36 @@
+6000 7B / kgxc_tear_window_date_dr / heada - 7B / kgx0_tear_window_date_dr / heada: 0.7087 -> 0.7110, +0.0023 [-0.0003, 0.0050], p 0.11, +40 -26; re-weighted +0.0033 [-0.0009, 0.0074]
+6000 7B / kgxc_tear_window_date_dr / v3 - 7B / kgx0_tear_window_date_dr / v3: 0.4848 -> 0.4868, +0.0020 [-0.0007, 0.0047], p 0.176, +39 -27; re-weighted +0.0028 [-0.0014, 0.0069]
+6000 7B / kgxc_tear_window_date_dr / heada - 7B / kgx0_tear_window_date / heada: 0.6918 -> 0.7110, +0.0192 [0.0128, 0.0255], p 7.47e-09, +252 -137; re-weighted +0.0186 [0.0103, 0.0269]
+6000 7B / kgxc_tear_window_date_dr / v3 - 7B / kgx0_tear_window_date / v3: 0.4950 -> 0.4868, -0.0082 [-0.0178, 0.0015], p 0.101, +404 -453; re-weighted +0.0012 [-0.0087, 0.0110]
+6000 7B / kgxc_tear_window_date_dr / heada - first fact / kgxc_tear_window_date_dr / -: 0.8298 -> 0.7110, -0.1188 [-0.1285, -0.1092], p 1.74e-113, +138 -851; re-weighted -0.1151 [-0.1259, -0.1045]
+6000 7B / kgxc_tear_window_date_dr / heada - TimeR4 / released / -: 0.5482 -> 0.7110, +0.1628 [0.1473, 0.1783], p 2.24e-86, +1716 -739; re-weighted +0.1015 [0.0866, 0.1164]
+6000 7B / kgxc_tear_window_date_dr / v3 - TimeR4 / released / -: 0.5482 -> 0.4868, -0.0613 [-0.0758, -0.0467], p 2.13e-16, +814 -1182; re-weighted -0.0350 [-0.0496, -0.0201]
+6000 first fact / kgxc_tear_window_date_dr / - - first fact / kgx0_tear_window_date_dr / -: 0.8157 -> 0.8298, +0.0142 [0.0110, 0.0175], p 1.48e-17, +91 -6; re-weighted +0.0208 [0.0160, 0.0257]
+1200 14B / kgxc_tear_window_date_dr / heada - 14B / kgx0_tear_window_date_dr / heada: 0.7508 -> 0.7508, +0.0000 [-0.0042, 0.0042], p 0.683, +3 -3; re-weighted -0.0006 [-0.0062, 0.0045]
+1200 14B / kgxc_tear_window_date_dr / v3 - 14B / kgx0_tear_window_date_dr / v3: 0.5783 -> 0.5792, +0.0008 [-0.0042, 0.0058], p 1, +5 -4; re-weighted +0.0010 [-0.0067, 0.0088]
+1200 14B / kgxc_tear_window_date_dr / heada - 14B / kgx0_tear_window_date / heada: 0.7300 -> 0.7508, +0.0208 [0.0075, 0.0350], p 0.0044, +48 -23; re-weighted +0.0158 [0.0005, 0.0310]
+1200 14B / kgxc_tear_window_date_dr / v3 - 14B / kgx0_tear_window_date / v3: 0.5858 -> 0.5792, -0.0067 [-0.0283, 0.0142], p 0.596, +83 -91; re-weighted +0.0004 [-0.0202, 0.0207]
+1200 14B / kgxc_tear_window_date_dr / heada - first fact / kgxc_tear_window_date_dr / -: 0.8300 -> 0.7508, -0.0792 [-0.0992, -0.0592], p 2.97e-14, +29 -124; re-weighted -0.0912 [-0.1136, -0.0695]
+1200 14B / kgxc_tear_window_date_dr / heada - TimeR4 / released / -: 0.5525 -> 0.7508, +0.1983 [0.1642, 0.2325], p 3.78e-26, +370 -132; re-weighted +0.1263 [0.0923, 0.1605]
+1200 14B / kgxc_tear_window_date_dr / v3 - TimeR4 / released / -: 0.5525 -> 0.5792, +0.0267 [-0.0067, 0.0600], p 0.136, +232 -200; re-weighted +0.0150 [-0.0188, 0.0497]
+1200 first fact / kgxc_tear_window_date_dr / - - first fact / kgx0_tear_window_date_dr / -: 0.8150 -> 0.8300, +0.0150 [0.0083, 0.0225], p 6.15e-05, +18 -0; re-weighted +0.0223 [0.0124, 0.0331]
+6000 7B kgx0_tear_window_date heada: 0.6918 (re-weighted 0.7343)
+6000 7B kgx0_tear_window_date v3: 0.4950 (re-weighted 0.6152)
+6000 7B kgx0_tear_window_date_dr heada: 0.7087 (re-weighted 0.7495)
+6000 7B kgx0_tear_window_date_dr v3: 0.4848 (re-weighted 0.6136)
+6000 7B kgxc_tear_window_date_dr heada: 0.7110 (re-weighted 0.7528)
+6000 7B kgxc_tear_window_date_dr v3: 0.4868 (re-weighted 0.6164)
+6000 first fact kgx0_tear_window_date -: 0.7898 (re-weighted 0.8223)
+6000 first fact kgx0_tear_window_date_dr -: 0.8157 (re-weighted 0.8472)
+6000 first fact kgxc_tear_window_date_dr -: 0.8298 (re-weighted 0.8680)
+6000 TimeR4 released -: 0.5482 (re-weighted 0.6514)
+1200 14B kgx0_tear_window_date heada: 0.7300 (re-weighted 0.7688)
+1200 14B kgx0_tear_window_date v3: 0.5858 (re-weighted 0.6729)
+1200 14B kgx0_tear_window_date_dr heada: 0.7508 (re-weighted 0.7851)
+1200 14B kgx0_tear_window_date_dr v3: 0.5783 (re-weighted 0.6722)
+1200 14B kgxc_tear_window_date_dr heada: 0.7508 (re-weighted 0.7845)
+1200 14B kgxc_tear_window_date_dr v3: 0.5792 (re-weighted 0.6732)
+1200 first fact kgx0_tear_window_date -: 0.7825 (re-weighted 0.8218)
+1200 first fact kgx0_tear_window_date_dr -: 0.8150 (re-weighted 0.8535)
+1200 first fact kgxc_tear_window_date_dr -: 0.8300 (re-weighted 0.8757)
+1200 TimeR4 released -: 0.5525 (re-weighted 0.6582)

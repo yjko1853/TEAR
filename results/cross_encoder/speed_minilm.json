@@ -1,0 +1,10 @@
+{
+ "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+ "device": "mps",
+ "dev_pairs": 20000,
+ "seconds": 22.19148588180542,
+ "pairs_per_s": 901.2465459285808,
+ "test_hours_k100": 2.094192954406321,
+ "test_hours_k50": 1.0740463416236639,
+ "K": 100
+}

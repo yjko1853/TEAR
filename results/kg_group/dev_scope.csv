@@ -1,0 +1,4 @@
+setting,qtype,n,applicable,changed,base,new,gain,loss,hit1_base,hit1_new
+"S1 same-period anchor (relation from grounding), equal_multi",equal_multi,600,349,332,212,413,203,2,0.35333333333333333,0.6883333333333334
+"S2 stated period (relation of the top-1 fact), with first/last cue",equal_multi,600,190,188,212,236,25,1,0.35333333333333333,0.3933333333333333
+"S3 no date (relation of the top-1 fact), first_last",first_last,400,36,36,321,326,5,0,0.8025,0.815

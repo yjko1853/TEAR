@@ -1,0 +1,5 @@
+dataset,sample,setting,n,main lookup applicable,top-15 list changed,top-1 fact changed,changed after_first,changed before_after,changed before_last,changed equal_multi,changed first_last
+multitq_orig_dev,all questions,kg_hardwindow_date,4000,2375,2268,2263,951,369,948,0,0
+multitq_orig_dev,all questions,kg_tear_window_date,4000,2375,1870,1826,766,343,761,0,0
+multitq_orig_dev,all questions,kgp_hardwindow_date,4000,2375,2774,2768,951,369,948,506,0
+multitq_orig_dev,all questions,kgp_tear_window_date,4000,2375,2222,2103,766,343,761,352,0

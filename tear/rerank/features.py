@@ -4,7 +4,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from ..temporal import date_to_days, explicit_same_period, extract_temporal_cue, period_bounds, target_days
+from ..temporal import (date_to_days, explicit_period, explicit_same_period, extract_temporal_cue, period_bounds,
+                        target_days)
 from .atc import ContainMasks, atc_mask_exact, atc_mask_substring, resolve_labels
 from .baselines import chrono_direction, timer4_phi
 from .tr import (before_after_validity, from_to_window, group_keys, group_representatives, non_representative_mask,
@@ -13,11 +14,14 @@ from .tr import (before_after_validity, from_to_window, group_keys, group_repres
 
 def build_features(pool, slots: dict, topics_override: dict | None = None, date_granularity: str = "full",
                    atc_match: str = "substring", date_parser: str = "v1", anchors: dict | None = None,
-                   equal_window: bool = False) -> dict:
+                   equal_window: bool = False, date_window: bool = False) -> dict:
     """anchors (optional, tear.labeling.anchor): {question key: {"type": before|after|day|month|year, "date"}}, the
     reference date of an event-anchored constraint; a before/after anchor is used when the question has no explicit
     before/after date, and the anchor entity ("anchor") joins the topic entity in the ATC penalty. equal_window: a same-period constraint ('in the same month as <date>', or a day/month/year
-    anchor) restricts the window and TR's valid candidates to that period.
+    anchor) restricts the window and TR's valid candidates to that period. date_window (post-hoc extension, results/
+    prereg_date_window.md): additionally computes window_date / tr_date, where the period a question states with 'in' or
+    'on' ('in 2014', 'on 22 February 2010'; tear.temporal.explicit_period) joins the window and TR's valid candidates;
+    every array that exists without the option is unchanged.
     Arrays of shape (Q, N) unless noted:
       atc          True = penalised by the ATC rule (lambda1)
       tr           True = not a group representative (lambda2)
@@ -25,6 +29,8 @@ def build_features(pool, slots: dict, topics_override: dict | None = None, date_
       window       True = inside the before/after (or from-to) window; has_window (Q,)
       phi_before / phi_after  TimeR4 phi_t (NaN rows when the question has no such date)
       chrono_dir (Q,), cand_date, meta (DataFrame: which rules fired per question)
+      with date_window: window_date (window and stated period), tr_date (TR with that window), has_window_date (Q,),
+        tr_rep_date (tr_rep with that window; TR-promote on the stated-period lists, results/prereg_promote_gc_reader.md)
     """
     Q, N = pool.ids.shape
     atc = np.zeros((Q, N), bool)
@@ -36,6 +42,10 @@ def build_features(pool, slots: dict, topics_override: dict | None = None, date_
     phi_after = np.full((Q, N), np.nan, np.float32)
     chrono_dir = np.zeros(Q, np.int8)
     cand_date = np.zeros((Q, N), np.int64)
+    window_date = np.ones((Q, N), bool) if date_window else None
+    tr_date = np.zeros((Q, N), bool) if date_window else None
+    tr_rep_date = np.full((Q, N), -1, np.int32) if date_window else None
+    has_window_date = np.zeros(Q, bool) if date_window else None
     meta = []
     contain = ContainMasks(pool.ents, pool.rels, pool.tss) if atc_match == "substring" else None
 
@@ -88,6 +98,16 @@ def build_features(pool, slots: dict, topics_override: dict | None = None, date_
             if ph is not None:
                 store[qi] = ph
         chrono_dir[qi] = chrono_direction(cues)
+        # ---- stated period ('in 2014', 'on 22 February 2010'): extension, separate arrays
+        stated = explicit_period(text) if date_window else None
+        valid_d = valid
+        if stated is not None:
+            in_period = period_validity(period_bounds(stated[1], stated[0]), pool.date[cand], pool.start[cand],
+                                        pool.end[cand], pool.interval)
+            valid_d = valid & in_period
+            window_date[qi] = window[qi] & in_period; has_window_date[qi] = True
+        elif date_window:
+            window_date[qi] = window[qi]; has_window_date[qi] = has_window[qi]
         # ---- TR mask (group representatives)
         tr_fired = False
         if cues and slot:
@@ -96,14 +116,23 @@ def build_features(pool, slots: dict, topics_override: dict | None = None, date_
             tr[qi] = non_representative_mask(N, reps)
             tr_rep[qi] = representative_of(keys, reps)
             tr_fired = len(reps) > 0
+            if date_window:
+                reps_d = reps if stated is None else group_representatives(keys, valid_d, cand_date[qi], cues)
+                tr_date[qi] = tr[qi] if stated is None else non_representative_mask(N, reps_d)
+                tr_rep_date[qi] = tr_rep[qi] if stated is None else representative_of(keys, reps_d)
         row = {"slot": slot, "topic": topic, "has_cue_first": "first" in cues, "has_cue_last": "last" in cues,
                "has_cue_before": "before" in cues, "has_cue_after": "after" in cues,
                "has_target_date": bool(tdays), "has_window": bool(has_window[qi]), "tr_fired": tr_fired,
                "atc_any": bool(atc[qi].any())}
         if anchors is not None or equal_window:
             row.update({"anchor_used": anchor_used, "has_period": period is not None, "anchor_atc": anchor_atc})
+        if date_window:
+            row["has_stated_period"] = stated is not None
         meta.append(row)
         if qi % 10000 == 0:
             print(f"  features {qi}/{Q}", flush=True)
-    return dict(atc=atc, tr=tr, tr_rep=tr_rep, window=window, has_window=has_window, phi_before=phi_before, phi_after=phi_after,
-                chrono_dir=chrono_dir, cand_date=cand_date, meta=pd.DataFrame(meta))
+    out = dict(atc=atc, tr=tr, tr_rep=tr_rep, window=window, has_window=has_window, phi_before=phi_before,
+               phi_after=phi_after, chrono_dir=chrono_dir, cand_date=cand_date, meta=pd.DataFrame(meta))
+    if date_window:
+        out.update(window_date=window_date, tr_date=tr_date, has_window_date=has_window_date, tr_rep_date=tr_rep_date)
+    return out
